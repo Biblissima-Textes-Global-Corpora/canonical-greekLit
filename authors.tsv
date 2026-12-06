@@ -1,0 +1,101 @@
+dirs	groupname	kind	pseudo_of	qid	biblissima	viaf	lccn	fr_name	la_name	merge_key	merged_id	method	review	perseus_urn	works
+tlg0001	Apollonius Rhodius	author		Q192638	Q1650	262974255	n80008541	Apollonios de Rhodes	Apollonius	biblissima:Q1650	tlg0001	lccn+viaf+wikipedia		urn:cite:perseus:author.151.1	
+tlg0003	Thucydides	author		Q41683	Q16221	95161463	n79021175	Thucydide	Thucydides	biblissima:Q16221	tlg0003	lccn+viaf+wikipedia		urn:cite:perseus:author.1403.1	
+tlg0004	Diogenes Laertius	author		Q59138	Q3878	746144647703349521541	n87153438	Diogène Laërce	Diogenes Laertius	biblissima:Q3878	tlg0004	name-search	yes	urn:cite:perseus:author.494.1	
+tlg0005	Theocritus	author		Q219484	Q15708	95161348	n50033430	Théocrite	Theocritus	biblissima:Q15708	tlg0005	lccn+viaf+wikipedia		urn:cite:perseus:author.1377.1	
+tlg0006	Euripides	author		Q48305	Q4479	265326651	n79063679	Euripide	Euripides	biblissima:Q4479	tlg0006	lccn+viaf+wikipedia		urn:cite:perseus:author.601.1	
+tlg0007	Plutarch	author		Q41523	Q14211	32140876	n79026763	Plutarque	Plutarch	biblissima:Q14211	tlg0007	lccn+wikipedia		urn:cite:perseus:author.1144.1	
+tlg0008	Athenaeus of Naucratis	author		Q294923	Q1932	7146217703009140660	n80051703	Athénée	Athenaeus	biblissima:Q1932	tlg0008	lccn+viaf+wikipedia		urn:cite:perseus:author.228.1	
+tlg0010	Isocrates	author		Q221182	Q7836	36926979	n78080925	Isocrate	Isocrates	biblissima:Q7836	tlg0010	lccn+viaf+wikipedia		urn:cite:perseus:author.775.1	
+tlg0011	Sophocles	author		Q7235	Q15422	101760867	n79127755	Sophocle	Sophocles	biblissima:Q15422	tlg0011	lccn+viaf+wikipedia		urn:cite:perseus:author.1307.1	
+tlg0012	Homer	author		Q19826483		224924963	n78095639	Homer	Homer	viaf:224924963	tlg0012	name-search	yes	urn:cite:perseus:author.745.1	
+tlg0013	Homeric Hymns	author		Q329342		187475186	n83164802	Hymnes homériques	Homeric Hymns	viaf:187475186	tlg0013	name-search	yes	urn:cite:perseus:author.1738.1	
+tlg0014	Demosthenes	author		Q117253	Q3769	268302412	n79063465	Démosthène	Demosthenes	biblissima:Q3769	tlg0014	lccn+viaf+wikipedia		urn:cite:perseus:author.466.1	
+tlg0016	Herodotus	author		Q26825	Q6929	100225976	n79086888	Hérodote	Herodotus	biblissima:Q6929	tlg0016	lccn+viaf+wikipedia		urn:cite:perseus:author.728.1	
+tlg0017	Isaeus	author		Q365097	Q7815	265571975	n90621891	Isée	Isaeus	biblissima:Q7815	tlg0017	lccn+viaf+wikipedia		urn:cite:perseus:author.770.1	
+tlg0019	Aristophanes	author		Q43353	Q1731	20962036	n79072756	Aristophane	Aristophanes	biblissima:Q1731	tlg0019	lccn+viaf+wikipedia		urn:cite:perseus:author.202.1	
+tlg0020	Hesiod	author		Q44233	Q6938	122220717	n50062731	Hésiode	Hesiod	biblissima:Q6938	tlg0020	lccn+viaf+wikipedia		urn:cite:perseus:author.729.1	
+tlg0023	Oppian	author		Q116508	Q13041	86913544	n88020705	Oppien de Corycos	Oppian	biblissima:Q13041	tlg0023	lccn+viaf+wikipedia		urn:cite:perseus:author.1015.1	
+tlg0024	Oppian of Apamea	author		Q17996276	Q13042	100036127	n2003032893	Oppien de Syrie	Oppian	biblissima:Q13042	tlg0024	lccn-conflict	yes	urn:cite:perseus:author.1016.1	
+tlg0026	Aeschines	author		Q317089	Q4357	161234357	n82032653	Eschine	Aeschines	biblissima:Q4357	tlg0026	lccn+viaf+wikipedia		urn:cite:perseus:author.31.1	
+tlg0027	Andocides	author		Q391654	Q996	110155699	n88141974	Andocide	Andocides	biblissima:Q996	tlg0027	lccn+viaf+wikipedia		urn:cite:perseus:author.94.1	
+tlg0028	Antiphon	author		Q335560	Q1342	87640863	n82101412	Antiphon	Antiphon	biblissima:Q1342	tlg0028	lccn		urn:cite:perseus:author.125.1	
+tlg0029	Dinarchus	author		Q473421	Q3868	268224700	n85122338	Dinarque	Dinarchus	biblissima:Q3868	tlg0029	lccn+viaf+wikipedia		urn:cite:perseus:author.477.1	
+tlg0030	Hyperides	author		Q314447	Q7223	265847417	n80116994	Hypéride	Hyperides	biblissima:Q7223	tlg0030	lccn+viaf+wikipedia		urn:cite:perseus:author.756.1	
+tlg0031	New Testament	author		Q18813		223078470		Nouveau Testament	New Testament	viaf:223078470	tlg0031	name-search	yes		
+tlg0032	Xenophon	author		Q129772	Q16660	89597697	n80036673	Xénophon	Xenophon	biblissima:Q16660	tlg0032	lccn+viaf+wikipedia		urn:cite:perseus:author.1499.1	
+tlg0033	Pindar	author		Q134929	Q14188	100181310	n79138879	Pindare	Pindar	biblissima:Q14188	tlg0033	lccn+viaf+wikipedia		urn:cite:perseus:author.1126.1	
+tlg0034	Lycurgus	author		Q373685	Q10818	54284314	nr96035470	Lycurgue	Lycurgus	biblissima:Q10818	tlg0034	lccn+viaf+wikipedia		urn:cite:perseus:author.859.1	
+tlg0035	Moschus	author		Q957548	Q12093	299323588	n79108894	Moschos	Moschus	biblissima:Q12093	tlg0035	viaf+wikipedia		urn:cite:perseus:author.948.1	
+tlg0036	Bion of Phlossa	author		Q463364	Q2541	250719105	n79108895	Bion de Smyrne	Bion	biblissima:Q2541	tlg0036	lccn+viaf+wikipedia		urn:cite:perseus:author.276.1	
+tlg0057	Galen	author		Q8778	Q3184	44299175	n79059644	Claude Galien	Galen	biblissima:Q3184	tlg0057	lccn+viaf+wikipedia		urn:cite:perseus:author.649.1	
+tlg0058	Aeneas Tacticus	author		Q405969	Q4282	9400167807400718130006	n88206516	Énée le Tacticien	Aeneas	biblissima:Q4282	tlg0058	lccn+wikipedia		urn:cite:perseus:author.28.1	
+tlg0059	Plato	author		Q859	Q14201	104718382	n79139459	Platon	Plato	biblissima:Q14201	tlg0059	lccn+wikipedia		urn:cite:perseus:author.1137.1	
+tlg0060	Diodorus Siculus	author		Q171241	Q3874	56608763	n50028820	Diodore de Sicile	Diodorus	biblissima:Q3874	tlg0060	lccn+viaf+wikipedia		urn:cite:perseus:author.488.1	
+tlg0061	Pseudo-Lucian	pseudo	?Lucian			148151776730118010511			Pseudo-Lucian	viaf:148151776730118010511	pseudo-lucian		yes	urn:cite:perseus:author.2504.1	
+tlg0062	Lucian of Samosata	author		Q177847	Q10732	100218901	n79073533	Lucien de Samosate	Lucian	biblissima:Q10732	tlg0062	lccn+viaf+wikipedia		urn:cite:perseus:author.848.1	
+tlg0074	Arrian	author		Q31845	Q1789	100192636	n79023201	Arrien	Arrian	biblissima:Q1789	tlg0074	lccn+viaf+wikipedia		urn:cite:perseus:author.206.1	
+tlg0081	Dionysius of Halicarnassus	author		Q26204	Q3798	100218889	n50082922	Denys d'Halicarnasse	Dionysius	biblissima:Q3798	tlg0081	lccn+viaf+wikipedia		urn:cite:perseus:author.511.1	
+tlg0085	Aeschylus	author		Q40939	Q4359	268526195	n79055702	Eschyle	Aeschylus	biblissima:Q4359	tlg0085	lccn+viaf+wikipedia		urn:cite:perseus:author.34.1	
+tlg0086	Aristotle	author		Q868	Q1733	7524651	n79004182	Aristote	Aristotle	biblissima:Q1733	tlg0086	lccn+viaf+wikipedia		urn:cite:perseus:author.204.1	
+tlg0090	Agathemerus	author		Q515542	Q452	255344660	no00081971	Agathémère	Agathemerus	biblissima:Q452	tlg0090	lccn+viaf+wikipedia		urn:cite:perseus:author.1524.1	
+tlg0093	Theophrastus	author		Q160362	Q15991	265397758	n79108364	Théophraste	Theophrastus	biblissima:Q15991	tlg0093	lccn+viaf+wikipedia		urn:cite:perseus:author.1394.1	
+tlg0094	Pseudo-Plutarch	pseudo	?Plutarch			228597197			Pseudo-Plutarch	viaf:228597197	pseudo-plutarch		yes	urn:cite:perseus:author.2210.1	
+tlg0099	Strabo	author		Q45936	Q15567	100219883	n80035710	Strabon	Strabo	biblissima:Q15567	tlg0099	lccn+viaf+wikipedia		urn:cite:perseus:author.1333.1	
+tlg0199	Bacchylides	author		Q310681	Q2046	100169224	n50058180	Bacchylide	Bacchylides	biblissima:Q2046	tlg0199	lccn+wikipedia		urn:cite:perseus:author.254.1	
+tlg0284	Aristides, Aelius	author		Q354431	Q412	89043754	n50030692	Aelius Aristide	Aristides, Aelius	biblissima:Q412	tlg0284	lccn		urn:cite:perseus:author.192.1	
+tlg0341	Lycophron	author		Q432737	Q10817	68976194	n85216215	Lycophron	Lycophron	biblissima:Q10817	tlg0341	lccn+viaf+wikipedia		urn:cite:perseus:author.857.1	
+tlg0363	Claudius Ptolemaeus	author		Q34943	Q3210	54152998	n50032768	Claude Ptolémée	Ptolemy	biblissima:Q3210	tlg0363	lccn+viaf+wikipedia		urn:cite:perseus:author.1199.1	
+tlg0385	Cassius Dio Cocceianus	author		Q185223	Q3888	95167625	n79084710	Dion Cassius	Cassius Dio Cocceianus	biblissima:Q3888	tlg0385	lccn+viaf+wikipedia		urn:cite:perseus:author.328.1	
+tlg0525	Pausanias	author		Q192931	Q13372	77132959	n93113203	Pausanias le Périégète	Pausanias	biblissima:Q13372	tlg0525	lccn+viaf+wikipedia		urn:cite:perseus:author.1054.1	
+tlg0526	Flavius Josephus	author		Q134461	Q4701	22143666	nb98021813	Flavius Josèphe	Josephus, Flavius	biblissima:Q4701	tlg0526	viaf+wikipedia		urn:cite:perseus:author.793.1	
+tlg0527	Old Testament	author		Q19786		4388149296279480670005		Ancien Testament	Old Testament	viaf:4388149296279480670005	tlg0527	name-search	yes		
+tlg0532	Achilles Tatius	author		Q221951	Q318	89002230	n80009786	Achille Tatius	Achilles Tatius	biblissima:Q318	tlg0532	lccn+viaf+wikipedia		urn:cite:perseus:author.10.1	
+tlg0533	Callimachus	author		Q192417	Q2702	264462707	n80040584	Callimaque de Cyrène	Callimachus	biblissima:Q2702	tlg0533	lccn+wikipedia		urn:cite:perseus:author.307.1	
+tlg0535	Demades	author		Q211430	Q3668	281686459	nr2006014535	Démade	Demades	biblissima:Q3668	tlg0535	lccn+viaf+wikipedia		urn:cite:perseus:author.448.1	
+tlg0540	Lysias	author		Q310164	Q10821	183417170	n50000909	Lysias	Lysias	biblissima:Q10821	tlg0540	lccn+viaf+wikipedia		urn:cite:perseus:author.864.1	
+tlg0543	Polybius	author		Q131169	Q14224	267920293	n79006487	Polybe	Polybius	biblissima:Q14224	tlg0543	lccn+viaf+wikipedia		urn:cite:perseus:author.1154.1	
+tlg0545	Aelian	author		Q313782	Q4214	100219416	n82032651	Claude Élien	Aelian	biblissima:Q4214	tlg0545	lccn+viaf+wikipedia		urn:cite:perseus:author.19.1	
+tlg0548	Apollodorus	author		Q205704	Q1644	100219535	n84179566	Apollodore d'Athènes	Pseudo-Apollodorus	biblissima:Q1644	tlg0548	viaf		urn:cite:perseus:author.147.1	
+tlg0551	Appianus of Alexandria	author		Q190368	Q1669	108993357	n81028285	Appien	Appianus	biblissima:Q1669	tlg0551	lccn+viaf+wikipedia		urn:cite:perseus:author.157.1	
+tlg0554	Chariton of Aphrodisias	author		Q434567	Q2855	250863006	nr91019849	Chariton d'Aphrodise	Chariton	biblissima:Q2855	tlg0554	lccn+viaf+wikipedia		urn:cite:perseus:author.353.1	
+tlg0555	Clement of Alexandria	author		Q188883	Q3254	100185827	n50066849	Clément d'Alexandrie	Clement	biblissima:Q3254	tlg0555	lccn+viaf+wikipedia		urn:cite:perseus:author.1843.1	
+tlg0556	Asclepiodotus	author		Q261224	Q1854	262924258	n93040321	Asclépiodote le Tacticien	Asclepiodotus	biblissima:Q1854	tlg0556	lccn+viaf+wikipedia		urn:cite:perseus:author.214.1	
+tlg0557	Epictetus	author		Q183144	Q4309	100218891	n50082929	Épictète	Epictetus	biblissima:Q4309	tlg0557	lccn+viaf+wikipedia		urn:cite:perseus:author.560.1	
+tlg0560	Longinus	author		Q319947	Q229601	281851250	n84160046	Longin le Centurion	Longinus	biblissima:Q229601	tlg0560	name-search	yes	urn:cite:perseus:author.844.1	
+tlg0561	Longus	author		Q314949	Q10541	163408645	n50043501	Longus	Longus	biblissima:Q10541	tlg0561	lccn+viaf		urn:cite:perseus:author.846.1	
+tlg0562	Marcus Aurelius	author		Q1430	Q11157	102895066	n80051702	Marc Aurèle	Marcus Aurelius	biblissima:Q11157	tlg0562	lccn+viaf+wikipedia		urn:cite:perseus:author.892.1	
+tlg0612	Dio Chrysostom	author		Q334457	Q3889	100906841	n79059104	Dion de Pruse	Dio	biblissima:Q3889	tlg0612	lccn+viaf+wikipedia		urn:cite:perseus:author.479.1	
+tlg0613	Demetrius of Phaleron	author		Q313286	Q3687	88933794		Démétrios de Phalère	Demetrius	biblissima:Q3687	tlg0613	wikipedia		urn:cite:perseus:author.455.1	
+tlg0627	Hippocrates	author		Q5264	Q7045	287984736	n79005643	Hippocrate	Hippocrates	biblissima:Q7045	tlg0627	lccn+viaf+wikipedia		urn:cite:perseus:author.739.1	
+tlg0638	Philostratus the Athenian	author		Q2274948	Q13834	103210101	n50012277	Philostrate d'Athènes	Philostratus	biblissima:Q13834	tlg0638	lccn+wikipedia		urn:cite:perseus:author.1108.1	
+tlg0641	Xenophon of Ephesus	author		Q463564	Q16661	83987541	n80051712	Xénophon d'Éphèse	Xenophon	biblissima:Q16661	tlg0641	lccn+viaf+wikipedia		urn:cite:perseus:author.1498.1	
+tlg0646	Pseudo-Justinus Martyr	pseudo	?Justinus Martyr			120152370			Pseudo-Justinus	viaf:120152370	pseudo-justinus		yes	urn:cite:perseus:author.2383.1	
+tlg0647	Tryphiodorus	author		Q1371938	Q16282	87464456	n96107319	Tryphiodore	Tryphiodorus	biblissima:Q16282	tlg0647	viaf+wikipedia		urn:cite:perseus:author.1428.1	
+tlg0648	Onasander	author		Q373042	Q13036	285771738	nr93019118	Onosandre	Onasander	biblissima:Q13036	tlg0648	lccn+viaf+wikipedia		urn:cite:perseus:author.1012.1	
+tlg0652	Philostratus Minor	author		Q1231472		14850802	n2007039388	Philostrate le Jeune	Philostratus	viaf:14850802	tlg0652	lccn+viaf+wikipedia		urn:cite:perseus:author.1107.1	
+tlg0653	Aratus Solensis	author		Q180671	Q1678	13120904	n82138923	Aratos de Soles	Aratus	biblissima:Q1678	tlg0653	lccn+wikipedia		urn:cite:perseus:author.166.1	
+tlg0655	Parthenius of Nicaea	author		Q729109	Q13236	289787117	nr90020302	Parthénios de Nicée	Parthenius	biblissima:Q13236	tlg0655	lccn+viaf+wikipedia		urn:cite:perseus:author.1044.1	
+tlg0719	Aretaeus of Cappadocia	author		Q505931	Q1707	60528301	n85229153	Arétée	Aretaeus	biblissima:Q1707	tlg0719	lccn+wikipedia		urn:cite:perseus:author.179.1	
+tlg1216	Barnabae Epistula	author				184315487			Barnabae Epistula	viaf:184315487	tlg1216		yes	urn:cite:perseus:cattg.1891.1	
+tlg1271	Clemens Romanus (Clement of Rome)	author		Q42887	Q3255	100251470	n50066852	Clément de Rome	Clement	biblissima:Q3255	tlg1271	lccn		urn:cite:perseus:author.2378.1	
+tlg1311	Didache	author		Q210752		175439370	n87146193	Didachè	Didache	viaf:175439370	tlg1311	name-search	yes	urn:cite:perseus:author.2379.1	
+tlg1389	Harpocration	author		Q721412	Q6597	211435698	no88000799	Valerius Harpocration	Harpocration, Valerius	biblissima:Q6597	tlg1389	lccn+viaf+wikipedia		urn:cite:perseus:author.685.1	
+tlg1419	Hermas, 2nd cent.	author		Q1799472	Q6913	268473208		Hermas	Hermas	biblissima:Q6913	tlg1419	viaf+wikipedia		urn:cite:perseus:author.2380.1	
+tlg1443	Ignatius of Antioch	author		Q44170	Q7288	267432724	n50081749	Ignace d'Antioche	Ignatius	biblissima:Q7288	tlg1443	lccn+viaf+wikipedia		urn:cite:perseus:author.2381.1	
+tlg1484	Martyrium Polycarpi	author		Q1909841		179423360		Martyre de Polycarpe	Martyrium Polycarpi	viaf:179423360	tlg1484	name-search	yes	urn:cite:perseus:cattg.2115.1	
+tlg1600	Philostratus Sophista	author		Q691292	Q13833	14850802	n83048123	Philostrate de Lemnos	Philostratus	biblissima:Q13833	tlg1600	wikipedia-conflict	yes	urn:cite:perseus:author.1109.1	
+tlg1622	Polycarp	author		Q192371	Q14227	2475604		Polycarpe de Smyrne	Polycarp	biblissima:Q14227	tlg1622	viaf+wikipedia			
+tlg1799	Euclid	author		Q8747	Q4433	176184097	n50043341	Euclide	Euclid	biblissima:Q4433	tlg1799	lccn+viaf+wikipedia		urn:cite:perseus:author.579.1	
+tlg2003	Julian, Emperor of Rome	author		Q33941	Q9933	57406701	n79067875	Julien	Julian	biblissima:Q9933	tlg2003	lccn+viaf		urn:cite:perseus:author.794.1	
+tlg2018	Eusebius of Caesarea	author		Q142999	Q4484	4929593	n79150225	Eusèbe de Césarée	Eusebius	biblissima:Q4484	tlg2018	lccn+viaf		urn:cite:perseus:author.603.1	
+tlg2040	Basil, Saint, Bishop of Caesarea	author		Q44258	Q2231	88967224	n80004066	Basile de Césarée	Basil	biblissima:Q2231	tlg2040	lccn+viaf+wikipedia		urn:cite:perseus:author.1513.1	
+tlg2045	Nonnus of Panopolis	author		Q312916	Q12964	34461071	n81094864	Nonnos de Panopolis	Nonnus	biblissima:Q12964	tlg2045	lccn+viaf+wikipedia		urn:cite:perseus:author.997.1	
+tlg2046	Quintus Smyrnaeus	author		Q352702	Q14472	76294608	n84058406	Quintus de Smyrne	Quintus	biblissima:Q14472	tlg2046	lccn+viaf+wikipedia		urn:cite:perseus:author.1212.1	
+tlg2934	John of Damascus, Saint	author		Q51884	Q8387	44435485	n80032173	Jean Damascène	John	biblissima:Q8387	tlg2934	lccn+viaf+wikipedia		urn:cite:perseus:author.790.1	
+tlg3135	Zonaras	author		Q32052	Q8807	165059778	n86017321	Jean Zonaras	Zonaras, Joannes	biblissima:Q8807	tlg3135	lccn+viaf		urn:cite:perseus:author.1508.1	
+tlg4029	Procopius	author		Q186153	Q14286	89376420	n50025184	Procope de Césarée	Procopius	biblissima:Q14286	tlg4029	lccn+viaf+wikipedia		urn:cite:perseus:author.1697.1	
+tlg4036	Proclus	author		Q271809	Q14283	102369543	n79007198	Proclus	Proclus	biblissima:Q14283	tlg4036	lccn+viaf+wikipedia		urn:cite:perseus:author.1184.1	
+tlg4081	Colluthus of Lycopolis	author		Q1779484	Q3292	62351876	n85310974	Coluthos	Colluthus	biblissima:Q3292	tlg4081	lccn+viaf		urn:cite:perseus:author.393.1	
+tlg4091	Callistratus	author		Q713482	Q2714	100211931	n85185866	Callistrate	Callistratus	biblissima:Q2714	tlg4091	lccn+viaf+wikipedia		urn:cite:perseus:author.313.1	
+tlg7000	Greek Anthology	author		Q8934183		185359158		Anthologie grecque	Greek Anthology	viaf:185359158	tlg7000	name-search	yes	urn:cite:perseus:cattg.1113.1	
