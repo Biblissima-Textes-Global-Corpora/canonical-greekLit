@@ -60,19 +60,11 @@
 <p>optical character recognition</p>
 </correction>
 </editorialDecl>
-    <refsDecl n="CTS">
-        <cRefPattern n="section"  matchPattern="(\w+)"
-            replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
-            <p>This pointer pattern extracts section.</p>
-        </cRefPattern>
-    </refsDecl>
 <!-- <refsDecl doctype="TEI.2">
 <state unit="section" n="chunk"/>
 </refsDecl>-->
-<refsDecl xml:id="CTS">
-  <citeStructure match="/TEI/text/body" use="@xml:base">
-    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
-  </citeStructure>
+<refsDecl n="default" default="true">
+  <citeStructure match="/TEI/text/body/div/div" use="@n" unit="section" />
 </refsDecl>
 </encodingDesc>
 <profileDesc>
@@ -86,12 +78,12 @@
 </teiHeader>
 
 <text xml:lang="grc">
-<body xml:base="urn:cts:greekLit:tlg0062.tlg057.perseus-grc3">
+<body>
 <div n="urn:cts:greekLit:tlg0062.tlg057.perseus-grc3" type="edition" xml:lang="grc">
 <pb n="v.6.p.154"/>
 <head>ΖΕΥΞΙΣ Η ΑΝΤΙΟΧΟΣ</head>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg057.perseus-grc3" n="1"><p> Ἔναγχος ἐγὼ μὲν ὑμῖν δείξας τὸν λόγον ἀπῄειν
+<div type="textpart" subtype="section" n="1"><p> Ἔναγχος ἐγὼ μὲν ὑμῖν δείξας τὸν λόγον ἀπῄειν
 οἴκαδε, προσιόντες δέ μοι τῶν ἀκηκοότων πολλοὶ
 (κωλύει γὰρ οὐδέν οἶμαι καὶ τὰ τοιαῦτα πρὸς
 φίλους ἤδη ὄντας ὑμᾶς λέγειν)—προσιόντες οὖν
@@ -117,7 +109,7 @@
 τὰ ἄλλα;
 </p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg057.perseus-grc3" n="2"><p> Πλὴν ἐμέ γε (εἰρήσεται γάρ) οὐ μετρίως ἠνία ὁ
+<div type="textpart" subtype="section" n="2"><p> Πλὴν ἐμέ γε (εἰρήσεται γάρ) οὐ μετρίως ἠνία ὁ
 ἔπαινος αὐτῶν, καὶ ἐπειδή ποτε ἀπελθόντων κατ'
 ἐμαυτὸν ἐγενόμην ἐκεῖνα ἐνενόουν· οὐκοῦν τοῦτο
 μόνον χάριεν τοῖς ἐμοῖς ἔνεστιν, ὅτι μὴ συνήθη
@@ -151,7 +143,7 @@
 τινος ἔπαινον ἐπαινεῖσθαι πρὸς αὐτῶν.
 </p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg057.perseus-grc3" n="3"><p> Ἐθέλω γοῦν ὑμῖν καὶ τὸ τοῦ γραφέως διηγήσασθαι.
+<div type="textpart" subtype="section" n="3"><p> Ἐθέλω γοῦν ὑμῖν καὶ τὸ τοῦ γραφέως διηγήσασθαι.
 ὁ Ζεῦξις ἐκεῖνος ἄριστος γραφέων γενόμενος
 τὰ δημώδη καὶ τὰ κοινὰ ταῦτα οὐκ ἔγραφεν,
 ἢ ὅσα πάνυ ὀλίγα, ἥρωας ἢ θεοὺς ἢ πολέμους, ἀεὶ
@@ -182,7 +174,7 @@
 νῦν πρὸς τὸ σαφέστερον δηλῶσαι συναγωνίσαιτο.
 </p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg057.perseus-grc3" n="4"><p> Ἐπὶ χλόης εὐθαλοῦς ἡ Κένταυρος αὕτη πεποίηται
+<div type="textpart" subtype="section" n="4"><p> Ἐπὶ χλόης εὐθαλοῦς ἡ Κένταυρος αὕτη πεποίηται
 ὅλῃ μὲν τῇ ἵππῳ χαμαὶ κειμένη, καὶ ἀποτέτανται
 εἰς τοὐπίσω οἱ πόδες· τὸ δὲ γυναικεῖον ὅσον
 αὐτῆς ἠρέμα ἐπεγήγερται
@@ -207,7 +199,7 @@
 <pb n="v.6.p.160"/>
 </p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg057.perseus-grc3" n="5"><p> Τὰ μὲν οὖν ἄλλα τῆς γραφῆς, ἐφ' ὅσα τοῖς
+<div type="textpart" subtype="section" n="5"><p> Τὰ μὲν οὖν ἄλλα τῆς γραφῆς, ἐφ' ὅσα τοῖς
 ἰδιώταις ἡμῖν οὐ πάντη ἐμφανῆ ὄντα τὴν ὅλην
 ἔχει ὅμως δύναμιν τῆς τέχνης—οἷον τὸ ἀποτεῖναι
 τὰς γραμμὰς ἐς τὸ εὐθύτατον καὶ τῶν χρωμάτων
@@ -228,7 +220,7 @@
 ὅλον ὄρειόν τι καὶ ἀνήμερον.
 </p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg057.perseus-grc3" n="6"><p> Τοιοῦτον μὲν ἐκεῖνον. τὴν θήλειαν δὲ ἵππου τε
+<div type="textpart" subtype="section" n="6"><p> Τοιοῦτον μὲν ἐκεῖνον. τὴν θήλειαν δὲ ἵππου τε
 <note xml:lang="mul" n="6.160.2">τε Fritzsche: γε MSS.</note>
 
 τῆς καλλίστης, οἷαι μάλιστα αἱ Θετταλαί εἰσιν,
@@ -253,7 +245,7 @@
 τῇ μητρὶ προσιστάμενοι.
 </p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg057.perseus-grc3" n="7"><p> Ταῦτα δ’ οὖν ἐπιδειξάμενος ὁ Ζεῦξις αὐτὸς μὲν
+<div type="textpart" subtype="section" n="7"><p> Ταῦτα δ’ οὖν ἐπιδειξάμενος ὁ Ζεῦξις αὐτὸς μὲν
 ᾤετο ἐκπλήξειν τοὺς ὁρῶντας ἐπὶ τῇ τέχνῃ, οἱ δὲ
 αὐτίκα μὲν ἐβόων—ἢ τί γὰρ ἂν ἐποίουν καλλίστῳ
 θεάματι ἐντυγχάνοντες; ἐπῄνουν δὲ μάλιστα πάντες
@@ -275,7 +267,7 @@
 τῶν ἔργων ἡ τῆς ὑποθέσεως καινοτομία.
 </p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg057.perseus-grc3" n="8"><p> Ὁ μὲν οὖν Ζεῦξις οὕτως, ὀργιλώτερον ἴσως.
+<div type="textpart" subtype="section" n="8"><p> Ὁ μὲν οὖν Ζεῦξις οὕτως, ὀργιλώτερον ἴσως.
 Ἀντίοχος δὲ ὁ σωτὴρ ἐπικληθεὶς καὶ οὗτος
 ὅμοιόν τι παθεῖν λέγεται ἐν τῇ πρὸς Γαλάτας
 μάχῃ. εἰ βούλεσθε, διηγήσομαι καὶ τοῦτο, ὁποῖον
@@ -302,7 +294,7 @@
 τοῦ πολέμου.
 </p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg057.perseus-grc3" n="9"><p> Ἀλλὰ Θεοδότας ὁ Ῥόδιος, ἀνὴρ γενναῖος καὶ
+<div type="textpart" subtype="section" n="9"><p> Ἀλλὰ Θεοδότας ὁ Ῥόδιος, ἀνὴρ γενναῖος καὶ
 τακτικῶν ἔμπειρος, οὐκ εἴα παρὼν ἀθυμεῖν. καὶ
 ἦσαν γὰρ ἑκκαίδεκα ἐλέφαντες τῷ Ἀντιόχῳ.
 τούτους ἐκέλευσεν ὁ Θεοδότας τέως μὲν ἔχειν ὡς
@@ -319,7 +311,7 @@
 ἐς τοὺς Γαλάτας αὖθις ἐμπεσοῦνται φεύγοντες.
  καὶ οὕτως ἐγένετο.</p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg057.perseus-grc3" n="10"><p>οὐ γὰρ πρότερον ἰδόντες
+<div type="textpart" subtype="section" n="10"><p>οὐ γὰρ πρότερον ἰδόντες
 ἐλέφαντα οὔτε αὐτοὶ Γαλάται οὔτε οἱ ἵπποι αὐτῶν
 οὕτω πρὸς τὸ παράδοξον τῆς ὄψεως ἐταράχθησαν,
 ὥστε πόρρω ἔτι τῶν θηρίων ὄντων ἐπεὶ μόνον
@@ -349,7 +341,7 @@
 παραδιδόασι τῷ Ἀντιόχῳ τὴν νίκην.
 </p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg057.perseus-grc3" n="11"><p> Οἱ Γαλάται δὲ οἱ μὲν ἐτεθνήκεσαν, πολλοῦ τοῦ
+<div type="textpart" subtype="section" n="11"><p> Οἱ Γαλάται δὲ οἱ μὲν ἐτεθνήκεσαν, πολλοῦ τοῦ
 φόνου γενομένου, οἱ δὲ ζῶντες ἐλαμβάνοντο, πλὴν
 πάνυ ὀλίγοι ὁπόσοι ἔφθασαν εἰς τὰ ὄρη ἀναφυγόντες,
 οἱ Μακεδόνες δὲ ὅσοι σὺν Ἀντιόχῳ ἦσαν,
@@ -363,7 +355,7 @@
 ἄλλο μηδέν, ἐλέφαντα δὲ μόνον ἐγκολάψαι.
 </p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg057.perseus-grc3" n="12"><p> Ὥρα τοίνυν με σκοπεῖν μὴ καὶ τοὐμὸν ὅμοιον ᾖ
+<div type="textpart" subtype="section" n="12"><p> Ὥρα τοίνυν με σκοπεῖν μὴ καὶ τοὐμὸν ὅμοιον ᾖ
 
 </p></div></div></body></text></TEI>
 

@@ -47,24 +47,12 @@
 			</sourceDesc>
 		</fileDesc>
 		<encodingDesc>
-			<refsDecl n="CTS">
-				<cRefPattern n="section"
-					matchPattern="(\w+)"
-					replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
-					<p>This pointer pattern extracts section</p>
-				</cRefPattern>
-			</refsDecl>
-			<refsDecl>
-				<refState unit="section"/>
-			</refsDecl>
 			<editorialDecl>
 				<quotation marks="none"/>
 			</editorialDecl>
-				<refsDecl xml:id="CTS">
-		  <citeStructure match="/TEI/text/body" use="@xml:base">
-		    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
-		  </citeStructure>
-		</refsDecl>
+				<refsDecl n="default" default="true">
+				  <citeStructure match="/TEI/text/body/div/div" use="@n" unit="section" />
+				</refsDecl>
 </encodingDesc>
 		<profileDesc>
 			<langUsage>
@@ -82,7 +70,7 @@
 	</teiHeader>
 	
 	<text xml:lang="grc">
-		<body xml:base="urn:cts:greekLit:tlg0014.tlg057.perseus-grc2">
+		<body>
 			<div n="urn:cts:greekLit:tlg0014.tlg057.perseus-grc2" type="edition" xml:lang="grc">
 				
 				<div type="textpart" subtype="section" n="1"><p rend="indent">πολλὰ καὶ ψευδῆ κατηγορηκότος ἡμῶν Εὐβουλίδου, καὶ βλασφημίας οὔτε προσηκούσας οὔτε δικαίας πεποιημένου, πειράσομαι τἀληθῆ καὶ τὰ δίκαια λέγων, ὦ ἄνδρες δικασταί, δεῖξαι καὶ μετὸν τῆς πόλεως ἡμῖν καὶ πεπονθότʼ ἐμαυτὸν οὐχὶ προσήκονθʼ ὑπὸ τούτου. δέομαι δʼ ἁπάντων ὑμῶν, ὦ ἄνδρες δικασταί, καὶ ἱκετεύω καὶ ἀντιβολῶ, λογισαμένους τό τε μέγεθος τοῦ παρόντος ἀγῶνος καὶ τὴν αἰσχύνην μεθʼ ἧς ὑπάρχει τοῖς ἁλισκομένοις ἀπολωλέναι, ἀκοῦσαι καὶ ἐμοῦ σιωπῇ, μάλιστα μέν, εἰ δυνατόν, μετὰ πλείονος εὐνοίας ἢ τούτου (τοῖς γὰρ ἐν κινδύνῳ καθεστηκόσιν εἰκὸς εὐνοϊκωτέρους ὑπάρχειν), εἰ δὲ μή, μετά γε τῆς ἴσης. συμβαίνει δέ μοι τὸ μὲν καθʼ ἡμᾶς, </p> </div> 

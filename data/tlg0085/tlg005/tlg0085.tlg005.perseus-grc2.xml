@@ -47,23 +47,12 @@
       </fileDesc>
       <encodingDesc>
          <editorialDecl><quotation marks="none"/></editorialDecl>
-         <refsDecl n="CTS">
-            <cRefPattern n="line" matchPattern="(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div//tei:l[@n='$1'])">
-               <p>This pointer pattern extracts line</p>
-            </cRefPattern>
-            
-         </refsDecl>
-            <refsDecl xml:id="CTS">
-        <citeStructure match="/TEI/text/body" use="@xml:base">
-          <citeStructure unit="scene" delim=":" match="div/div[@type]" use="concat((.//l)[1]/@n, '-', (.//l)[last()]/@n)" n="chunk"/>
-        </citeStructure>
-      </refsDecl>
-
-            <refsDecl xml:id="CTS-card">
-                <citeStructure match="/TEI/text/body" use="@xml:base">
-                    <citeStructure unit="card" delim=":" match="div//milestone[@unit='card']"
+            <refsDecl n="default" default="true">
+              <citeStructure match="/TEI/text/body/div//l" use="@n" unit="line" />
+            </refsDecl>
+            <refsDecl n="card">
+<citeStructure unit="card" match="/TEI/text/body/div//dap:self-closing(milestone[@unit='card'])"
                         use="@n" n="chunk" />
-                </citeStructure>
             </refsDecl>
 </encodingDesc>
       <profileDesc>
@@ -106,7 +95,7 @@
       </revisionDesc>
    </teiHeader>
    <text xml:lang="grc">
-      <body xml:base="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2">
+      <body>
          <div n="urn:cts:greekLit:tlg0085.tlg005.perseus-grc2" type="edition" xml:lang="grc">
             <div type="textpart" subtype="episode">
                <milestone ed="p" n="1" unit="card"/>

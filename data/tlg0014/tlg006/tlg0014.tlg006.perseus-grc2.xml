@@ -51,25 +51,13 @@
 		</fileDesc>
 
 		<encodingDesc>
-			<refsDecl n="CTS">
-				<cRefPattern n="section"
-					matchPattern="(\w+)"
-					replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
-					<p>This pointer pattern extracts section</p>
-				</cRefPattern>
-			</refsDecl>
 			
-			<refsDecl>
-				<refState unit="section"/>
-			</refsDecl>
 			<editorialDecl>
 				<quotation marks="none"/>
 			</editorialDecl>
-				<refsDecl xml:id="CTS">
-		  <citeStructure match="/TEI/text/body" use="@xml:base">
-		    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
-		  </citeStructure>
-		</refsDecl>
+				<refsDecl n="default" default="true">
+				  <citeStructure match="/TEI/text/body/div/div" use="@n" unit="section" />
+				</refsDecl>
 </encodingDesc>
 		<profileDesc>
 			<langUsage>
@@ -89,7 +77,7 @@
 	</teiHeader>
 	
 	<text xml:lang="grc">
-		<body xml:base="urn:cts:greekLit:tlg0014.tlg006.perseus-grc2">
+		<body>
 			<div n="urn:cts:greekLit:tlg0014.tlg006.perseus-grc2" type="edition" xml:lang="grc">
 				<div type="textpart" subtype="section" n="1"><p rend="indent">ὅταν, ὦ ἄνδρες Ἀθηναῖοι, λόγοι γίγνωνται περὶ ὧν Φίλιππος πράττει καὶ βιάζεται παρὰ τὴν εἰρήνην, ἀεὶ τοὺς ὑπὲρ ἡμῶν λόγους καὶ δικαίους καὶ φιλανθρώπους ὁρῶ φαινομένους, καὶ λέγειν μὲν ἅπαντας ἀεὶ τὰ δέοντα δοκοῦντας τοὺς κατηγοροῦντας Φιλίππου, γιγνόμενον δʼ οὐδὲν ὡς ἔπος εἰπεῖν τῶν δεόντων, οὐδʼ ὧν εἵνεκα ταῦτʼ ἀκούειν ἄξιον·</p></div> 
 <div type="textpart" subtype="section" n="2"><p>ἀλλʼ εἰς τοῦτʼ ἤδη προηγμένα τυγχάνει πάντα τὰ πράγματα τῇ πόλει, ὥσθʼ ὅσῳ τις ἂν μᾶλλον καὶ φανερώτερον ἐξελέγχῃ Φίλιππον καὶ τὴν πρὸς ὑμᾶς εἰρήνην παραβαίνοντα καὶ πᾶσι τοῖς Ἕλλησιν ἐπιβουλεύοντα, τοσούτῳ τὸ τί χρὴ ποιεῖν συμβουλεῦσαι χαλεπώτερον.</p></div> 

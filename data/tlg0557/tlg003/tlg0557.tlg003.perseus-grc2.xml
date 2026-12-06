@@ -51,17 +51,8 @@
         </fileDesc>
 
         <encodingDesc>
-            <refsDecl n="CTS">
-                <cRefPattern n="fragment" matchPattern="(\w+)"
-                    replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
-                    <p>This pointer pattern extracts fragment.</p>
-                </cRefPattern>
-            </refsDecl>
-            <refsDecl xml:id="CTS">
-                <citeStructure match="/TEI/text/body" use="@xml:base">
-                    <citeStructure unit="fragment" delim=":" match=".//div[@subtype='fragment']"
-                        use="@n" />
-                </citeStructure>
+            <refsDecl n="default" default="true">
+              <citeStructure match="/TEI/text/body/div/div" use="@n" unit="fragment" />
             </refsDecl>
         </encodingDesc>
 
@@ -77,12 +68,11 @@
     </teiHeader>
 
     <text xml:lang="grc">
-        <body xml:base="urn:cts:greekLit:tlg0557.tlg003.perseus-grc2">
+        <body>
             <div n="urn:cts:greekLit:tlg0557.tlg003.perseus-grc2" type="edition" xml:lang="grc">
                 <head xml:lang="lat">Fragmenta Dissertationum Epictetearum sive ab Arriano sive ab
                     Aliis Digestarum</head>
-                <div type="textpart" subtype="fragment"
-                    xml:base="urn:cts:greekLit:tlg0557.tlg003.perseus-grc2" n="1">
+                <div type="textpart" subtype="fragment" n="1">
                     <head>Ἀρριανοῦ Ἐπικτητείου πρὸς τὸν περὶ οὐσίας</head>
                     <p rend="align(indent)">τί μοι μέλει, φησί, πότερον ἐξ ἀτόμων ἢ ἐξ ἀμερῶν ἢ ἐκ
                         πυρὸς καὶ γῆς συνέστηκε τὰ ὄντα; οὐ γὰρ ἀρκεῖ μαθεῖν τὴν οὐσίαν τοῦ ἀγαθοῦ
@@ -100,15 +90,13 @@
                         ὑπὸ τῆς φύσεως. — τίνος οὔσης καὶ πῶς διοικούσης τὰ ὅλα καὶ πότερον οὔσης ἢ
                         μή, ταῦτα οὐκέτι ἀναγκαῖον πολυπραγμονεῖν;</p>
                 </div>
-                <div type="textpart" subtype="fragment"
-                    xml:base="urn:cts:greekLit:tlg0557.tlg003.perseus-grc2" n="2">
+                <div type="textpart" subtype="fragment" n="2">
                     <p>Ἀρριανοῦ Ἐπικτητείου.</p>
                     <p rend="align(indent)">ὁ τοῖς παροῦσι καὶ δεδομένοις ὑπὸ τῆς τύχης δυσχεραίνων
                         ἰδιώτης ἐν βίῳ, ὁ δὲ ταῦτα γενναίως φέρων καὶ εὐλογίστω † τὰ ἀπʼ αὐτῶν †
                         ἀνὴρ ἀγαθὸς ἄξιος νομίζεσθαι.</p>
                 </div>
-                <div type="textpart" subtype="fragment"
-                    xml:base="urn:cts:greekLit:tlg0557.tlg003.perseus-grc2" n="3">
+                <div type="textpart" subtype="fragment" n="3">
                     <p>τοῦ αὐτοῦ.</p>
                     <p rend="align(indent)">πάντα ὑπακούει τῷ κόσμῳ καὶ ὑπηρετεῖ καὶ γῆ καὶ θάλασσα
                         καὶ ἥλιος καὶ τὰ λοιπὰ ἄστρα καὶ τὰ γῆς φυτὰ καὶ ζῷα· ὑπακούει δὲ αὐτῷ καὶ
@@ -119,8 +107,7 @@
                         συνδιοικῶν. πρὸς δὲ τούτοις καὶ ἡ ἀντίπραξις μετὰ τοῦ ἀλόγου καὶ πλέον οὐδὲν
                         ποιοῦσα πλὴν τὸ διακενῆς σπᾶσθαι καὶ περιπίπτειν ὀδύναις καὶ λύπαις ποιεῖ.</p>
                 </div>
-                <div type="textpart" subtype="fragment"
-                    xml:base="urn:cts:greekLit:tlg0557.tlg003.perseus-grc2" n="4">
+                <div type="textpart" subtype="fragment" n="4">
                     <p>Ῥούφου ἐκ τῶν Ἐπικτήτου περὶ φιλίας.</p>
                     <p rend="align(indent)">τῶν ὄντων τὰ μὲν ἐφʼ ἡμῖν ἔθετο ὁ θεός, τὰ δʼ οὐκ ἐφʼ
                         ἡμῖν. ἐφʼ ἡμῖν μὲν τὸ κάλλιστον καὶ σπουδαιότατον, ᾧ δὴ καὶ αὐτὸς εὐδαίμων
@@ -132,8 +119,7 @@
                         εἴτε τῶν παίδων δέοιτο εἴτε τῆς πατρίδος εἴτε τοῦ σώματος εἴτε ὁτουοῦν,
                         ἀσμένους παραχωρεῖν.</p>
                 </div>
-                <div type="textpart" subtype="fragment"
-                    xml:base="urn:cts:greekLit:tlg0557.tlg003.perseus-grc2" n="5">
+                <div type="textpart" subtype="fragment" n="5">
                     <p>Ῥούφου ἐκ τοῦ Ἐπικτήτου περὶ φιλίας.</p>
                     <p rend="align(indent)">τὸ δὲ Λυκούργου τοῦ Λακεδαιμονίου τίς ἡμῶν οὐ θαυμάζει;
                         πηρωθεὶς γὰρ ὑπό τινος τῶν πολιτῶν τῶν ὀφθαλμῶν τὸν ἕτερον καὶ παραλαβὼν τὸν
@@ -142,22 +128,19 @@
                         θέατρον. θαυμαζόντων δὲ τῶν Λακεδαιμονίων <q>τοῦτον μέντοι λαβών,</q> ἔφη, <q>παρʼ
                         ὑμῶν ὑβριστὴν καὶ βίαιον ἀποδίδωμι ὑμῖν ἐπιεικῆ καὶ δημοτικόν.</q></p>
                 </div>
-                <div type="textpart" subtype="fragment"
-                    xml:base="urn:cts:greekLit:tlg0557.tlg003.perseus-grc2" n="6">
+                <div type="textpart" subtype="fragment" n="6">
                     <p>Ῥούφου ἐκ τοῦ Ἐπικτήτου περὶ φιλίας.</p>
                     <p rend="align(indent)">ἀλλὰ παντὸς μᾶλλον τῆς μὲν φύσεως ἐκεῖνο τὸ ἔργον
                         συνδῆσαι καὶ συναρμόσαι τὴν ὁρμὴν τῇ τοῦ προσήκοντος καὶ ὠφελίμου φαντασίᾳ. </p>
                 </div>
-                <div type="textpart" subtype="fragment"
-                    xml:base="urn:cts:greekLit:tlg0557.tlg003.perseus-grc2" n="7">
+                <div type="textpart" subtype="fragment" n="7">
                     <p>τοῦ αὐτοῦ.</p>
                     <p rend="align(indent)">τὸ δὲ οἴεσθαι εὐκαταφρονήτους τοῖς ἄλλοις ἔσεσθαι, ἐὰν
                         μὴ τοὺς πρώτους ἐχθροὺς παντὶ τρόπῳ βλάψωμεν, σφόδρα ἀγεννῶν καὶ ἀνοήτων
                         ἀνθρώπων. φαμὲν γὰρ τὸν εὐκαταφρόνητον νοεῖσθαι μὲν καὶ κατὰ τὸ ἀδύνατον
                         εἶναι βλάψαι· ἀλλὰ πολὺ μᾶλλον νοεῖται κατὰ τὸ ἀδύνατον εἶναι ὠφελεῖν.</p>
                 </div>
-                <div type="textpart" subtype="fragment"
-                    xml:base="urn:cts:greekLit:tlg0557.tlg003.perseus-grc2" n="8">
+                <div type="textpart" subtype="fragment" n="8">
                     <p>Ῥούφου ἐκ τῶν Ἐπικτήτου περὶ φιλίας.</p>
                     <p rend="align(indent)">ὅτι τοιαύτη ἡ τοῦ κόσμου φύσις καὶ ἦν καὶ ἔστι καὶ ἔσται
                         καὶ οὐχ οἷόν τε ἄλλως γίγνεσθαι τὰ γιγνόμενα ἢ ὡς νῦν ἔχει· καὶ ὅτι ταύτης
@@ -168,8 +151,7 @@
                         ἐὰν πρὸς ταῦτά τις ἐπιχειρῇ ῥέπειν τὸν νοῦν καὶ πείθειν ἑαυτὸν ἑκόντα
                         δέχεσθαι τὰ ἀναγκαῖα, πάνυ μετρίως καὶ μουσικῶς διαβιώσεται τὸν βίον.</p>
                 </div>
-                <div type="textpart" subtype="fragment"
-                    xml:base="urn:cts:greekLit:tlg0557.tlg003.perseus-grc2" n="10">
+                <div type="textpart" subtype="fragment" n="10">
                     <p>
                         <q>ἄνευ τοῦ πράττειν, μέχρι τοῦ λέγειν</q>
                     </p>
@@ -185,8 +167,7 @@
                         <q>ἀπέχου.</q>
                     </p>
                 </div>
-                <div type="textpart" subtype="fragment"
-                    xml:base="urn:cts:greekLit:tlg0557.tlg003.perseus-grc2" n="11">
+                <div type="textpart" subtype="fragment" n="11">
                     <p>ἐκ τῶν Ἀρριανοῦ προτρεπτικῶν ὁμιλιῶν.</p>
                     <p rend="align(indent)">ἀλλὰ δὴ Σωκράτης Ἀρχελάου μεταπεμπομένου αὐτὸν ὡς
                         ποιήσοντος πλούσιον ἐκέλευσεν ἀπαγγεῖλαι αὐτῷ διότι <q>Ἀθήνησι τέσσαρές εἰσι
@@ -198,8 +179,7 @@
                         καλῶς; οὐδὲ τὸν Ὀδυσσέα μιμήσεται, ὃς καὶ ἐν τοῖς ῥάκεσιν οὐδὲν μεῖον
                         διέπρεπεν ἢ ἐν τῇ οὔλῃ χλαίνῃ τῇ πορφυρᾷ;</p>
                 </div>
-                <div type="textpart" subtype="fragment"
-                    xml:base="urn:cts:greekLit:tlg0557.tlg003.perseus-grc2" n="12">
+                <div type="textpart" subtype="fragment" n="12">
                     <p>Ἀρριανοῦ.</p>
                     <p rend="align(indent)">Μεγαλόθυμοι πρᾴως εἰσί τινες ἡσυχῇ καὶ οἷον ἀοργήτως
                         πράττοντες ὅσα καὶ οἱ σφόδρα τῷ θυμῷ φερόμενοι. φυλακτέον οὖν καὶ τὸ τούτων
@@ -207,8 +187,7 @@
                         κόρον τῆς τιμωρίας λαμβάνουσιν, οἱ δὲ εἰς μακρὸν παρατείνουσιν ὡς οἱ λεπτῶς
                         πυρέττοντες.</p>
                 </div>
-                <div type="textpart" subtype="fragment"
-                    xml:base="urn:cts:greekLit:tlg0557.tlg003.perseus-grc2" n="13">
+                <div type="textpart" subtype="fragment" n="13">
                     <p>ἐκ τῶν Ἐπικτήτου ἀπομνημονευμάτων.</p>
                     <p rend="align(indent)">ἀλλʼ ὁρῶ, φησί τις, τοὺς καλοὺς καὶ ἀγαθοὺς καὶ λιμῷ καὶ
                         ῥίγει ἀπολλυμένους. — τοὺς δὲ μὴ καλοὺς καὶ μὴ ἀγαθοὺς οὐχ ὁρᾷς τρυφῇ καὶ
@@ -220,8 +199,7 @@
                         εἶεν. ἐγὼ μὲν γάρ φημι πολὺ <del>αἱ</del> διαφέρειν μᾶλλον ἀρετὴν † κακίας ἢ
                         ὀφθαλμοὶ ὀνύχων διαφέρουσιν.</p>
                 </div>
-                <div type="textpart" subtype="fragment"
-                    xml:base="urn:cts:greekLit:tlg0557.tlg003.perseus-grc2" n="14">
+                <div type="textpart" subtype="fragment" n="14">
                     <p>ἐκ τῶν Ἐπικτήτου ἀπομνημονευμάτων.</p>
                     <p rend="align(indent)"><gap reason="lost" rend=" . . . . . " /> τοὺς δυσχερεῖς
                         δὲ φιλοσόφους εἰς μέσον ἄγοντες, οἷς οὐ δοκεῖ κατὰ φύσιν ἡδονὴ εἶναι, ἀλλʼ
@@ -232,8 +210,7 @@
                         αἰσχρὸν λέγειν. τοῦτό με τὸ κίνημα οὐκ ἐᾷ τὴν ἡδονὴν θέσθαι ἀγαθὸν καὶ τέλος
                         τοῦ βίου.</p>
                 </div>
-                <div type="textpart" subtype="fragment"
-                    xml:base="urn:cts:greekLit:tlg0557.tlg003.perseus-grc2" n="15">
+                <div type="textpart" subtype="fragment" n="15">
                     <p>ἐκ τῶν Ἐπικτήτου ἀπομνημονευμάτων.</p>
                     <p rend="align(indent)">ἐν Ῥώμῃ αἱ γυναῖκες μετὰ χεῖρας ἔχουσι τὴν Πλάτωνος
                         Πολιτείαν, ὅτι κοινὰς ἀξιοῖ εἶναι τὰς γυναῖκας. τοῖς γὰρ ῥήμασι προσέχουσι
@@ -243,23 +220,20 @@
                         τοῖς ἑαυτῶν ἁμαρτήμασι πορίζοντες· ἐπεί τοι φιλοσοφία φησίν, ὅτι οὐδὲ τὸν
                         δάκτυλον ἐκτείνειν εἰκῇ προσήκει.</p>
                 </div>
-                <div type="textpart" subtype="fragment"
-                    xml:base="urn:cts:greekLit:tlg0557.tlg003.perseus-grc2" n="16">
+                <div type="textpart" subtype="fragment" n="16">
                     <p>ἐκ τῶν Ἐπικτήτου ἀπομνημονευμάτων.</p>
                     <p rend="align(indent)">εἰδέναι χρή, ὅτι οὐ ῥᾴδιον δόγμα παραγενέσθαι ἀνθρώπῳ,
                         εἰ μὴ καθʼ ἑκάστην ἡμέραν
                         τὰ αὐτὰ καὶ λέγοι τις καὶ ἀκούοι καὶ ἅμα χρῷτο πρὸς τὸν βίον. </p>
                 </div>
-                <div type="textpart" subtype="fragment"
-                    xml:base="urn:cts:greekLit:tlg0557.tlg003.perseus-grc2" n="17">
+                <div type="textpart" subtype="fragment" n="17">
                     <p>Ἐπικτήτου.</p>
                     <p rend="align(indent)">εἰς συμπόσιον μὲν οὖν παρακληθέντες τῷ παρόντι χρώμεθα·
                         εἰ δέ τις κελεύοι τὸν ὑποδεχόμενον ἰχθῦς αὐτῷ παρατιθέναι ἢ πλακοῦντας,
                         ἄτοπος ἂν δόξειεν. ἐν δὲ τῷ κόσμῳ αἰτοῦμεν τοὺς θεούς, ἃ μὴ διδόασι, καὶ
                         ταῦτα πολλῶν ὄντων, ἅ γε ἡμῖν δεδώκασι. </p>
                 </div>
-                <div type="textpart" subtype="fragment"
-                    xml:base="urn:cts:greekLit:tlg0557.tlg003.perseus-grc2" n="18">
+                <div type="textpart" subtype="fragment" n="18">
                     <p>τοῦ αὐτοῦ.</p>
                     <p rend="align(indent)">χαρίεντες, ἔφη, εἰσὶν οἱ μέγα φρονοῦντες ἐπὶ τοῖς οὐκ
                         ἐφʼ ἡμῖν. <q>ἐγώ,</q> φησί, <q>κρείττων εἰμί σου· ἀγροὺς γὰρ ἔχω πολλούς, σὺ
@@ -271,22 +245,19 @@
                         οὖν ἀνθρώπου μόνου ἀρετὴ οὐκ ἔστιν, ἀλλὰ δεῖ ἡμᾶς εἰς τρίχας ἀφορᾶν καὶ τὰ
                         ἱμάτια καὶ τοὺς πάππους;</p>
                 </div>
-                <div type="textpart" subtype="fragment"
-                    xml:base="urn:cts:greekLit:tlg0557.tlg003.perseus-grc2" n="19">
+                <div type="textpart" subtype="fragment" n="19">
                     <p rend="align(indent)">τῷ μὲν ἰατρῷ μηδὲν συμβουλεύοντι ἄχθονται οἱ κάμνοντες
                         καὶ ἡγοῦνται ἀπεγνῶσθαι ὑπʼ αὐτοῦ· πρὸς δὲ τὸν φιλόσοφον διὰ τί οὐκ ἄν τις
                         οὕτω διατεθείη, ὥστε οἰηθῆναι ἀπεγνῶσθαι ὑπʼ αὐτοῦ σωφρονήσειν, εἰ μηδὲν
                         λέγοι <del>τι</del> πρὸς αὐτὸν τῶν χρησίμων;</p>
                 </div>
-                <div type="textpart" subtype="fragment"
-                    xml:base="urn:cts:greekLit:tlg0557.tlg003.perseus-grc2" n="20">
+                <div type="textpart" subtype="fragment" n="20">
                     <p>τοῦ αὐτοῦ.</p>
                     <p rend="align(indent)">οἱ τὸ σῶμα εὖ διακείμενοι καὶ καύματα καὶ ψύχη
                         ὑπομένουσιν· οὕτω δὲ καὶ οἱ τὴν ψυχὴν καλῶς διακείμενοι καὶ ὀργὴν καὶ λύπην
                         καὶ περιχάρειαν καὶ τὰ ἄλλα πάθη φέρουσιν.</p>
                 </div>
-                <div type="textpart" subtype="fragment"
-                    xml:base="urn:cts:greekLit:tlg0557.tlg003.perseus-grc2" n="21">
+                <div type="textpart" subtype="fragment" n="21">
                     <p>Ἐπικτήτου.</p>
                     <p rend="align(indent)">διὰ τοῦτο ἐπαινεῖν Ἀγριππῖνον δίκαιον, ὅτι πλείστου
                         ἄξιος ἀνὴρ γενόμενος οὐδεπώποτε ἐπῄνεσεν ἑαυτόν, ἀλλʼ εἰ καὶ ἄλλος τις αὐτὸν
@@ -296,16 +267,14 @@
                         ὁ λέγων, ὅτι φεύγειν αὐτὸν κελεύει Νέρων, καὶ ὃς <del>ἔφη</del> <q>οὐκοῦν,</q>
                         εἶπεν, <q>ἐν Ἀρικίᾳ ἀριστήσομεν.</q></p>
                 </div>
-                <div type="textpart" subtype="fragment"
-                    xml:base="urn:cts:greekLit:tlg0557.tlg003.perseus-grc2" n="22">
+                <div type="textpart" subtype="fragment" n="22">
                     <p rend="align(indent)">ὁ Ἀγριππῖνος ἡγεμονεύων ἐπειρᾶτο τοὺς καταδικαζομένους
                         ὑπʼ αὐτοῦ πείθειν, ὅτι προσήκει αὐτοῖς καταδικασθῆναι. οὐ γὰρ ὡς πολέμιος
                         αὐτοῖς, ἔφη, οὐδʼ ὡς λῃστὴς καταφέρω τὴν ψῆφον αὐτῶν, ἀλλʼ ὡς ἐπιμελητὴς καὶ
                         κηδεμών, ὥσπερ καὶ ὁ ἰατρὸς τὸν τεμνόμενον παραμυθεῖται καὶ πείθει παρέχειν
                         ἑαυτόν.</p>
                 </div>
-                <div type="textpart" subtype="fragment"
-                    xml:base="urn:cts:greekLit:tlg0557.tlg003.perseus-grc2" n="23">
+                <div type="textpart" subtype="fragment" n="23">
                     <p>Ἐπικτήτου.</p>
                     <p rend="align(indent)">θαυμαστὴ ἡ φύσις καί, ὥς φησιν ὁ Ξενοφῶν, φιλόζῳος. τὸ
                         γοῦν σῶμα, τὸ πάντων ἀηδέστατον καὶ ῥυπαρώτατον, στέργομεν καὶ θεραπεύομεν·
@@ -321,8 +290,7 @@
                         φιλεῖν <del>αὐτὸ</del> ἡ φύσις σοι δέδωκεν; ἡ δʼ αὐτὴ λέγει <q>ἄφες αὐτὸ ἤδη
                         καὶ μηκέτι πρᾶγμα ἔχε.</q></p>
                 </div>
-                <div type="textpart" subtype="fragment"
-                    xml:base="urn:cts:greekLit:tlg0557.tlg003.perseus-grc2" n="24">
+                <div type="textpart" subtype="fragment" n="24">
                     <p>τοῦ αὐτοῦ.</p>
                     <p rend="align(indent)">ἐὰν νέος τελευτᾷ τὸν βίον †, ἐγκαλεῖ τοῖς θεοῖς †, ὅτι
                         δέον αὐτὸν ἤδη ἀναπεπαῦσθαι πρᾶγμα ἔχει, καὶ οὐδὲν ἧττον, ὅταν προσίῃ ὁ
@@ -330,82 +298,69 @@
                         ἀπολιπεῖν προθυμίας καὶ ἐπιμελείας. θαυμαστοί, ἔφη, ἄνθρωποι μήτε ζῆν
                         θέλοντες μήτε ἀποθνῄσκειν.</p>
                 </div>
-                <div type="textpart" subtype="fragment"
-                    xml:base="urn:cts:greekLit:tlg0557.tlg003.perseus-grc2" n="25">
+                <div type="textpart" subtype="fragment" n="25">
                     <p>Ἐπικτήτου.</p>
                     <p rend="align(indent)">ὅτῳ μετὰ ἀνατάσεως καὶ ἀπειλῆς ἐπιχειρεῖς, μέμνησο
                         προλέγειν, ὅτι ἥμερος εἶ· καὶ
                         οὐδὲν ἄγριον δράσας ἀμετανόητος καὶ ἀνεύθυνος διαγενήσῃ. </p>
                 </div>
-                <div type="textpart" subtype="fragment"
-                    xml:base="urn:cts:greekLit:tlg0557.tlg003.perseus-grc2" n="26">
+                <div type="textpart" subtype="fragment" n="26">
                     <p rend="align(indent)">ψυχάριον εἶ βαστάζον νεκρόν, ὡς Ἐπίκτητος ἔλεγεν. </p>
                 </div>
-                <div type="textpart" subtype="fragment"
-                    xml:base="urn:cts:greekLit:tlg0557.tlg003.perseus-grc2" n="27">
+                <div type="textpart" subtype="fragment" n="27">
                     <p rend="align(indent)">τέχνην ἔφη δὲ περὶ τὸ συγκατατίθεσθαι εὑρεῖν καὶ ἐν τῷ
                         περὶ τὰς ὁρμὰς τόπῳ τὸ προσεκτικὸν φυλάσσειν, ἵνα μεθʼ ὑπεξαιρέσεως, ἵνα
                         κοινωνικαί, ἵνα κατʼ ἀξίαν, καὶ ὀρέξεως μὲν παντάπασιν ἀπέχεσθαι, ἐκκλίσει
                         δὲ πρὸς μηδὲν τῶν οὐκ ἐφʼ ἡμῖν χρῆσθαι.</p>
                 </div>
-                <div type="textpart" subtype="fragment"
-                    xml:base="urn:cts:greekLit:tlg0557.tlg003.perseus-grc2" n="28">
+                <div type="textpart" subtype="fragment" n="28">
                     <p rend="align(indent)">οὐ περὶ τοῦ τυχόντος οὖν, ἔφη, ἐστὶν ὁ ἀγών, ἀλλὰ περὶ
                         τοῦ μαίνεσθαι ἢ μή.</p>
                 </div>
-                <div type="textpart" subtype="fragment"
-                    xml:base="urn:cts:greekLit:tlg0557.tlg003.perseus-grc2" n="28a">
+                <div type="textpart" subtype="fragment" n="28a">
                     <p rend="align(indent)">ὁ Σωκράτης ἔλεγεν <q>τί θέλετε; λογικῶν ψυχὰς ἔχειν ἢ
                         ἀλόγων;</q> <q>λογικῶν.</q> <q>τίνων λογικῶν; ὑγιῶν ἢ φαύλων;</q> <q>ὑγιῶν.</q> <q>τί
                         οὖν οὐ ζητεῖτε;</q> <q>ὅτι ἔχομεν.</q> <q>τί οὖν μάχεσθε καὶ διαφέρεσθε;</q></p>
                 </div>
-                <div type="textpart" subtype="fragment"
-                    xml:base="urn:cts:greekLit:tlg0557.tlg003.perseus-grc2" n="29">
+                <div type="textpart" subtype="fragment" n="29">
                     <p>ἐκ τοῦ Ἐπικτήτου ἐγχειριδίου.</p>
                     <p rend="align(indent)">μηδενὸς οὕτως ἐν παντὶ προνόει, ὡς τοῦ ἀσφαλοῦς·
                         ἀσφαλέστερον γὰρ τοῦ λέγειν τὸ σιγᾶν· ἐᾶν δὲ τὸ λέγειν, ὅσα δίχα ἔσται νοῦ
                         καὶ ψόγου <gap reason="lost" rend=" . . . . . . . . " /></p>
                 </div>
-                <div type="textpart" subtype="fragment"
-                    xml:base="urn:cts:greekLit:tlg0557.tlg003.perseus-grc2" n="30">
+                <div type="textpart" subtype="fragment" n="30">
                     <p>
                         <del>Ἐπικτήτου.</del>
                     </p>
                     <p rend="align(indent)">οὔτε ναῦν ἐξ ἑνὸς ἀγκυρίου οὔτε βίον ἐκ μιᾶς ἐλπίδος
                         ἁρμοστέον. τοῦ αὐτοῦ.</p>
                 </div>
-                <div type="textpart" subtype="fragment"
-                    xml:base="urn:cts:greekLit:tlg0557.tlg003.perseus-grc2" n="31">
+                <div type="textpart" subtype="fragment" n="31">
                     <p>Τοῦ αὐτοῦ</p>
                     <p rend="align(indent)">καὶ τοῖς σκέλεσι καὶ ταῖς ἐλπίσι τὰ δυνατὰ δεῖ
                         διαβαίνειν. </p>
                 </div>
-                <div type="textpart" subtype="fragment"
-                    xml:base="urn:cts:greekLit:tlg0557.tlg003.perseus-grc2" n="32">
+                <div type="textpart" subtype="fragment" n="32">
                     <p>
                         <del>Ἐπικτήτου.</del>
                     </p>
                     <p rend="align(indent)">ψυχὴν σώματος ἀναγκαιότερον ἰᾶσθαι· τοῦ γὰρ κακῶς ζῆν τὸ
                         τεθνάναι κρεῖσσον. </p>
                 </div>
-                <div type="textpart" subtype="fragment"
-                    xml:base="urn:cts:greekLit:tlg0557.tlg003.perseus-grc2" n="33">
+                <div type="textpart" subtype="fragment" n="33">
                     <p><del>Τοῦ αὐτοῦ (Ἐπικλήτου)</del>.</p>
                     <p rend="align(indent)">τῶν ἡδέων τὰ σπανιώτατα γινόμενα μάλιστα τέρπει. τοῦ
                         αὐτοῦ.</p>
                 </div>
-                <div type="textpart" subtype="fragment"
-                    xml:base="urn:cts:greekLit:tlg0557.tlg003.perseus-grc2" n="34">
+                <div type="textpart" subtype="fragment" n="34">
                     <p>Τοῦ αὐτοῦ</p>
                     <p rend="align(indent)">εἴ τις ὑπερβάλλοι τὸ μέτριον, τὰ ἐπιτερπέστατα
                         ἀτερπέστατα ἂν γίνοιτο.</p>
                 </div>
-                <div type="textpart" subtype="fragment"
-                    xml:base="urn:cts:greekLit:tlg0557.tlg003.perseus-grc2" n="35">
+                <div type="textpart" subtype="fragment" n="35">
                     <p rend="align(indent)">οὐδεὶς ἐλεύθερος ἑαυτοῦ μὴ κρατῶν.</p>
                 </div>
-                <div type="textpart" subtype="fragment"
-                    xml:base="urn:cts:greekLit:tlg0557.tlg003.perseus-grc2" n="36">
+                <div type="textpart" subtype="fragment" n="36">
                     <p rend="align(indent)">ἀθάνατον χρῆμα ἡ ἀλήθεια καὶ ἀίδιον, παρέχει δὲ ἡμῖν οὐ
                         κάλλος χρόνῳ μαραινόμενον οὔτε παρρησίαν ἀφαιρε<del>ῖ</del>τὴν ὑπὸ δίκης,
                         ἀλλὰ τὰ δίκαια καὶ τὰ νόμιμα διακρίνουσα ἀπʼ αὐτῶν τὰ ἄδικα καὶ ἀπελέγχουσα. </p>

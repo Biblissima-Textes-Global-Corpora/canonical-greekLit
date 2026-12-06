@@ -60,19 +60,11 @@
 <p>optical character recognition</p>
 </correction>
 </editorialDecl>
-    <refsDecl n="CTS">
-        <cRefPattern n="section" matchPattern="(\w+)"
-            replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
-            <p>This pointer pattern extracts section.</p>
-        </cRefPattern>
-    </refsDecl>
 <!-- <refsDecl doctype="TEI.2">
 <state unit="section" n="chunk"/>
 </refsDecl>-->
-<refsDecl xml:id="CTS">
-  <citeStructure match="/TEI/text/body" use="@xml:base">
-    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
-  </citeStructure>
+<refsDecl n="default" default="true">
+  <citeStructure match="/TEI/text/body/div/div" use="@n" unit="section" />
 </refsDecl>
 </encodingDesc>
 <profileDesc>
@@ -86,11 +78,11 @@
 </teiHeader>
 
 <text xml:lang="grc">
-<body xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3">
+<body>
 <div n="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" type="edition" xml:lang="grc">
 <pb n="v.6.p.260"/>
 <head>ΕΡΜΟΤΙΜΟΣ Η ΠΕΡΙ ΑΙΡΕΣΕΟΝ</head>
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="1">
+<div type="textpart" subtype="section" n="1">
 <sp><speaker>ΛΥΚΙΝΟΣ</speaker><p> Ὅσον, ὦ Ἑρμότιμε, τῷ βιβλίῳ καὶ τῇ τοῦ
 βαδίσματος σπουδῇ τεκμήρασθαι, παρὰ τὸν διδάσκαλον
 ἐπειγομένῳ ἔοικας. ἐνενόεις γοῦν τι μεταξὺ
@@ -124,7 +116,7 @@
 φιλοσοφήσαντα.</p></sp>
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="2">
+<div type="textpart" subtype="section" n="2">
 <sp><speaker>ΛΥΚΙΝΟΣ</speaker><p> Τὰ μὲν ἆθλα, ὦ Ἑρμότιμε, θαυμάσια ἡλίκα
 εἴρηκας. οἶμαί γε μὴν οὐ πόρρω σε εἶναι αὐτῶν,
 εἴ γε χρὴ εἰκάζειν τῷ τε χρόνῳ ὁπόσον φιλοσοφεῖς
@@ -159,7 +151,7 @@
 
 <pb n="v.6.p.264"/></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="3">
+<div type="textpart" subtype="section" n="3">
 <sp><speaker>ΛΥΚΙΝΟΣ</speaker><p> Ἀλλὰ τήν γε ἀρχὴν ὁ αὐτὸς οὗτος Ἡσίοδος
 ἥμισυ τοῦ παντὸς ἔφη εἶναι, ὥστε κατὰ μέσην
 τὴν ἄνοδον ἤδη λέγοντες εἶναί σε οὐκ ἂν ἁμάρτοιμεν.</p></sp>
@@ -188,7 +180,7 @@
 αὐτοῖς. τὸ δ’ ἐμὸν ἔτι ἐνδεῖ.</p></sp>
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="4">
+<div type="textpart" subtype="section" n="4">
 <sp><speaker>ΛΥΚΙΝΟΣ</speaker><p> Ἀλλὰ θαρρεῖν χρὴ καὶ θυμὸν ἔχειν ἀγαθὸν ἐς
 τὸ τέλος τῆς ὁδοῦ ὁρῶντα καὶ τὴν ἄνω εὐδαιμονίαν,
 
@@ -223,7 +215,7 @@
 ἡμερῶν Ἀλέξανδρος κατὰ κράτος εἷλεν;</p></sp>
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="5">
+<div type="textpart" subtype="section" n="5">
 <sp><speaker>ΕΡΜΟΤΙΜΟΣ</speaker><p> Οὐδὲν ὅμοιον, ὦ Λυκῖνε, οὐδ’ ἔστι τὸ πρᾶγμα
 τοιοῦτον οἷον σὺ εἰκάζεις, ὡς ὀλίγῳ χρόνῳ
 κατεργασθῆναι καὶ ἁλῶναι, οὐδ’ ἂν μυρίοι Ἀλέξανδροι
@@ -260,7 +252,7 @@
 
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="6">
+<div type="textpart" subtype="section" n="6">
 <sp><speaker>ΛΥΚΙΝΟΣ</speaker><p> Ὅμως οὐκ ἔφησθα ὁπόσον, ὡς χρόνῳ περιλαβεῖν.</p></sp>
 
 <sp><speaker>ΕΡΜΟΤΙΜΟΣ</speaker><p>Οὐδ’ αὐτὸς γὰρ οἶδα, ὦ Λυκῖνε, τἀκριβές.
@@ -295,7 +287,7 @@
 <sp><speaker>ΕΡΜΟΤΙΜΟΣ</speaker><p>Ἐμοὶ μὲν καὶ ἀκαριαῖον ὁπόσον ἱκανόν.</p></sp>
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="7">
+<div type="textpart" subtype="section" n="7">
 <sp><speaker>ΛΥΚΙΝΟΣ</speaker><p> Τὰ δὲ δὴ ἄνω ὅτι εὐδαίμονα καὶ τοιαῦτα ὡς
 πάντα χρῆν ὑπομεῖναι δι’ αὐτά πόθεν ἔχεις
 εἰδέναι; οὐ γὰρ δὴ αὐτός πω ἀνελήλυθας.</p></sp>
@@ -340,7 +332,7 @@
 δὲ τῶν οἰομένων ταῦτα εἶναι.</p></sp>
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="8">
+<div type="textpart" subtype="section" n="8">
 <sp><speaker>ΛΥΚΙΝΟΣ</speaker><p> Νὴ τὸν Ἡρακλέα, ὦ Ἑρμότιμε, τὸν ἐν Οἴτῃ
 ἀνδρεῖα καὶ εὐδαίμονα λέγεις περὶ αὐτῶν. πλὴν
 ἀλλὰ τόδε μοι εἰπέ, καὶ κατέρχονταί ποτε ἐκ τῆς
@@ -372,7 +364,7 @@
 
 <pb n="v.6.p.276"/></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="9">
+<div type="textpart" subtype="section" n="9">
 <sp><speaker>ΛΥΚΙΝΟΣ</speaker><p> Τὰ μὲν τοίνυν ἄλλα, ὦ Ἑρμότιμε, διηγουμένῳ
 σοι παρειπόμην καὶ ἐπίστευον οὕτως ἔχειν, σοφούς
 τε γίγνεσθαι αὐτοὺς καὶ ἀνδρείους καὶ δικαίους
@@ -410,7 +402,7 @@
 ἠγανάκτει.</p></sp>
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="10">
+<div type="textpart" subtype="section" n="10">
 <sp><speaker>ΕΡΜΟΤΙΜΟΣ</speaker><p> Πονηρὸς γὰρ ἐκεῖνος ἀεὶ καὶ ἀγνώμων, ὦ
 Λυκῖνε, περὶ τὰς ἀποδόσεις· ἐπεὶ τούς γε ἄλλους
 οἷς δανείζει πολλοὺς ὄντας οὐδὲν τοιοῦτό πω
@@ -429,7 +421,7 @@
 ἀρετήν, ὡς συνευδαιμονοῖεν αὐτῷ πλούτου καταφρονοῦντες.</p></sp>
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="11">
+<div type="textpart" subtype="section" n="11">
 <sp><speaker>ΕΡΜΟΤΙΜΟΣ</speaker><p> Οὐ σχολή μοι, ὦ Λυκῖνε, περὶ τούτων διαλέγεσθαί
 σοι· σπεύδω γὰρ ἤδη ἀκροάσασθαι αὐτοῦ, μὴ
 καὶ λάθω τελέως ἀπολειφθείς.</p></sp>
@@ -468,7 +460,7 @@
 
 <pb n="v.6.p.282"/></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="12">
+<div type="textpart" subtype="section" n="12">
 <sp><speaker>ΕΡΜΟΤΙΜΟΣ</speaker><p> Ἐκράτησε δὲ πότερος, ὦ Λυκῖνε, ὁ διδάσκαλος
 ἢ ὁ Εὐθύδημος; εἴ τι καὶ τοιοῦτον ἔλεγεν ὁ
 Μίδας.</p></sp>
@@ -492,7 +484,7 @@
 ἀόργητον καὶ θυμοῦ κρείττονα, σκύφον οὕτω
  βαρὺν ἐν τῇ χειρὶ ἔχοντα;</p></sp></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="13"><sp><p>ἀλλὰ, σχολὴν γὰρ
+<div type="textpart" subtype="section" n="13"><sp><p>ἀλλὰ, σχολὴν γὰρ
 ἄγομεν, τί οὐ διηγῇ μοι ἑταίρῳ ὄντι ὃν τρόπον
 ὡρμήθης τὸ πρῶτον φιλοσοφεῖν, ὡς καὶ αὐτός, εἰ
 δυνατὸν ἔτι, συνοδοιποροίην ὑμῖν τὸ ἀπὸ τοῦδε
@@ -527,7 +519,7 @@
 <sp><speaker>ΛΥΚΙΝΟΣ</speaker><p>Εὖ γε—νὴ τὸν Ἑρμῆν, ὦ Ἑρμότιμε, αὐτόν οὗ
  ἐπώνυμος ὢν τυγχάνεις.</p></sp></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="14"><sp><p>ἀτὰρ εἰπέ μοι, μία τις
+<div type="textpart" subtype="section" n="14"><sp><p>ἀτὰρ εἰπέ μοι, μία τις
 ὁδός ἐστιν ἡ ἐπὶ φιλοσοφίαν ἄγουσα ἡ τῶν
 Στωϊκῶν ὑμῶν; ἢ ἀληθῆ ἐγὼ ἤκουον ὡς καὶ
 ἄλλοι πολλοί τινές εἰσιν;</p></sp>
@@ -552,7 +544,7 @@
 
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="15">
+<div type="textpart" subtype="section" n="15">
 <sp><speaker>ΛΥΚΙΝΟΣ</speaker><p> Ἴθι δή, ὦ φιλότης, ἀπόκριναί μοι· τῷ τότε
 πιστεύσας τὸ πρῶτον ὁπότε ᾔεις φιλοσοφήσων
 πολλῶν σοι θυρῶν ἀναπεπταμένων παρεὶς σὺ τὰς
@@ -592,7 +584,7 @@
 <sp><speaker>ΕΡΜΟΤΙΜΟΣ</speaker><p>Ὤιμην γάρ.</p></sp>
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="16">
+<div type="textpart" subtype="section" n="16">
 <sp><speaker>ΛΥΚΙΝΟΣ</speaker><p> Οὐκοῦν καὶ ἡμᾶς διδάσκοις ἂν τοῦτο πρῶτον,
 ὅπως διαγνωστέον ἡμῖν εὐθὺς ἐν ἀρχῇ, τίς ἡ ἀρίστη
 φιλοσοφία ἐστὶ καὶ ἡ ἀληθεύουσα καὶ ἣν ἄν τις
@@ -624,7 +616,7 @@
 συνόλως ἅπαντα.</p></sp>
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="17">
+<div type="textpart" subtype="section" n="17">
 <sp><speaker>ΛΥΚΙΝΟΣ</speaker><p> Ἔλεγον δὲ ταῦτα πρὸς σὲ ἄλλοι δηλαδὴ περὶ
 αὐτῶν. οὐ γὰρ δὴ ἐκείνοις ἂν αὐτοῖς ἐπίστευσας
 ἐπαινοῦσι τὰ αὐτῶν.</p></sp>
@@ -655,7 +647,7 @@
 λέγοντι.</p></sp>
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="18">
+<div type="textpart" subtype="section" n="18">
 <sp><speaker>ΕΡΜΟΤΙΜΟΣ</speaker><p> Ἀλλ' οἶσθα, ὦ Λυκῖνε, οὐχὶ τοῖς ἄλλοις μόνον
 ἐπίστευον ἀλλὰ καὶ ἐμαυτῷ. ἑώρων γὰρ αὐτοὺς
 κοσμίως βαδίζοντας, ἀναβεβλημένους εὐσταλῶς,
@@ -686,7 +678,7 @@
 καὶ φροντιστικὸς τὸ πρόσωπον, ἀποδοκιμαστέος
  καὶ ἀποβλητέος;</p></sp></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="19"><sp><p>ἀλλ’ ὅρα μὴ καὶ ταῦτα, ὦ
+<div type="textpart" subtype="section" n="19"><sp><p>ἀλλ’ ὅρα μὴ καὶ ταῦτα, ὦ
 Ἑρμότιμε, παίζεις πρός με πειρώμενος εἰ ἐξαπατώμενος
 συνίημι.</p></sp>
 
@@ -717,7 +709,7 @@
 δύναιντο συνιδεῖν τῶν τῆς ψυχῆς ἀπό γε τῆς
  ἔξωθεν ταύτης περιβολῆς;</p></sp></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="20"><sp><p>ὃ δὲ βούλομαι εἰπεῖν
+<div type="textpart" subtype="section" n="20"><sp><p>ὃ δὲ βούλομαι εἰπεῖν
 τοιόνδε ἐστίν· οὐχ ὅτι τῆς γνώμης τῶν ἀνδρῶν
 ἔρωτι προσῄεις αὐτοῖς καὶ ἠξίους ἀμείνων γίγνεσθαι
 ἐς τὰ τῆς γνώμης;</p></sp>
@@ -760,7 +752,7 @@
 <sp><speaker>ΕΡΜΟΤΙΜΟΣ</speaker><p>Παίζεις, ὦ Λυκῖνε. ἐγὼ δὲ κατὰ θεὸν εἱλόμην
  καὶ οὐ μεταμέλει μοι τῆς αἱρέσεως.</p></sp></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="21"><sp><p>ἱκανὸν δὲ
+<div type="textpart" subtype="section" n="21"><sp><p>ἱκανὸν δὲ
 τοῦτο πρὸς γοῦν ἐμέ.</p></sp>
 
 <sp><speaker>ΛΥΚΙΝΟΣ</speaker><p>Ὅμως οὐκ ἂν εἴποις, ὦ ἑταῖρε, καὶ πρὸς ἐμέ,
@@ -789,7 +781,7 @@
 ἐπεὶ μὴ σὺ ἐθέλεις σαφέστερον εἰπεῖν εἰδὼς
 ἄμεινον.</p></sp></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="22"><sp><p>  Ἔστω δή μοι ἡ μὲν ἀρετὴ τοιόνδε τι οἷον πόλις
+<div type="textpart" subtype="section" n="22"><sp><p>  Ἔστω δή μοι ἡ μὲν ἀρετὴ τοιόνδε τι οἷον πόλις
 τις εὐδαίμονας ἔχουσα τοὺς ἐμπολιτευομένους (ὡς
 φαίη ἂν ὁ διδάσκαλος ὁ σὸς ἐκεῖθέν ποθεν ἀφιγμένος),
 σοφοὺς ἐς τὸ ἀκρότατον, ἀνδρείους ἅπαντας,
@@ -813,7 +805,7 @@
 
 </p></sp></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="23">
+<div type="textpart" subtype="section" n="23">
 <sp><speaker>ΕΡΜΟΤΙΜΟΣ</speaker><p> Τί οὖν, ὦ Λυκῖνε; οὐκ ἄξιον ἅπαντας ἐπιθυμεῖν
 πολίτας γίγνεσθαι τῆς τοιαύτης πόλεως μήτε
 κάματον ὑπολογιζομένους τὸν ἐν τῇ ὁδῷ μήτε
@@ -834,7 +826,7 @@
 ἐσσύμενον ἐκεῖσε—οὐ γὰρ δέος μή σέ τις
 ἀποκλείσῃ καὶ γυμνὸν ἐκεῖσε ἥκοντα.</p></sp></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="24"><sp><p>  Ἤδη γάρ ποτε καὶ ἄλλοτε πρεσβύτου ἀνδρὸς
+<div type="textpart" subtype="section" n="24"><sp><p>  Ἤδη γάρ ποτε καὶ ἄλλοτε πρεσβύτου ἀνδρὸς
 ἤκουσα διεξιόντος ὅπως τὰ ἐκεῖ πράγματα ἔχοι,
 καί με προὔτρεπεν ἕπεσθαί οἱ πρὸς τὴν πόλιν·
 ἡγήσεσθαι γὰρ αὐτὸς καὶ ἐλθόντα ἐγγράψειν καὶ
@@ -874,7 +866,7 @@
 τῇ πόλει.</p></sp>
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="25">
+<div type="textpart" subtype="section" n="25">
 <sp><speaker>ΕΡΜΟΤΙΜΟΣ</speaker><p> Ὁρᾷς, ὦ Λυκῖνε, ὡς οὐ μάτην οὐδὲ περὶ
 μικρῶν κάμων πολίτης ἐπιθυμῶν γενέσθαι καὶ
 αὐτὸς οὕτω καλῆς καὶ εὐδαίμονος πόλεως;</p></sp>
@@ -913,7 +905,7 @@
 πρὸς τὴν πόλιν ἄγειν λέγονται μίαν οὖσαν ἐς τὰ
 ἐναντιώτατα τελευτῶσαι.</p></sp></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="26"><sp><p>  Ἔνθα δή μοι καὶ ἡ πᾶσα ἀπορία ἐστίν. ἐφ'
+<div type="textpart" subtype="section" n="26"><sp><p>  Ἔνθα δή μοι καὶ ἡ πᾶσα ἀπορία ἐστίν. ἐφ'
 ἣν γὰρ ἂν ἔλθω αὐτῶν, ἀνὴρ κατὰ τὴν ἀρχὴν τῆς
 ἀτραποῦ ἑκάστης
 <note xml:lang="mul" n="6.306.2">ἑκάστης Jensius: ἕκαστος MSS.</note>
@@ -942,7 +934,7 @@
 
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="27">
+<div type="textpart" subtype="section" n="27">
 <sp><speaker>ΕΡΜΟΤΙΜΟΣ</speaker><p> Ἀλλ' ἐγώ σε ἀπολύσω τῆς ἀπορίας. τοῖς γὰρ
 προωδοιπορηκόσιν, ὦ Λυκῖνε, πιστεύσας οὐκ ἂν
 σφαλείης.</p></sp>
@@ -993,7 +985,7 @@
 ἄγει.</p></sp>
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="28">
+<div type="textpart" subtype="section" n="28">
 <sp><speaker>ΛΥΚΙΝΟΣ</speaker><p> Οὐκοῦν, ὦ καλὲ Ἑρμότιμε, οὐ μικρᾶς δεῖ
 βουλῆς ἐπὶ τὴν αἵρεσιν τῶν ὁδῶν τε καὶ ἡγεμόνων,
 οὐδὲ τοῦτο δὴ τὸ τοῦ λόγου ποιήσομεν—ἔνθα ἂν
@@ -1045,7 +1037,7 @@
 
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="29">
+<div type="textpart" subtype="section" n="29">
 <sp><speaker>ΕΡΜΟΤΙΜΟΣ</speaker><p> Οὕτω γε ἄμεινον, ὦ Λυκῖνε, παρὰ πολύ. πλὴν
 οἶδά γε ὅτι ἅπαντας ἐν κύκλῳ περιελθὼν οὐκ
 ἄλλους ἂν εὕροις οὔτε ἡγεμόνας ἀμείνους οὔτε
@@ -1064,7 +1056,7 @@
 ἀληθῆ.
 <note xml:lang="mul" n="6.314.1">So Fritzsche: τἀληθῆ ὑπισχνούμενον (om. ὑπισχ. G) MSS.</note></p></sp></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="30"><sp><p>
+<div type="textpart" subtype="section" n="30"><sp><p>
   Ἐπεὶ φέρε, εἰ καθάπερ νῦν ἔχω, ἀγνοῶν ἔτι
 ὅστις ἐξ ἁπάντων ἐστὶν ὁ ἀληθεύων, ἑλοίμην τὰ
 ὑμέτερα σοὶ πιστεύσας, ἀνδρὶ φίλῳ, ἀτὰρ μόνα
@@ -1100,7 +1092,7 @@
 ἤν γε μὴ οὕτω ποιῶσιν ἐφιέναι δίδωσιν ὁ νόμος
 εἰς ἕτερον δικαστήριον.</p></sp></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="31"><sp><p>  Τοιαῦτα ἄττα εἰκὸς ἐρεῖν αὐτούς. ἢ τάχ' ἄν
+<div type="textpart" subtype="section" n="31"><sp><p>  Τοιαῦτα ἄττα εἰκὸς ἐρεῖν αὐτούς. ἢ τάχ' ἄν
 τις αὐτῶν καὶ προσέροιτό με, Εἰπέ μοι, λέγων,
 ὦ Λυκῖνε, εἴ τις Αἰθίοψ μηδεπώποτε ἄλλους
 ἀνθρώπους ἰδών, οἷοι ἡμεῖς ἐσμεν, διὰ τὸ μὴ
@@ -1126,7 +1118,7 @@
 <sp><speaker>ΕΡΜΟΤΙΜΟΣ</speaker><p>Τὸ ποῖον;</p></sp>
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="32">
+<div type="textpart" subtype="section" n="32">
 <sp><speaker>ΛΥΚΙΝΟΣ</speaker><p> Ἐπάξει δηλαδὴ ὁ ἀνὴρ καὶ φήσει πρός με ὧδέ
 πως, Ἀνάλογον τοίνυν, ὦ Λυκῖνε, κείσθω τις
 ἡμῖν τὰ Στωϊκῶν μόνα εἰδώς, καθάπερ ὁ σὸς
@@ -1150,7 +1142,7 @@
 
 <pb n="v.6.p.320"/></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="33">
+<div type="textpart" subtype="section" n="33">
 <sp><speaker>ΛΥΚΙΝΟΣ</speaker><p> Ἢ νομίζεις ἐνταῦθα σιωπήσεσθαι ἡμῖν τοὺς
 ἀμφὶ τὸν Πλάτωνα καὶ Πυθαγόραν καὶ Ἐπίκουρον
 καὶ τοὺς ἄλλους, οὐχὶ δὲ ἀναγελάσαντας ἂν εἰπεῖν
@@ -1203,7 +1195,7 @@
 φαίημεν ἂν ἕκαστος πρὸς αὐτοὺς τὰ τοῦ Ἀχιλλέως
 ἐκεῖνα, ἅ φησι περὶ τοῦ Ἕκτορος, ὅτι <quote> <l>οὐ γὰρ ἐμῆς κόρυθος λεύσσουσι μέτωπον.</l></quote></p></sp></div>
 
-    <div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="34"><sp><p> ταῦτα μὲν οἱ ξύμπαντες ἐν τῷ μέρει ἕκαστος.  Ὁ Πλάτων δ’ ἄν μοι δοκεῖ καὶ διηγήσασθαί τι
+    <div type="textpart" subtype="section" n="34"><sp><p> ταῦτα μὲν οἱ ξύμπαντες ἐν τῷ μέρει ἕκαστος.  Ὁ Πλάτων δ’ ἄν μοι δοκεῖ καὶ διηγήσασθαί τι
 τῶν ἐκ Σικελίας ὡς ἂν εἰδὼς τὰ πλεῖστα· τῷ
 γὰρ Συρακουσίῳ Γέλωνί φασι δυσῶδες εἶναι τὸ
 στόμα καὶ τοῦτο ἐπὶ πολὺ διαλαθεῖν αὐτὸν οὐδενὸς
@@ -1231,7 +1223,7 @@
 τὰς ἄλλας τὸ τοιοῦτον.</p></sp>
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="35">
+<div type="textpart" subtype="section" n="35">
 <sp><speaker>ΕΡΜΟΤΙΜΟΣ</speaker><p> Ὦ Λυκῖνε, πρὸς τῆς Ἑστίας, Πλάτωνα μὲν καὶ
 Ἀριστοτέλην καὶ Ἐπίκουρον καὶ τοὺς ἄλλους
 ἀτρεμεῖν ἐάσωμεν· οὐ γὰρ κατ' ἐμὲ ἀνταγωνίζεσθαι
@@ -1271,7 +1263,7 @@
 
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="36">
+<div type="textpart" subtype="section" n="36">
 <sp><speaker>ΛΥΚΙΝΟΣ</speaker><p> Οὐδὲν πρὸς ἔπος, ὦ Ἑρμότιμε. τὰ γὰρ ὁμολογούμενα
 τοῖς ἀμφισβητουμένοις εἰκάζεις, πάμπολυ
 αὐτῶν διαφέροντα. ἢ τί ἂν φαίης; ἔστιν ᾧτινι
@@ -1314,7 +1306,7 @@
 δόξομεν.</p></sp>
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="37">
+<div type="textpart" subtype="section" n="37">
 <sp><speaker>ΕΡΜΟΤΙΜΟΣ</speaker><p> Οὔ μοι δοκεῖς, ὦ Λυκῖνε, ξυνιέναι πῶς βούλομαι
 εἰπεῖν.</p></sp>
 
@@ -1358,7 +1350,7 @@
 γὰρ ἂν ἕνεκα ἔτι κάμνοιμεν;</p></sp>
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="38">
+<div type="textpart" subtype="section" n="38">
 <sp><speaker>ΛΥΚΙΝΟΣ</speaker><p> Οὐδενός, εἴ γε εὕροιτε καὶ εὑρόντες ἔχοιτε
 εἰδέναι ὡς ἐκεῖνο ἦν τὸ ἀπολωλός, ἢ ὅλως γνώριμον
 ὑμῖν εἴη τὸ ἀνάθημα. νῦν δέ, ὦ ἑταῖρε, πρῶτον
@@ -1395,7 +1387,7 @@
 εἰκάζειν ὅ τι ποτὲ αὐτῶν πρέποι ἂν θεῖον κτῆμα
 οἴεσθαι.</p></sp></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="39"><sp><p>  Καὶ γὰρ αὖ τὸ τὴν πολλὴν ἀπορίαν παρεχόμενον
+<div type="textpart" subtype="section" n="39"><sp><p>  Καὶ γὰρ αὖ τὸ τὴν πολλὴν ἀπορίαν παρεχόμενον
 τοῦτό ἐστιν, ὅτι ἕκαστος τῶν ἀποδυθησομένων
 ἔχει τι πάντως, ὁ μὲν σκύφον, ὁ δὲ φιάλην, ὁ δὲ
 στέφανον, καὶ ὁ μὲν ἐκ χαλκοῦ, ὁ δὲ ἐκ χρυσοῦ,
@@ -1436,7 +1428,7 @@
  ἄμεινον σὺ εἴποις ὡς ἐγγύθεν ἰδών.</p></sp>
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="40">
+<div type="textpart" subtype="section" n="40">
 <sp><speaker>ΕΡΜΟΤΙΜΟΣ</speaker><p> Τὸ μὲν παλαιὸν ἐπὶ Ἡρακλέους ἀγωνοθετοῦντος
 φύλλα δάφνης . . .</p></sp>
 
@@ -1482,7 +1474,7 @@
 
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="41">
+<div type="textpart" subtype="section" n="41">
 <sp><speaker>ΛΥΚΙΝΟΣ</speaker><p> Ἔχ' ἀτρέμας. τούτου γὰρ ἐδεόμην μάλιστα.
 οὐκοῦν ἐννέα ὄντες ἀνεσπάκασιν ἅπαντες καὶ
 ἔχουσι τοὺς κλήρους. περιιὼν δὴ (βούλομαι γάρ
@@ -1508,7 +1500,7 @@
 μόνον γράμμα ἔχων τὸ ἀνανταγώνιστον.</p></sp>
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="42">
+<div type="textpart" subtype="section" n="42">
 <sp><speaker>ΕΡΜΟΤΙΜΟΣ</speaker><p> Τί δ’ εἰ ἐκείνῳ πρώτῳ ἢ δευτέρῳ ἐντύχοις,
 <note xml:lang="mul" n="6.340.1">ἐντύχοις Belinus: ἐντύχῃς MSS.</note>
  τί
@@ -1545,7 +1537,7 @@
 ἀντειπεῖν ἔχοις πρὸς τὸ τοιοῦτον.</p></sp>
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="43">
+<div type="textpart" subtype="section" n="43">
 <sp><speaker>ΛΥΚΙΝΟΣ</speaker><p> Σὺ μὲν γὰρ ὡς ἑξῆς πάντων γραφομένων
 γραμμάτων εἴρηκας, οἷον πρώτου τοῦ Α, δευτέρου
 δὲ τοῦ Β καὶ κατὰ τὴν τάξιν, ἄχρι ἂν ἐς ἓν αὐτῶν
@@ -1568,7 +1560,7 @@
 
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="44">
+<div type="textpart" subtype="section" n="44">
 <sp><speaker>ΛΥΚΙΝΟΣ</speaker><p> Ἰδοὺ δὴ καὶ ἑτέρως τὸ αὐτὸ ἐπισκόπησον. τί
 γάρ εἰ μηδὲ γράμματα γράφοιμεν ἐπὶ τῶν κλήρων
 ἀλλά τινα σημεῖα καὶ χαρακτῆρας, οἷα πολλὰ
@@ -1590,7 +1582,7 @@
 
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="45">
+<div type="textpart" subtype="section" n="45">
 <sp><speaker>ΛΥΚΙΝΟΣ</speaker><p> Εἰκότως· οὐδὲ γὰρ εὐπρόσωπον οὐδέν. ὥστε
 ἢν ἐθέλωμεν ἢ τὸν ἔχοντα τὴν ἱερὰν φιάλην
 εὑρεῖν ἢ τὸν ἔφεδρον ἢ τὸν ἄριστα ἡγησόμενον
@@ -1627,7 +1619,7 @@
 
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="46">
+<div type="textpart" subtype="section" n="46">
 <sp><speaker>ΕΡΜΟΤΙΜΟΣ</speaker><p> Ἀληθῆ.</p></sp>
 
 <sp><speaker>ΛΥΚΙΝΟΣ</speaker><p>Τί οὖν; ἔχεις μοί τινα εἰπεῖν ἁπάσης ὁδοῦ
@@ -1646,7 +1638,7 @@
 
 </p></sp></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="47">
+<div type="textpart" subtype="section" n="47">
 <sp><speaker>ΛΥΚΙΝΟΣ</speaker><p> Τί δὴ οὖν πράξομεν, ὦ Ἑρμότιμε; οὐ γὰρ
 <note xml:lang="mul" n="6.348.1">οὐ γὰρ ἀπ. Seager οὐκ ἂν ἀπ. MSS.</note>
 
@@ -1689,7 +1681,7 @@
 
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="48">
+<div type="textpart" subtype="section" n="48">
 <sp><speaker>ΛΥΚΙΝΟΣ</speaker><p> Εἶεν. ἐπὶ τίνα δὴ αὐτῶν πρῶτον ἔλθοιμεν ἄν;
 ἢ τοῦτο μὲν οὐδὲν διοίσει; ἀρξάμενοι δὲ ἀφ'
 ὁτουοῦν οἷον ἀπὸ Πυθαγόρου ἢν οὕτω τύχῃ,
@@ -1744,7 +1736,7 @@
 
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="49">
+<div type="textpart" subtype="section" n="49">
 <sp><speaker>ΕΡΜΟΤΙΜΟΣ</speaker><p> Αὐτὸς ἂν εἰδείης ἄμεινον· ἐγὼ δὲ ὁρῶ τοῦτο,
 ὅτι ὀλίγοι ἂν καὶ οὕτω διὰ πασῶν ἐξέλθοιεν ἐκ
 γενετῆς εὐθὺς ἀρξάμενοι.</p></sp>
@@ -1776,7 +1768,7 @@
 αὐτὸ εἶναι τἀληθέστατον.</p></sp>
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="50">
+<div type="textpart" subtype="section" n="50">
 <sp><speaker>ΕΡΜΟΤΙΜΟΣ</speaker><p> Ὦ Λυκῖνε, οὐκ οἶδα ὅπως εὔλογα μὲν δοκεῖς μοι
 λέγειν, ἀτάρ—εἰρήσεται γὰρ τἀληθές—οὐ μετρίως
 ἀνιᾷς με διεξιὼν αὐτὰ καὶ ἀκριβολογούμενος οὐδὲν
@@ -1804,7 +1796,7 @@
 τοῦ λόγου ἀποβάν.</p></sp>
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="51">
+<div type="textpart" subtype="section" n="51">
 <sp><speaker>ΕΡΜΟΤΙΜΟΣ</speaker><p> Οὔκ, ἀλλὰ ὑβριστὴς ἀεὶ σύ, καὶ οὐκ οἶδ’ ὅ τι
 παθὼν μισεῖς φιλοσοφίαν καὶ ἐς τοὺς φιλοσοφοῦντας
 ἀποσκώπτεις.</p></sp>
@@ -1833,7 +1825,7 @@
 ἀλλόκοτα καὶ ἀνέλπιστα ἐλπίζοντα.</p></sp>
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="52">
+<div type="textpart" subtype="section" n="52">
 <sp><speaker>ΕΡΜΟΤΙΜΟΣ</speaker><p> Οὐκοῦν τοῦτο, ὦ Λυκῖνε, φής, ὡς οὐ φιλοσοφητέον
 ἡμῖν, ἀλλὰ χρὴ ἀργίᾳ παραδιδόντας αὑτοὺς
 ἰδιώτας καταβιῶναι;</p></sp>
@@ -1851,7 +1843,7 @@
 ἕρμαιον ποιήσεταί σε;</p></sp>
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="53">
+<div type="textpart" subtype="section" n="53">
 <sp><speaker>ΕΡΜΟΤΙΜΟΣ</speaker><p> Καὶ τί σοι ἀποκριναίμην ἄν ἔτι, ὃς οὔτε αὐτόν
 τινα κρίνειν οἷόν τε εἶναι φής, ἤν μὴ φοίνικος ἔτη
 βιώσῃ πάντας ἐν κύκλῳ περιιὼν καὶ πειρώμενος
@@ -1877,7 +1869,7 @@
 ἀλλὰ μετὰ πάντων αὐτὸ ἀγνοεῖν ὁμολογῶν.</p></sp>
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="54">
+<div type="textpart" subtype="section" n="54">
 <sp><speaker>ΕΡΜΟΤΙΜΟΣ</speaker><p> Ἀλλ', ὦ Λυκῖνε, τὸ μὲν ἐπὶ πάντας ἐλθεῖν
 χρῆναι καὶ πειραθῆναι ὧν φασι καὶ τὸ μὴ ἂν
 ἄλλως ἑλέσθαι τὸ βέλτιον ἢ οὕτως, εὔλογον ἴσως,
@@ -1905,7 +1897,7 @@
 βελτίονος, ἀλλ’ ἔστι κρῖναι καὶ ἀπ' ἐκείνων.</p></sp>
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="55">
+<div type="textpart" subtype="section" n="55">
 <sp><speaker>ΛΥΚΙΝΟΣ</speaker><p> Παπαί, ὦ Ἑρμότιμε, ὡς ἰσχυρὰ ταῦτα εἴρηκας
 ἀπὸ τῶν μερῶν ἀξιῶν τὰ ὅλα εἰδέναι. καίτοι ἐγὼ
 τὰ ἐναντία ἀκούσας μέμνημαι ὡς ὁ μὲν τὸ ὅλον
@@ -1938,7 +1930,7 @@
 ὡς καλά; οὐ γὰρ οἶσθα τὸ ὅλον οὗ μέρη ἐκεῖνά
 ἐστιν.</p></sp></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="56"><sp><p>  Ὃ δὲ φής, ὅτι τὰ κεφάλαια ῥᾴδιον ἀκοῦσαι
+<div type="textpart" subtype="section" n="56"><sp><p>  Ὃ δὲ φής, ὅτι τὰ κεφάλαια ῥᾴδιον ἀκοῦσαι
 ἁπάσης φιλοσοφίας ἐν ὀλίγῳ μορίῳ ἡμέρας (οἷον
 ἀρχὰς αὐτῶν καὶ τέλη καὶ τί θεοὺς οἴονται εἶναι,
 τί ψυχήν, καὶ τίνες μὲν σώματα πάντα φασί, τίνες
@@ -1964,7 +1956,7 @@
 γάρ σε ὁ θεὸς μυρίων πραγμάτων δείξας ἐν
 τῷ τοῦ ἱερείου ἥπατι ἅτινά σοι αἱρετέον.</p></sp></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="57"><sp><p>  Εἰ δὲ βούλει, καὶ ἄλλο τι ἀπραγμονέστερον
+<div type="textpart" subtype="section" n="57"><sp><p>  Εἰ δὲ βούλει, καὶ ἄλλο τι ἀπραγμονέστερον
 ὑποθήσομαί σοι, ὡς μὴ ἱερεῖα καταθύῃς ταυτὶ καὶ
 θυσιάζῃς τῳ
 <note xml:lang="mul" n="6.364.2">θυσιάζῃς τῳ Lehmann: θαυσιάζῃ τῷ N: θυσίας ζητῶν Γ.</note>
@@ -1982,7 +1974,7 @@
 κατὰ τὸν λαχόντα ἐκεῖνον ὅστις ἂν ᾖ φιλοσόφει.</p></sp>
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="58">
+<div type="textpart" subtype="section" n="58">
 <sp><speaker>ΕΡΜΟΤΙΜΟΣ</speaker><p> Ταυτὶ μέν, ὦ Λυκῖνε, βωμολοχικὰ καὶ οὐ κατά
 σε. σὺ δὲ εἰπέ μοι· ἤδη ποτὲ οἶνον ἐπρίω αὐτός;</p></sp>
 
@@ -2023,7 +2015,7 @@
 γεύματος εἰδέναι ὁποῖον τὸ πᾶν ἔστιν;</p></sp>
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="59">
+<div type="textpart" subtype="section" n="59">
 <sp><speaker>ΛΥΚΙΝΟΣ</speaker><p> Ὡς ὀλισθηρὸς εἶ, ὦ Ἑρμότιμε, καὶ διαδιδράσκεις
 ἐκ τῶν χειρῶν. πλὴν ἀλλὰ ὤνησάς γε·
 οἰόμενος γὰρ ἐκπεφευγέναι ἐς τὸν αὐτὸν κύρτον
@@ -2066,7 +2058,7 @@
 
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="60">
+<div type="textpart" subtype="section" n="60">
 <sp><speaker>ΕΡΜΟΤΙΜΟΣ</speaker><p> Πῶς γὰρ οὔ;</p></sp>
 
 <sp><speaker>ΛΥΚΙΝΟΣ</speaker><p>Πῶς οὖν οἷόν τέ σοι ἦν ἀπὸ τοῦ πρώτου γεύματος
@@ -2094,7 +2086,7 @@
 ἔοικε· σύ γ' οὖν ὑπὲρ ἥμισυ τοῦ πίθου ἐκπεπωκὼς
  ἐνάρχεσθαι ἔτι ἔλεγες.</p></sp></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="61"><sp><p>ὅρα τοίνυν μὴ τῷδε μᾶλλον
+<div type="textpart" subtype="section" n="61"><sp><p>ὅρα τοίνυν μὴ τῷδε μᾶλλον
 φιλοσοφία ἔοικεν· ὁ μὲν γὰρ πίθος ἔτι μενέτω σοι
 καὶ ὁ κάπηλος, ἐνέστω δὲ μὴ οἶνος, ἀλλὰ πανσπερμία
 τις, πυρὸς ὑπεράνω καὶ μετὰ τοῦτον κύαμοι,
@@ -2132,7 +2124,7 @@
 εὐθύς. ἐντεῦθεν δὲ ἢν ἀφέλῃς τι, πλεῖον τὸ λοιπὸν
  γίγνεται.</p></sp></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="62"><sp><p> Ἐθέλω δέ σοι καὶ ἄλλο ὅμοιον εἰπεῖν φιλοσοφίας
+<div type="textpart" subtype="section" n="62"><sp><p> Ἐθέλω δέ σοι καὶ ἄλλο ὅμοιον εἰπεῖν φιλοσοφίας
 περὶ γεύματος, καὶ μή με νομίσῃς βλασφημεῖν
 περὶ αὐτῆς ἢν εἴπω ὅτι φαρμάκῳ ὀλεθρίῳ ἔοικεν,
 οἷον κωνείῳ ἢ ἀκονίτῳ ἢ ἄλλῳ τῶν τοιούτων. οὐδὲ
@@ -2146,7 +2138,7 @@
 
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="63">
+<div type="textpart" subtype="section" n="63">
 <sp><speaker>ΕΡΜΟΤΙΜΟΣ</speaker><p> Ἔστω ταῦτα ὡς βούλει, Λυκῖνε. τί οὖν;
 ἑκατὸν χρὴ ἔτη βιῶναι καὶ τοσαῦτα ὑπομεῖναι
 πράγματα; ἢ οὐκ ἂν ἄλλως φιλοσοφήσαιμεν;</p></sp>
@@ -2189,7 +2181,7 @@
 αὐτῷ.</p></sp>
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="64">
+<div type="textpart" subtype="section" n="64">
 <sp><speaker>ΛΥΚΙΝΟΣ</speaker><p> Οὐχ ἱκανὸν εἶναί φησι τὸ πάντα ἰδεῖν καὶ
 διεξελθεῖν δι’ αὐτῶν, ὡς ἔχειν ἤδη ἑλέσθαι τὸ
 βέλτιστον, ἀλλ’ ἔτι τοῦ μεγίστου ἐνδεῖν.</p></sp>
@@ -2223,7 +2215,7 @@
 ἄλλως δὲ οὔ.</p></sp>
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="65">
+<div type="textpart" subtype="section" n="65">
 <sp><speaker>ΛΥΚΙΝΟΣ</speaker><p> Ὀκνῶ γάρ σοι εἰπεῖν, ὦ Ἑρμότιμε, ὅτι οὐδὲ
 τοῦτό πω ἱκανόν, ἀλλ’ ἔτι μοι δοκοῦμεν λεληθέναι
 ἡμᾶς αὐτοὺς οἰόμενοι μέν τι εὑρηκέναι βέβαιον,
@@ -2259,7 +2251,7 @@
 
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="66">
+<div type="textpart" subtype="section" n="66">
 <sp><speaker>ΕΡΜΟΤΙΜΟΣ</speaker><p> Πῶς οἷόν τε;</p></sp>
 
 <sp><speaker>ΛΥΚΙΝΟΣ</speaker><p>Οὕτως· ἔστω γὰρ ὁ μὲν ἀληθὴς ἀριθμὸς ἡμῖν
@@ -2309,7 +2301,7 @@
 λέγουσιν.</p></sp>
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="67">
+<div type="textpart" subtype="section" n="67">
 <sp><speaker>ΕΡΜΟΤΙΜΟΣ</speaker><p> Οὐδέποτε ἄρα ἐξ ὧν σὺ φὴς εὑρήσομεν οὐδὲ
 φιλοσοφήσομεν, ἀλλὰ δεήσει ἡμᾶς ἰδιώτην τινὰ
 βίον ζῆν ἀποστάντας τοῦ φιλοσοφεῖν. τοῦτο
@@ -2342,7 +2334,7 @@
 
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="68">
+<div type="textpart" subtype="section" n="68">
 <sp><speaker>ΕΡΜΟΤΙΜΟΣ</speaker><p> Τὰ ποῖα;</p></sp>
 
 <sp><speaker>ΛΥΚΙΝΟΣ</speaker><p>Οὐκ ἀκούεις τῶν Στωϊκῶν ἢ Ἐπικουρείων ἢ
@@ -2390,7 +2382,7 @@
 πᾶν τὸ πνέον καμπτομένῳ, κἂν μικρά τις αὔρα
 διαφυσήσασα διασαλεύσῃ αὐτόν.</p></sp></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="69"><sp><p>  Ὡς εἴ γέ τινα εὕροις
+<div type="textpart" subtype="section" n="69"><sp><p>  Ὡς εἴ γέ τινα εὕροις
 <note xml:lang="mul" n="6.388.1">εὕροις Belinus: εὕρῃς MSS. (εὕρεις Γ).</note>
  διδάσκαλον, ὃς ἀποδείξεως
 πέρι καὶ τῆς τῶν ἀμφισβητουμένων διακρίσεως
@@ -2424,7 +2416,7 @@
 δύσελπι ἐρεῖν ἔοικας.</p></sp>
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="70">
+<div type="textpart" subtype="section" n="70">
 <sp><speaker>ΛΥΚΙΝΟΣ</speaker><p> Ὅτι, ὦ ἑταῖρε, κἂν εὕρωμεν ὑπισχνούμενόν
 τινα εἰδέναι τε ἀπόδειξιν καὶ ἄλλον διδάξειν, οὐκ
 αὐτίκα, οἶμαι, πιστεύσομεν αὐτῷ, ἀλλά τινα
@@ -2453,7 +2445,7 @@
 αὐτὴν ἀρχὴν καὶ ἀπορίαν ἐπανεληλύθαμεν.</p></sp>
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="71">
+<div type="textpart" subtype="section" n="71">
 <sp><speaker>ΕΡΜΟΤΙΜΟΣ</speaker><p> Οἷά με εἰργάσω, ὦ Λυκῖνε, ἄνθρακάς μοι τὸν
 θησαυρὸν ἀποφήνας, καὶ ὡς ἔοικεν ἀπολεῖταί μοι
 τὰ τοσαῦτα ἔτη καὶ ὁ κάματος ὁ πολύς.</p></sp>
@@ -2497,7 +2489,7 @@
 ἐκεῖνα τἀγαθὰ καὶ ὀλίγου δέουσι τὴν ῥῖνα τοῦ
 παιδὸς ἀποτραγεῖν.</p></sp></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="72"><sp><p>  Ἀλλὰ σύ, ὦ φιλότης, μὴ πάθῃς αὐτὸ πρὸς ἐμέ,
+<div type="textpart" subtype="section" n="72"><sp><p>  Ἀλλὰ σύ, ὦ φιλότης, μὴ πάθῃς αὐτὸ πρὸς ἐμέ,
 εἴ σε θησαυροὺς ἀνορύττοντα καὶ πετόμενον καί
 τινας ἐννοίας ὑπερφυεῖς ἐννοοῦντα καί τινας
 ἐλπίδας ἀνεφίκτους ἐλπίζοντα φίλος ὢν οὐ περιεῖδον
@@ -2514,7 +2506,7 @@
 ὁρῶντες ἢ ἀκούοντες τὰ τοιαῦτα διὰ τὸ ξένα καὶ
 ἀλλόκοτα εἶναι.</p></sp></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="73"><sp><p>  Καὶ σὺ δὴ μυθοποιοῦ τινος ἀκούσας ὡς ἔστιν
+<div type="textpart" subtype="section" n="73"><sp><p>  Καὶ σὺ δὴ μυθοποιοῦ τινος ἀκούσας ὡς ἔστιν
 τις γυνὴ ὑπερφυὴς τὸ κάλλος, ὑπὲρ τὰς Χάριτας
 αὐτὰς ἢ τὴν Οὐρανίαν,
 <note xml:lang="mul" n="6.394.1">After Οὐρανίαν MSS. have εἶναι: del. Jacobitz.</note>
@@ -2544,7 +2536,7 @@
 ἐπὶ τῇ εἰσόδῳ καὶ κατὰ τὴν ἀρχὴν εὐθὺς σκέψασθαι,
 εἴπερ εἰσιτητέον.</p></sp></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="74"><sp><p>  Ὃ δέ φημι, σαφέστερον ἂν μάθοις, ἤν τι τοιοῦτον
+<div type="textpart" subtype="section" n="74"><sp><p>  Ὃ δέ φημι, σαφέστερον ἂν μάθοις, ἤν τι τοιοῦτον
 ὅμοιον παραθεωρήσῃς αὐτῷ· λέγοντος γάρ τινος
 τῶν μεγαλοτόλμων τούτων ποιητῶν, ὡς γένοιτό
 ποτε τρικέφαλος καὶ ἑξάχειρ ἄνθρωπος, ἂν τὸ
@@ -2588,7 +2580,7 @@
 εἰς ἀπόδειξιν ἀληθῆ λέγειν ἀπὸ ψευδοῦς τῆς ἀρχῆς
 ὁρμωμένη.</p></sp></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="75"><sp><p>  Κατὰ ταὐτὰ τοίνυν καὶ ὑμεῖς δόντες τὰς ἀρχὰς
+<div type="textpart" subtype="section" n="75"><sp><p>  Κατὰ ταὐτὰ τοίνυν καὶ ὑμεῖς δόντες τὰς ἀρχὰς
 τῆς προαιρέσεως ἑκάστης πιστεύετε τοῖς ἑξῆς καὶ
 γνώρισμα τῆς ἀληθείας αὐτῶν τὴν ἀκολουθίαν
 ἡγεῖσθε εἶναι ψευδῆ οὖσαν. εἶτα οἱ μὲν ὑμῶν
@@ -2622,7 +2614,7 @@
 ἀποκρύπτονται ὑπὸ δειλίας καὶ αἰσχύνης καὶ τοῦ
 προτιμᾶσθαι βούλεσθαι.</p></sp></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="76"><sp><p>  Καίτοι πρὸς τῆς Ἀθηνᾶς ἅπαντα μὲν ἃ ἔφην,
+<div type="textpart" subtype="section" n="76"><sp><p>  Καίτοι πρὸς τῆς Ἀθηνᾶς ἅπαντα μὲν ἃ ἔφην,
 ἐάσωμεν αὐτοῦ καταβαλόντες καὶ λήθη τις ἔστω
 αὐτῶν ὥσπερ τῶν πρὸ Εὐκλείδου ἄρχοντος
 πραχθέντων. ὑποθέμενοι δὲ ταύτην φιλοσοφίαν
@@ -2653,7 +2645,7 @@
 
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="77">
+<div type="textpart" subtype="section" n="77">
 <sp><speaker>ΕΡΜΟΤΙΜΟΣ</speaker><p> Οὐδένα τοιοῦτον εἶδον.</p></sp>
 
 <sp><speaker>ΛΥΚΙΝΟΣ</speaker><p>Εὖ γε, ὦ Ἑρμότιμε, ὅτι οὐ ψεύδῃ ἑκών. εἰς τί
@@ -2683,7 +2675,7 @@
 σοῦ μάλα πολλοὶ καὶ ἀγαθοὶ καὶ ὠκύτεροι παρὰ
 πολὺ διώκοντες οὐ κατέλαβον.</p></sp></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="78"><sp><p>  Ἀλλὰ καὶ κατάλαβε, εἰ δοκεῖ, καὶ ἔχε ὅλον
+<div type="textpart" subtype="section" n="78"><sp><p>  Ἀλλὰ καὶ κατάλαβε, εἰ δοκεῖ, καὶ ἔχε ὅλον
 συλλαβών· τὸ μὲν δὴ πρῶτον οὐχ ὁρῶ ὅ τι ποτ'
 ἂν εἴη τἀγαθόν, ὡς ἀντάξιον δοκεῖν τῶν πόνων τῶν
 τοσούτων. ἔπειτα ἐς πόσον ἔτι τὸν λοιπὸν χρόνον
@@ -2696,7 +2688,7 @@
 ὡς δειπνήσων ἄμεινον ἄχρι ἂν λάθῃ ὑπὸ λιμοῦ
 διαφθαρείς.</p></sp></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="79"><sp><p>  Ἀλλὰ μὴν οὐδ’ ἐκεῖνό πω κατανενόηκας οἶμαι
+<div type="textpart" subtype="section" n="79"><sp><p>  Ἀλλὰ μὴν οὐδ’ ἐκεῖνό πω κατανενόηκας οἶμαι
 ὡς ἡ μὲν ἀρετὴ ἐν ἔργοις δήπου ἐστίν, οἷον ἐν τῷ
 δίκαια πράττειν καὶ σοφὰ καὶ ἀνδρεῖα, ὑμεῖς δὲ
 (τὸ δὲ ὑμεῖς ὅταν εἴπω, τοὺς ἄκρους τῶν φιλοσοφούντων
@@ -2733,7 +2725,7 @@
  ὕδωρ ὁμοίως τὸ ὕδωρ
 μένει;</p></sp></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="80"><sp><p>  Καί μοι δὸς ἐνταῦθα ἤδη ἐρέσθαι σε εἰ ἐθέλοις
+<div type="textpart" subtype="section" n="80"><sp><p>  Καί μοι δὸς ἐνταῦθα ἤδη ἐρέσθαι σε εἰ ἐθέλοις
 ἂν ἔξω τῶν λόγων τὰ ἄλλα ἐοικέναι τῷ διδασκάλῳ,
 οὕτω μὲν ὀργίλος, οὕτω δὲ μικρολόγος,
 οὕτω δὲ φιλόνεικος ὢν καὶ φιλήδονος νὴ Δί', εἰ
@@ -2749,7 +2741,7 @@
 ἡμερῶν ἐκτετικέναι τῇ ἕνῃ καὶ νέᾳ· οὕτω γὰρ
 συνθέσθαι.</p></sp></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="81"><sp><p>  Καὶ ἐπεὶ ταῦτα ἠγανάκτει, παρεστὼς ὁ θεῖος τοῦ
+<div type="textpart" subtype="section" n="81"><sp><p>  Καὶ ἐπεὶ ταῦτα ἠγανάκτει, παρεστὼς ὁ θεῖος τοῦ
 νεανίσκου, ἄγροικος ἄνθρωπος καὶ ἰδιώτης ὡς πρὸς
 τὰ ὑμέτερα, Πέπαυσο, εἶπεν, ὦ θαυμάσιε, τὰ
 
@@ -2800,7 +2792,7 @@
 εἶναι, τοὺς δὲ ἄλλους ἀνδράποδα καὶ καθάρματα
 νομίζεσθαι ὡς πρὸς ἐμέ.</p></sp></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="82"><sp><p>  Τοιαῦτα τοῦ ἀνδρὸς εἰπόντος, ὁ φιλόσοφος ὅρα
+<div type="textpart" subtype="section" n="82"><sp><p>  Τοιαῦτα τοῦ ἀνδρὸς εἰπόντος, ὁ φιλόσοφος ὅρα
 οἵαν ἀπόκρισιν ἀπεκρίνατο, ὦ Ἑρμότιμε, ὡς
 πρεσβυτικήν· ἔφη γάρ, Ἀλλ' εἴ γε μὴ ἐμοὶ
 ἐπλησίαζεν οὗτος, οὐκ οἴει μακρῷ χείρω ἂν αὐτὸν
@@ -2827,7 +2819,7 @@
 μητέρα ἔτυπτεν ἢ παρθένους συνήρπαζε, τί ταῦτα
 πρὸς ἐμέ;</p></sp></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="83"><sp><p>οὐ γὰρ παιδαγωγόν με ἐπεστήσατε αὐτῷ.  Τοιαῦτα γέρων ἄνθρωπος ὑπὲρ φιλοσοφίας ἔλεγε.
+<div type="textpart" subtype="section" n="83"><sp><p>οὐ γὰρ παιδαγωγόν με ἐπεστήσατε αὐτῷ.  Τοιαῦτα γέρων ἄνθρωπος ὑπὲρ φιλοσοφίας ἔλεγε.
 σὺ δὲ καὶ αὐτὸς ἂν φαίης, ὦ Ἑρμότιμε, ἱκανὸν
 
 
@@ -2849,7 +2841,7 @@
 
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="84">
+<div type="textpart" subtype="section" n="84">
 <sp><speaker>ΛΥΚΙΝΟΣ</speaker><p> Καὶ τί δεῖ δακρύων, ὦ χρηστέ; τὸ γὰρ τοῦ
 μύθου ἐκεῖνο πάνυ συνετόν, οἶμαι, ὃν Αἴσωπος διηγεῖτο·
 ἔφη γὰρ ἄνθρωπόν τινα ἐπὶ τῇ ἠϊόνι
@@ -2866,7 +2858,7 @@
 μεταμαθήσῃ καὶ μεταχωρήσεις πρὸς τὸ βέλτιον.
 </p></sp></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="85"><sp><p> ταῦτα πάντα, ὦ φιλότης, ὁπόσα εἶπον, μή με
+<div type="textpart" subtype="section" n="85"><sp><p> ταῦτα πάντα, ὦ φιλότης, ὁπόσα εἶπον, μή με
 νομίσῃς κατὰ τῆς Στοᾶς παρεσκευασμένον ἢ
 ἔχθραν τινὰ ἐξαίρετον πρὸς Στωϊκοὺς ἐπανῃρημένον
 
@@ -2883,7 +2875,7 @@
 
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg063.perseus-grc3" n="86">
+<div type="textpart" subtype="section" n="86">
 <sp><speaker>ΕΡΜΟΤΙΜΟΣ</speaker><p> Εὖ λέγεις· ἄπειμι γοῦν ἐπ' αὐτὸ τοῦτο, ὡς
 μεταβαλοίμην καὶ αὐτὸ δὴ τὸ σχῆμα. ὄψει γοῦν
 οὐκ εἰς μακρὰν οὔτε πώγωνα ὥσπερ νῦν λάσιον καὶ

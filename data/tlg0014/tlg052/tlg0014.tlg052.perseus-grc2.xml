@@ -47,24 +47,12 @@
 			</sourceDesc>
 		</fileDesc>
 		<encodingDesc>
-			<refsDecl n="CTS">
-				<cRefPattern n="section"
-					matchPattern="(\w+)"
-					replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
-					<p>This pointer pattern extracts section</p>
-				</cRefPattern>
-			</refsDecl>
-			<refsDecl>
-				<refState unit="section"/>
-			</refsDecl>
 			<editorialDecl>
 				<quotation marks="none"/>
 			</editorialDecl>
-				<refsDecl xml:id="CTS">
-		  <citeStructure match="/TEI/text/body" use="@xml:base">
-		    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
-		  </citeStructure>
-		</refsDecl>
+				<refsDecl n="default" default="true">
+				  <citeStructure match="/TEI/text/body/div/div" use="@n" unit="section" />
+				</refsDecl>
 </encodingDesc>
 		<profileDesc>
 			<langUsage>
@@ -82,7 +70,7 @@
 	</teiHeader>
 	
 	<text xml:lang="grc">
-		<body xml:base="urn:cts:greekLit:tlg0014.tlg052.perseus-grc2">
+		<body>
 			<div n="urn:cts:greekLit:tlg0014.tlg052.perseus-grc2" type="edition" xml:lang="grc">
 <div type="textpart" subtype="section" n="1"><p rend="indent">οὐκ ἔστιν χαλεπώτερον οὐδέν, ὦ ἄνδρες δικασταί, ἢ ὅταν ἄνθρωπος δόξαν ἔχων καὶ δυνάμενος εἰπεῖν τολμᾷ ψεύδεσθαι καὶ μαρτύρων εὐπορῇ. ἀνάγκη γάρ ἐστιν τῷ φεύγοντι μηκέτι περὶ τοῦ πράγματος μόνον λέγειν, ἀλλὰ καὶ περὶ αὐτοῦ τοῦ λέγοντος, ὡς οὐκ εἰκὸς αὐτῷ διὰ τὴν δόξαν πιστεύειν.</p></div> 
 <div type="textpart" subtype="section" n="2"><p>εἰ γὰρ ἔθος καταστήσετε τοῖς δυναμένοις εἰπεῖν καὶ δόξαν ἔχουσι μᾶλλον πιστεύειν ἢ τοῖς ἀδυνατωτέροις, ἐφʼ ὑμῖν αὐτοῖς ἔσεσθε τὸ ἔθος τοῦτο κατεσκευακότες. δέομαι οὖν ὑμῶν, εἴπερ τι καὶ ἄλλο πώποτε πρᾶγμα αὐτὸ καθʼ αὑτὸ ἐδικάσατε, μηδὲ μεθʼ ἑτέρων τὴν γνώμην γενόμενοι, μήτε μετὰ τῶν διωκόντων μήτε μετὰ τῶν φευγόντων, ἀλλὰ τὸ δίκαιον σκεψάμενοι, οὕτω καὶ νῦν διαγνῶναι. ἐξ ἀρχῆς δʼ ὑμῖν διηγήσομαι.</p></div> 

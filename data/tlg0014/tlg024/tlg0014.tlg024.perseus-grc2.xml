@@ -47,24 +47,12 @@
 			</sourceDesc>
 		</fileDesc>
 		<encodingDesc>
-			<refsDecl n="CTS">
-				<cRefPattern n="section"
-					matchPattern="(\w+)"
-					replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
-					<p>This pointer pattern extracts section</p>
-				</cRefPattern>
-			</refsDecl>
-			<refsDecl>
-				<refState unit="section"/>
-			</refsDecl>
 			<editorialDecl>
 				<quotation marks="none"/>
 			</editorialDecl>
-				<refsDecl xml:id="CTS">
-		  <citeStructure match="/TEI/text/body" use="@xml:base">
-		    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
-		  </citeStructure>
-		</refsDecl>
+				<refsDecl n="default" default="true">
+				  <citeStructure match="/TEI/text/body/div/div" use="@n" unit="section" />
+				</refsDecl>
 </encodingDesc>
 		<profileDesc>
 			<langUsage>
@@ -81,7 +69,7 @@
 		</revisionDesc>
 	</teiHeader>
 	<text xml:lang="grc">
-		<body xml:base="urn:cts:greekLit:tlg0014.tlg024.perseus-grc2"> 
+		<body> 
 			<div n="urn:cts:greekLit:tlg0014.tlg024.perseus-grc2" type="edition" xml:lang="grc"> 
 <div type="textpart" subtype="section" n="1"><p rend="indent">τοῦ μὲν ἀγῶνος, ὦ ἄνδρες δικασταί, τοῦ παρόντος οὐδʼ ἂν αὐτὸν οἶμαι Τιμοκράτην εἰπεῖν ὡς αἴτιός ἐστιν ἄλλος τις αὐτῷ πλὴν αὐτὸς αὑτῷ. χρημάτων γὰρ οὐκ ὀλίγων ἀποστερῆσαι βουλόμενος τὴν πόλιν, παρὰ πάντας τοὺς νόμους νόμον εἰσήνεγκεν οὔτʼ ἐπιτήδειον οὔτε δίκαιον, ὦ ἄνδρες δικασταί· ὃς τὰ μὲν ἄλλʼ ὅσα λυμανεῖται καὶ χεῖρον ἔχειν τὰ κοινὰ ποιήσει, κύριος εἰ γενήσεται, τάχα δὴ καθʼ ἕκαστον ἀκούοντες ἐμοῦ μαθήσεσθε, ἓν δʼ, ὃ μέγιστον ἔχω καὶ προχειρότατον πρὸς ὑμᾶς εἰπεῖν, οὐκ ἀποτρέψομαι.</p></div> 
 <div type="textpart" subtype="section" n="2"><p>τὴν γὰρ ὑμετέραν ψῆφον, ἣν ὀμωμοκότες περὶ πάντων φέρετε, λύει καὶ ποιεῖ τοῦ μηδενὸς ἀξίαν ὁ τουτουὶ νόμος, οὐχ ἵνα κοινῇ τι τὴν πόλιν ὠφελήσῃ (πῶς γάρ; ὅς γε, ἃ δοκεῖ συνέχειν τὴν πολιτείαν, τὰ δικαστήρια, ταῦτʼ ἄκυρα ποιεῖ τῶν προστιμημάτων τῶν ἐπὶ τοῖς ἀδικήμασιν ἐκ τῶν νόμων ὡρισμένων), ἀλλʼ ἵνα τῶν πολὺν χρόνον ὑμᾶς τινες ἐκκεκαρπωμένων καὶ πολλὰ τῶν ὑμετέρων διηρπακότων μηδʼ ἃ κλέπτοντες φανερῶς ἐλήφθησαν καταθῶσιν.</p></div> 

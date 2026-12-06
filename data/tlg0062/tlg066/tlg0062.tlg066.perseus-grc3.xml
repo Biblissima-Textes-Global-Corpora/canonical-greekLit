@@ -60,22 +60,12 @@
 <p>optical character recognition</p>
 </correction>
 </editorialDecl>
-<refsDecl n="CTS">
-    <cRefPattern n="section" matchPattern="(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
-        <p>This pointer pattern extracts book and section.</p>
-    </cRefPattern>
-    <cRefPattern n="book" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
-        <p>This pointer pattern extracts book.</p>
-    </cRefPattern>
-</refsDecl>
 <!-- <refsDecl doctype="TEI.2">
 <state unit="section" n="chunk"/>
 </refsDecl>-->
-<refsDecl xml:id="CTS">
-  <citeStructure match="/TEI/text/body" use="@xml:base">
-    <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
-      <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
-    </citeStructure>
+<refsDecl n="default" default="true">
+  <citeStructure match="/TEI/text/body/div/div" use="@n" unit="book">
+    <citeStructure match="./div" use="@n" unit="section" delim="." />
   </citeStructure>
 </refsDecl>
 </encodingDesc>
@@ -90,19 +80,19 @@
 </teiHeader>
 
 <text xml:lang="grc">
-<body xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3">
+<body>
 
 
 <div n="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3" type="edition" xml:lang="grc"> 
  <pb n="v.7.p.2"/> <head><milestone unit="altchap" n="328"/>ΝΕΚΡΙΚΟΙ ΔΙΑΛΟΓΟΙ</head> 
 
-<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3" n="1"> <milestone unit="altbook" n="1"/> <head>ΔΙΟΓΕΝΟΥΣ ΚΑΙ ΠΟΛΥΔΕΥΚΟΥΣ</head> 
+<div type="textpart" subtype="book" n="1"> <milestone unit="altbook" n="1"/> <head>ΔΙΟΓΕΝΟΥΣ ΚΑΙ ΠΟΛΥΔΕΥΚΟΥΣ</head> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:1" n="1"> 
+<div type="textpart" subtype="section" n="1"> 
 <sp><speaker>ΔΙΟΓΕΝΗΣ</speaker>
 <p>Ὦ Πολύδευκες, ἐντέλλομαί σοι, ἐπειδὰν <milestone unit="altpage" n="329"/> τάχιστα ἀνέλθῃς,—σὸν γάρ ἐστιν, οἶμαι, ἀναβιῶναι αὔριον—ἤν που ἴδῃς Μένιππον τὸν κύνα,—εὕροις δ’ ἂν αὐτὸν ἐν Κορίνθῳ κατὰ τὸ Κράνειον <note xml:lang="mul" n="7.2.1">Κράνιον codd. vett.</note> ἢ ἐν Λυκείῳ τῶν ἐριζόντων πρὸς ἀλλήλους φιλοσόφων καταγελῶντα—εἰπεῖν πρὸς αὐτόν, ὅτι σοί, ὦ Μένιππε, κελεύει ὁ Διογένης, εἴ σοι ἱκανῶς τὰ ὑπὲρ γῆς καταγεγέλασται, ἥκειν ἐνθάδε πολλῷ πλείω ἐπιγελασόμενον· ἐκεῖ μὲν γὰρ ἐν ἀμφιβόλῳ σοὶ ἔτι ὁ γέλως ἦν καὶ πολὺ τὸ “τίς γὰρ ὅλως οἶδε τὰ μετὰ τὸν βίον;<milestone unit="altpage" n="330"/>”, ἐνταῦθα δὲ οὐ παύσῃ βεβαίως γελῶν καθάπερ ἐγὼ νῦν, καὶ μάλιστα ἐπειδὰν ὁρᾷς τοὺς πλουσίους καὶ σατράπας καὶ τυράννους οὕτω ταπεινοὺς καὶ ἀσήμους, ἐκ μόνης οἰμωγῆς διαγινωσκομένους, καὶ ὅτι μαλθακοὶ καὶ ἀγεννεῖς εἰσι μεμνημένοι τῶν ἄνω. ταῦτα λέγε αὐτῷ, καὶ <milestone unit="altpage" n="331"/> προσέτι ἐμπλησάμενον τὴν πήραν ἥκειν θέρμων τε πολλῶν καὶ εἴ που εὕροι ἐν τῇ τριόδῳ Ἑκάτης δεῖπνον κείμενον ἢ ᾠὸν ἐκ καθαρσίου ἤ τι τοιοῦτον.</p></sp> <pb n="v.7.p.4"/> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:1" n="2"> 
+<div type="textpart" subtype="section" n="2"> 
 <sp><speaker>ΠΟΛΥΔΕΥΚΗΣ</speaker>
 <p>Ἀλλ' ἀπαγγελῶ ταῦτα, ὦ Διόγενες. ὅπως <milestone unit="altpage" n="332"/> δὲ εἰδῶ μάλιστα ὁποῖός τίς ἐστι τὴν ὄψιν—</p></sp> 
 <sp><speaker>ΔΙΟΓΕΝΗΣ</speaker>
@@ -122,7 +112,7 @@
 <sp><speaker>ΠΟΛΥΔΕΥΚΗΣ</speaker>
 <p>Καὶ ταῦτα, ὦ Διόγενες, ἀπαγγελῶ.</p></sp> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:1" n="3"> 
+<div type="textpart" subtype="section" n="3"> 
 <sp><speaker>ΔΙΟΓΕΝΗΣ</speaker>
 <p>Τοῖς πλουσίοις δ’ ὦ φίλτατον Πολυδεύκιον, ἀπάγγελλε ταῦτα παρ' ἡμῶν· τί, ὦ μάταιοι, τὸν χρυσὸν φυλάττετε; τί δὲ τιμωρεῖσθε ἑαυτοὺς λογιζόμενοι τοὺς τόκους καὶ τάλαντα ἐπὶ ταλάντοις συντιθέντες, οὓς χρὴ ἕνα ὀβολὸν ἔχοντας ἥκειν μετ' ὀλίγον;</p></sp> 
 <sp><speaker>ΠΟΛΥΔΕΥΚΗΣ</speaker>
@@ -132,7 +122,7 @@
 <sp><speaker>ΠΟΛΥΔΕΥΚΗΣ</speaker>
 <p>Οὐ χαλεπὸν οὐδὲ ταῦτα εἰπεῖν πρὸς τοὺς καλοὺς καὶ ἰσχυρούς.</p></sp> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:1" n="4"> 
+<div type="textpart" subtype="section" n="4"> 
 <sp><speaker>ΔΙΟΓΕΝΗΣ</speaker>
 <p>Καὶ τοῖς πένησιν, ὦ Λάκων,—πολλοὶ δ’ εἰσὶ καὶ ἀχθόμενοι τῷ πράγματι καὶ οἰκτείροντες τὴν <pb n="v.7.p.8"/> ἀπορίαν—λέγε μήτε δακρύειν μήτε οἰμώζειν διηγησάμενος τὴν ἐνταῦθα ἰσοτιμίαν, καὶ ὅτι ὄψονται τοὺς ἐκεῖ πλουσίους οὐδὲν ἀμείνους αὑτῶν· <milestone unit="altchap" n="335"/> καὶ Λακεδαιμονίοις δὲ τοῖς σοῖς ταῦτα, εἰ δοκεῖ, παρ' ἐμοῦ ἐπιτίμησον λέγων ἐκλελύσθαι αὐτούς.</p></sp> 
 <sp><speaker>ΠΟΛΥΔΕΥΚΗΣ</speaker>
@@ -140,9 +130,9 @@
 <sp><speaker>ΔΙΟΓΕΝΗΣ</speaker>
 <p>Ἐάσωμεν τούτους, ἐπεί σοι δοκεῖ· σὺ δὲ οἷς προεῖπον ἀπένεγκον παρ' ἐμοῦ τοὺς λόγους.</p></sp> </div> </div> 
 
-<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3" n="2"> <milestone unit="altbook" n="22"/> <head>ΧΑΡΩΝΟΣ ΚΑΙ ΜΕΝΙΠΠΟΥ</head> 
+<div type="textpart" subtype="book" n="2"> <milestone unit="altbook" n="22"/> <head>ΧΑΡΩΝΟΣ ΚΑΙ ΜΕΝΙΠΠΟΥ</head> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:2" n="1"> 
+<div type="textpart" subtype="section" n="1"> 
 <sp><speaker>ΧΑΡΩΝ</speaker>
 <p>Ἀπόδος, ὦ κατάρατε, τὰ πορθμεῖα.</p></sp> 
 <sp><speaker>ΜΕΝΙΠΠΟΣ</speaker>
@@ -164,7 +154,7 @@
 <sp><speaker>ΜΕΝΙΠΠΟΣ</speaker>
 <p>Ὁ Ἑρμῆς ὑπὲρ ἐμοῦ σοι ἀποδότω, ὅς με παρέδωκέ σοι.</p></sp> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:2" n="2"> 
+<div type="textpart" subtype="section" n="2"> 
 <sp><speaker>ΕΡΜΗΣ</speaker>
 <p>Νὴ Δί' ὀναίμην <note xml:lang="mul" n="7.10.3">ὠνάμην β.</note> γε, εἰ μέλλω καὶ ὑπερεκτίνειν τῶν νεκρῶν.</p></sp> 
 <sp><speaker>ΧΑΡΩΝ</speaker>
@@ -182,7 +172,7 @@
 <sp><speaker>ΧΑΡΩΝ</speaker>
 <p> Οὐδὲν ταῦτα πρὸς πορθμέα· τὸν ὀβολὸν ἀποδοῦναί σε δεῖ· οὐ θέμις ἄλλως γενέσθαι.</p></sp> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:2" n="3"> 
+<div type="textpart" subtype="section" n="3"> 
 <sp><speaker>ΜΕΝΙΠΠΟΣ</speaker>
 <p>Οὐκοῦν ἄπαγέ με αὖθις ἐς τὸν βίον.</p></sp> 
 <sp><speaker>ΧΑΡΩΝ</speaker>
@@ -202,9 +192,9 @@
 <sp><speaker>ΜΕΝΙΠΠΟΣ</speaker>
 <p>Ἄν λάβῃς, ὦ βέλτιστε· δὶς δὲ οὐκ ἂν λάβοις.</p></sp> </div> </div> 
 
-<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3" n="3"> <milestone unit="altbook" n="2"/> <head><milestone unit="altchap" n="336"/>ΝΕΚΡΩΝ ΠΛΟΥΤΩΝΙ ΚΑΤΑ ΜΕΝΙΠΠΟΥ <note xml:lang="mul" n="7.14.1">Titulus: ΠΛΟΥΤΩΝ Η ΚΑΤΑ ΜΕΝΙΠΠΟΥ β.</note> </head> 
+<div type="textpart" subtype="book" n="3"> <milestone unit="altbook" n="2"/> <head><milestone unit="altchap" n="336"/>ΝΕΚΡΩΝ ΠΛΟΥΤΩΝΙ ΚΑΤΑ ΜΕΝΙΠΠΟΥ <note xml:lang="mul" n="7.14.1">Titulus: ΠΛΟΥΤΩΝ Η ΚΑΤΑ ΜΕΝΙΠΠΟΥ β.</note> </head> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:3" n="1"> 
+<div type="textpart" subtype="section" n="1"> 
 <sp><speaker>ΚΡΟΙΣΟΣ</speaker>
 <p>Οὐ φέρομεν, ὦ Πλούτων, Μένιππον τουτονὶ τὸν κύνα παροικοῦντα· ὥστε ἢ ἐκεῖνόν ποι κατάστησον ἢ ἡμεῖς μετοικήσομεν εἰς ἕτερον τόπον.</p></sp> 
 <sp><speaker>ΠΛΟΥΤΩΝ</speaker>
@@ -222,7 +212,7 @@
 <sp><speaker>ΠΛΟΥΤΩΝ</speaker>
 <p>Οὐδαμῶς, ἀλλ’ οὐκ ἂν ἐθέλοιμι στασιάζειν ὑμᾶς.</p></sp> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:3" n="2"> 
+<div type="textpart" subtype="section" n="2"> 
 <sp><speaker>ΜΕΝΙΠΠΟΣ</speaker>
 <p>Καὶ μήν, ὦ κάκιστοι Λυδῶν καὶ Φρυγῶν καὶ Ἀσσυρίων, οὕτω γινώσκετε ὡς οὐδὲ παυσομένου μου· ἔνθα γὰρ ἂν ἴητε, ἀκολουθήσω ἀνιῶν καὶ κατᾴδων καὶ καταγελῶν.</p></sp> 
 <sp><speaker>ΚΡΟΙΣΟΣ</speaker>
@@ -238,15 +228,15 @@
 <sp><speaker>ΜΕΝΙΠΠΟΣ</speaker>
 <p>Εὖ γε, οὕτω ποιεῖτε· ὀδύρεσθε μὲν ὑμεῖς, ἐγὼ δὲ τὸ γνῶθι σαυτὸν πολλάκις συνείρων ἐπᾴσομαι ὑμῖν· πρέποι γὰρ ἂν ταῖς τοιαύταις οἰμωγαῖς ἐπᾳδόμενον.</p></sp> </div> </div> 
 
-<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3" n="4"> <milestone unit="altbook" n="21"/> <head>ΜΕΝΙΠΠΟΥ ΚΑΙ ΚΕΡΒΕΡΟΥ</head> 
+<div type="textpart" subtype="book" n="4"> <milestone unit="altbook" n="21"/> <head>ΜΕΝΙΠΠΟΥ ΚΑΙ ΚΕΡΒΕΡΟΥ</head> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:4" n="1"> 
+<div type="textpart" subtype="section" n="1"> 
 <sp><speaker>ΜΕΝΙΠΠΟΣ</speaker>
 <p>Ὦ Κέρβερε—συγγενὴς γάρ εἰμί σοι κύων καὶ αὐτὸς ὤν—εἰπέ μοι πρὸς τῆς Στυγός, οἷος ἦν ὁ Σωκράτης, ὁπότε κατῄει παρ' ὑμᾶς· εἰκὸς δέ σε θεὸν ὄντα μὴ ὑλακτεῖν μόνον, ἀλλὰ καὶ ἀνθρωπίνως <note xml:lang="mul" n="7.18.1">ἀνθρωπικῶς β.</note> φθέγγεσθαι, ὁπότ' ἐθέλοις.</p></sp> <milestone unit="altpage" n="421"/> 
 <sp><speaker>ΚΕΡΒΕΡΟΣ</speaker>
 <p> Πόρρωθεν μέν, ὦ Μένιππε, παντάπασιν ἐδόκει ἀτρέπτῳ τῷ προσώπῳ προσιέναι καὶ οὐ πάνυ δεδιέναι τὸν θάνατον δοκῶν καὶ τοῦτο ἐμφῆναι τοῖς <pb n="v.7.p.20"/> ἔξω τοῦ στομίου ἑστῶσιν ἐθέλων, ἐπεὶ δὲ κατέκυψεν εἴσω τοῦ χάσματος καὶ εἶδε τὸν ζόφον, κἀγὼ ἔτι διαμέλλοντα αὐτὸν δακὼν τῷ κωνείῳ <note xml:lang="mul" n="7.20.1">haud scio an τῷ κωνείῳ delendum sit.</note> κατέσπασα τοῦ ποδός, ὥσπερ τὰ βρέφη ἐκώκυεν καὶ τὰ ἑαυτοῦ παιδία ὠδύρετο καὶ παντοῖος ἐγίνετο.</p></sp> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:4" n="2"> 
+<div type="textpart" subtype="section" n="2"> 
 <sp><speaker>ΜΕΝΙΠΠΟΣ</speaker>
 <p>Οὐκοῦν σοφιστὴς ὁ ἄνθρωπος ἦν καὶ οὐκ ἀληθῶς κατεφρόνει τοῦ πράγματος;</p></sp> 
 <sp><speaker>ΚΕΡΒΕΡΟΣ</speaker>
@@ -256,9 +246,9 @@
 <sp><speaker>ΚΕΡΒΕΡΟΣ</speaker>
 <p> Μόνος, ὦ Μένιππε, ἀξίως τοῦ γένους, καὶ Διογένης πρὸ σοῦ, ὅτι μὴ ἀναγκαζόμενοι ἐσῄειτε μηδ’ ὠθούμενοι, ἀλλ’ ἐθελούσιοι, γελῶντες, οἰμώζειν παραγγείλαντες ἅπασιν.</p></sp> </div> </div> 
 
-<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3" n="5"> <milestone unit="altbook" n="18"/> <head>ΜΕΝΙΠΠΟΥ ΚΑΙ ΕΡΜΟΥ</head> 
+<div type="textpart" subtype="book" n="5"> <milestone unit="altbook" n="18"/> <head>ΜΕΝΙΠΠΟΥ ΚΑΙ ΕΡΜΟΥ</head> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:5" n="1"> 
+<div type="textpart" subtype="section" n="1"> 
 <sp><speaker>ΜΕΝΙΠΠΟΣ</speaker>
 <p>Ποῦ δαὶ <note xml:lang="mul" n="7.20.3">δαὶ β: δὲ γ, ut saepe.</note> οἱ καλοί εἰσιν ἢ αἱ καλαί, Ἑρμῆ; ξενάγησόν με νέηλυν ὄντα.</p></sp> <pb n="v.7.p.22"/> 
 <sp><speaker>ΕΡΜΗΣ</speaker>
@@ -272,7 +262,7 @@
 <sp><speaker>ΕΡΜΗΣ</speaker>
 <p>Τουτὶ τὸ κρανίον ἡ Ἑλένη ἐστίν.</p></sp> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:5" n="2"> 
+<div type="textpart" subtype="section" n="2"> 
 <sp><speaker>ΜΕΝΙΠΠΟΣ</speaker>
 <p>Εἶτα διὰ τοῦτο αἱ χίλιαι νῆες ἐπληρώθησαν ἐξ ἁπάσης τῆς Ἑλλάδος καὶ τοσοῦτοι ἔπεσον Ἕλληνές τε καὶ βάρβαροι καὶ τοσαῦται πόλεις ἀνάστατοι γεγόνασιν;</p></sp> 
 <sp><speaker>ΕΡΜΗΣ</speaker>
@@ -282,9 +272,9 @@
 <sp><speaker>ΕΡΜΗΣ</speaker>
 <p>Οὐ σχολή μοι, ὦ Μένιππε, συμφιλοσοφεῖν σοι. ὥστε σὺ μὲν ἐπιλεξάμενος τόπον, ἔνθα ἂν ἐθέλῃς, κεῖσο καταβαλὼν σεαυτόν, ἐγὼ δὲ τοὺς ἄλλους νεκροὺς ἤδη μετελεύσομαι.</p></sp> </div> </div> 
 
-<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3" n="6"> <milestone unit="altbook" n="20"/> <head><milestone unit="altchap" n="412"/>ΜΕΝΙΠΠΟΥ ΚΑΙ ΑΙΑΚΟΥ</head> 
+<div type="textpart" subtype="book" n="6"> <milestone unit="altbook" n="20"/> <head><milestone unit="altchap" n="412"/>ΜΕΝΙΠΠΟΥ ΚΑΙ ΑΙΑΚΟΥ</head> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:6" n="1"> 
+<div type="textpart" subtype="section" n="1"> 
 <sp><speaker>ΜΕΝΙΠΠΟΣ</speaker>
 <p>Πρὸς τοῦ Πλούτωνος, ὦ Αἰακέ, περιήγησαί μοι τὰ ἐν ᾅδου πάντα.</p></sp> 
 <sp><speaker>ΑΙΑΚΟΣ</speaker>
@@ -294,7 +284,7 @@
 <sp><speaker>ΑΙΑΚΟΣ</speaker>
 <p>Οὗτος μὲν Ἀγαμέμνων, οὗτος δὲ Ἀχιλλεύς, οὗτος δὲ Ἰδομενεὺς πλησίον, οὗτος δὲ Ὀδυσσεύς, <note xml:lang="mul" n="7.26.1">πλησίον εἶτα Ὀδυσσεύς γ.</note> εἶτα Αἴας καὶ Διομήδης καὶ οἱ ἄριστοι τῶν Ἑλλήνων.</p></sp> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:6" n="2"> 
+<div type="textpart" subtype="section" n="2"> 
 <sp><speaker>ΜΕΝΙΠΠΟΣ</speaker>
 <p>Βαβαί, ὦ Ὅμηρε, οἷά σοι τῶν ῥαψῳδιῶν τὰ κεφάλαια χαμαὶ ἔρριπται ἄγνωστα καὶ ἄμορφα, κόνις πάντα καὶ λῆρος πολύς, ἀμενηνὰ ὡς ἀληθῶς κάρηνα. οὗτος δέ, ὦ Αἰακέ, τίς ἐστιν; <note xml:lang="mul" n="7.26.2">κάρηνα: (: = change of speaker) οὗτος δέ, ὦ Μένιππε, Κῦρός ἐστιν· β.</note> </p></sp> 
 <sp><speaker>ΑΙΑΚΟΣ</speaker>
@@ -306,7 +296,7 @@
 <sp><speaker>ΜΕΝΙΠΠΟΣ</speaker>
 <p>Οὐκοῦν ἀλλὰ προσπτύσομαί γε πάντως αὐτῷ ἀνρογύνῳ γε ὄντι.</p></sp> <pb n="v.7.p.28"/> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:6" n="3"> 
+<div type="textpart" subtype="section" n="3"> 
 <sp><speaker>ΑΙΑΚΟΣ</speaker>
 <p>Βούλει σοὶ ἐπιδείξω καὶ τοὺς σοφούς;</p></sp> 
 <sp><speaker>ΜΕΝΙΠΠΟΣ</speaker>
@@ -326,7 +316,7 @@
 <sp><speaker>ΠΥΘΑΓΟΡΑΣ</speaker>
 <p>Δὸς μόνον· ἄλλα παρὰ νεκροῖς δόγματα· ἔμαθον γάρ, ὡς οὐδὲν ἴσον κύαμοι καὶ κεφαλαὶ τοκήων ἐνθάδε.</p></sp> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:6" n="4"> <milestone unit="altpage" n="416"/> 
+<div type="textpart" subtype="section" n="4"> <milestone unit="altpage" n="416"/> 
 <sp><speaker>ΑΙΑΚΟΣ</speaker>
 <p>Οὗτος δὲ Σόλων ὁ Ἐξηκεστίδου καὶ Θαλῆς ἐκεῖνος καὶ παρ' αὐτοὺς Πιττακὸς καὶ οἱ ἄλλοι· ἑπτὰ δὲ πάντες εἰσὶν ὡς ὁρᾷς.</p></sp> <pb n="v.7.p.30"/> 
 <sp><speaker>ΜΕΝΙΠΠΟΣ</speaker>
@@ -352,7 +342,7 @@
 <sp><speaker>ΜΕΝΙΠΠΟΣ</speaker>
 <p>Καὶ τοῦτο ὅμοιον· σιμοὶ γὰρ ἅπαντες.</p></sp> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:6" n="5"> 
+<div type="textpart" subtype="section" n="5"> 
 <sp><speaker>ΣΩΚΡΑΤΗΣ</speaker>
 <p>Ἐμὲ ζητεῖς, ὦ Μένιππε;</p></sp> 
 <sp><speaker>ΜΕΝΙΠΠΟΣ</speaker>
@@ -372,7 +362,7 @@
 <sp><speaker>ΣΩΚΡΑΤΗΣ</speaker>
 <p>Καὶ αὐτὸς ἔφασκον ταῦτα πρὸς αὐτούς, οἱ δὲ εἰρωνείαν τὸ πρᾶγμα ᾤοντο εἶναι.</p></sp> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:6" n="6"> 
+<div type="textpart" subtype="section" n="6"> 
 <sp><speaker>ΜΕΝΙΠΠΟΣ</speaker>
 <p>Τίνες δέ εἰσιν οὗτοι οἱ περὶ σέ;</p></sp> 
 <sp><speaker>ΣΩΚΡΑΤΗΣ</speaker>
@@ -388,9 +378,9 @@
 <sp><speaker>ΜΕΝΙΠΠΟΣ</speaker>
 <p>Ἄπιθι· καὶ ταυτὶ γὰρ ἱκανά, ὦ Αἰακέ.</p></sp> </div> </div> 
 
-<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3" n="7"> <milestone unit="altbook" n="17"/> <head><milestone unit="altchap" n="406"/>ΜΕΝΙΠΠΟΥ ΚΑΙ ΤΑΝΤΑΛΟΥ</head> 
+<div type="textpart" subtype="book" n="7"> <milestone unit="altbook" n="17"/> <head><milestone unit="altchap" n="406"/>ΜΕΝΙΠΠΟΥ ΚΑΙ ΤΑΝΤΑΛΟΥ</head> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:7" n="1"> 
+<div type="textpart" subtype="section" n="1"> 
 <sp><speaker>ΜΕΝΙΠΠΟΣ</speaker>
 <p>Τί κλάεις, ὦ Τάνταλε; ἢ τί σεαυτὸν ὀδύρῃ <note xml:lang="mul" n="7.36.1">ὀδύρῃ β: οἰκτείρεις γ.</note> ἐπὶ τῇ λίμνῃ ἑστώς;</p></sp> 
 <sp><speaker>ΤΑΝΤΑΛΟΣ</speaker>
@@ -404,7 +394,7 @@
 <sp><speaker>ΤΑΝΤΑΛΟΣ</speaker>
 <p>Τοῦτ' αὐτὸ ἡ κόλασίς ἐστι, τὸ διψῆν τὴν ψυχὴν ὡς σῶμα οὖσαν.</p></sp> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:7" n="2"> 
+<div type="textpart" subtype="section" n="2"> 
 <sp><speaker>ΜΕΝΙΠΠΟΣ</speaker>
 <p>Αλλὰ τοῦτο μὲν οὕτως πιστεύσομεν, ἐπεὶ φῂς κολάζεσθαι τῷ δίψει. τί δ’ οὖν σοι τὸ δεινὸν ἔσται; ἢ δέδιας μὴ ἐνδείᾳ τοῦ ποτοῦ ἀποθάνῃς; οὐχ ὁρῶ γὰρ ἄλλον ᾅδην μετὰ τοῦτον ἢ θάνατον ἐντεῦθεν εἰς <note xml:lang="mul" n="7.38.1">ἐντεῦθεν εἰς edd.: ἐντεῦθεν ἢ β: ἐνταῦθα εἰς Γ: ἐνταῦθά που εἰς Ω.</note> ἕτερον τόπον.</p></sp> 
 <sp><speaker>ΤΑΝΤΑΛΟΣ</speaker>
@@ -416,9 +406,9 @@
 <sp><speaker>ΜΕΝΙΠΠΟΣ</speaker>
 <p>Θάρρει, ὦ Τάνταλε, ὡς οὔτε σὺ <note xml:lang="mul" n="7.38.2">οὔτε συ om. γ.</note> οὔτε ἄλλος πίεται τῶν νεκρῶν· ἀδύνατον γάρ· καίτοι οὐ <pb n="v.7.p.40"/> πάντες ὥσπερ σὺ ἐκ καταδίκης διψῶσι τοῦ ὕδατος αὐτοὺς οὐχ ὑπομένοντος.</p></sp> </div> </div> 
 
-<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3" n="8"> <milestone unit="altbook" n="26"/> <head><milestone unit="altchap" n="434"/>ΜΕΝΙΠΠΟΥ ΚΑΙ ΧΕΙΡΩΝΟΣ</head> 
+<div type="textpart" subtype="book" n="8"> <milestone unit="altbook" n="26"/> <head><milestone unit="altchap" n="434"/>ΜΕΝΙΠΠΟΥ ΚΑΙ ΧΕΙΡΩΝΟΣ</head> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:8" n="1"> 
+<div type="textpart" subtype="section" n="1"> 
 <sp><speaker>ΜΕΝΙΠΠΟΣ</speaker>
 <p>Ἤκουσα, ὦ Χείρων, ὡς θεὸς ὢν ἐπεθύμησας ἀποθανεῖν.</p></sp> 
 <sp><speaker>ΧΕΙΡΩΝ</speaker>
@@ -434,7 +424,7 @@
 <sp><speaker>ΜΕΝΙΠΠΟΣ</speaker>
 <p>Εὖ λέγεις, ὦ Χείρων. τὰ ἐν ᾅδου δὲ πῶς φέρεις, ἀφ' οὗ προελόμενος αὐτὰ ἥκεις;</p></sp> <milestone unit="altpage" n="436"/> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:8" n="2"> 
+<div type="textpart" subtype="section" n="2"> 
 <sp><speaker>ΧΕΙΡΩΝ</speaker>
 <p>Οὐκ ἀηδῶς, ὦ Μένιππε· ἡ γὰρ ἰσοτιμία πάνυ δημοτικὴ καὶ τὸ πρᾶγμα οὐδὲν ἔχει τὸ διάφορον ἐν φωτὶ εἶναι ἢ ἐν σκότῳ· ἄλλως τε οὔτε διψῆν ὥσπερ ἄνω οὔτε πεινῆν δεῖ, ἀλλ’ ἀνεπιδεεῖς <note xml:lang="mul" n="7.42.2">ἀνεπιδεεῖς β: ἀτελεῖς γ.</note> τούτων ἁπάντων ἐσμέν.</p></sp> 
 <sp><speaker>ΜΕΝΙΠΠΟΣ</speaker>
@@ -448,15 +438,15 @@
 <sp><speaker>ΜΕΝΙΠΠΟΣ</speaker>
 <p>Ὅπερ, οἶμαι, φασί, συνετὸν ὄντα ἀρέσκεσθαι καὶ ἀγαπᾶν τοῖς παροῦσι καὶ μηδὲν αὐτῶν ἀφόρητον οἴεσθαι.</p></sp> </div> </div> 
 
-<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3" n="9"> <milestone unit="altbook" n="28"/> <head><milestone unit="altchap" n="445"/>ΜΕΝΙΠΠΟΥ ΚΑΙ ΤΕΙΡΕΣΙΟΥ</head> 
+<div type="textpart" subtype="book" n="9"> <milestone unit="altbook" n="28"/> <head><milestone unit="altchap" n="445"/>ΜΕΝΙΠΠΟΥ ΚΑΙ ΤΕΙΡΕΣΙΟΥ</head> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:9" n="1"> 
+<div type="textpart" subtype="section" n="1"> 
 <sp><speaker>ΜΕΝΙΠΠΟΣ</speaker>
 <p>Ὦ Τειρεσία, εἰ μὲν καὶ τυφλὸς εἶ, οὐκέτι διαγνῶναι ῥᾴδιον. ἅπασι γὰρ ἡμῖν ὁμοῖα τὰ ὄμματα, κενά, μόνον δὲ αἱ <note xml:lang="mul" n="7.44.1">κενά, μόνον δὲ αἱ β: κεναὶ μόναι γ: fortasse κεναὶ μοναί αἱ legendum est.</note> χῶραι αὐτῶν· τὰ δ’ ἄλλα οὐκέτ' ἂν εἰπεῖν ἔχοις, τίς ὁ Φινεὺς ἦν ἢ τίς ὁ Λυγκεύς. ὅτι μέντοι μάντις ἦσθα καὶ ὅτι ἀμφότερα ἐγένου μόνος καὶ ἄρρην <note xml:lang="mul" n="7.44.2">καὶ ἄρρην γ: ἀνὴρ β.</note> καὶ γυνή, τῶν ποιητῶν ἀκούσας οἶδα. πρὸς τῶν θεῶν τοιγαροῦν εἰπέ μοι, ὁποτέρου ἡδίονος ἐπειράθης τῶν βίων, ὁπότε ἀνὴρ ἦσθα, ἢ ὁ γυναικεῖος ἀμείνων ἦν;</p></sp> 
 <sp><speaker>ΤΕΙΡΕΣΙΑΣ</speaker>
 <p>Παρὰ πολύ, ὦ Μένιππε, ὁ γυναικεῖος· ἀπραγμονέστερος γάρ. καὶ δεσπόζουσι τῶν ἀνδρῶν αἱ γυναῖκες, καὶ οὔτε πολεμεῖν ἀνάγκη αὐταῖς οὔτε παρ' ἔπαλξιν ἑστάναι οὔτ' ἐν ἐκκλησίᾳ διαφέρεσθαι οὔτ' ἐν δικαστηρίοις ἐξετάζεσθαι.</p></sp> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:9" n="2"> 
+<div type="textpart" subtype="section" n="2"> 
 <sp><speaker>ΜΕΝΙΠΠΟΣ</speaker>
 <p>Οὐ γὰρ ἀκήκοας, ὦ Τειρεσία, τῆς Εὐριπίδου Μηδείας, οἷα εἶπεν οἰκτείρουσα τὸ γυναικεῖον, ὡς <pb n="v.7.p.46"/> ἀθλίας οὔσας καὶ ἀφόρητόν τινα τὸν ἐκ τῶν ὠδίνων πόνον ὑφισταμένας; ἀτὰρ εἰπέ μοι,— <milestone unit="altpage" n="446"/> ὑπέμνησε γάρ με τὰ τῆς Μηδείας ἰαμβεῖα—καὶ ἔτεκές ποτε, ὁπότε γυνὴ ἦσθα, ἢ στεῖρα καὶ ἄγονος διετέλεσας ἐν ἐκείνῳ τῷ βίῳ;</p></sp> 
 <sp><speaker>ΤΕΙΡΕΣΙΑΣ</speaker>
@@ -476,7 +466,7 @@
 <sp><speaker>ΜΕΝΙΠΠΟΣ</speaker>
 <p>Οὐ χρὴ γὰρ ἀπιστεῖν, ὦ Τειρεσία, τοῖς τοιούτοις, <milestone unit="altpage" n="447"/> ἀλλὰ καθάπερ τινὰ βλᾶκα μὴ ἐξετάζοντα, εἴτε δυνατά ἐστιν εἴτε καὶ μή, παραδέχεσθαι;</p></sp> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:9" n="3"> 
+<div type="textpart" subtype="section" n="3"> 
 <sp><speaker>ΤΕΙΡΕΣΙΑΣ</speaker>
 <p>Σὺ οὖν οὐδὲ τὰ ἄλλα πιστεύεις οὕτω γενέσθαι, ὁπόταν ἀκούσῃς ὅτι ὄρνεα ἐκ γυναικῶν ἐγένοντό τινες ἢ δένδρα ἢ θηρία, τὴν Ἀηδόνα ἢ τὴν Δάφνην ἢ τὴν τοῦ Λυκάονος θυγατέρα;</p></sp> 
 <sp><speaker>ΜΕΝΙΠΠΟΣ</speaker>
@@ -486,9 +476,9 @@
 <sp><speaker>ΜΕΝΙΠΠΟΣ</speaker>
 <p>Ἔτι ἔχῃ, ὦ Τειρεσία, τῶν ψευσμάτων; ἀλλὰ κατὰ τοὺς μάντεις τοῦτο ποιεῖς· ἔθος γὰρ ὑμῖν μηδὲν ὑγιὲς λέγειν.</p></sp> <pb n="v.7.p.50"/> </div> </div> 
 
-<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3" n="10"> <milestone unit="altbook" n="3"/> <head><milestone unit="altchap" n="338"/>ΜΕΝΙΠΠΟΥ, ΑΜΦΙΛΟΧΟΥ ΚΑΙ ΤΡΟΦΩΝΙΟΥ</head> 
+<div type="textpart" subtype="book" n="10"> <milestone unit="altbook" n="3"/> <head><milestone unit="altchap" n="338"/>ΜΕΝΙΠΠΟΥ, ΑΜΦΙΛΟΧΟΥ ΚΑΙ ΤΡΟΦΩΝΙΟΥ</head> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:10" n="1"> 
+<div type="textpart" subtype="section" n="1"> 
 <sp><speaker>ΜΕΝΙΠΠΟΣ</speaker>
 <p>Σφὼ μέντοι, ὦ Τροφώνιε καὶ Ἀμφίλοχε, νεκροὶ ὄντες οὐκ οἶδ’ ὅπως ναῶν κατηξιώθητε καὶ μάντεις δοκεῖτε, καὶ οἱ μάταιοι τῶν ἀνθρώπων θεοὺς ὑμᾶς ὑπειλήφασιν εἶναι.</p></sp> <milestone unit="altpage" n="339"/> 
 <sp><speaker>ΑΜΦΙΛΟΧΟΣ</speaker>
@@ -498,7 +488,7 @@
 <sp><speaker>ΤΡΟΦΩΝΙΟΣ</speaker>
 <p>Ὦ Μένιππε, Ἀμφίλοχος μὲν οὗτος ἂν εἰδείη ὅ τι αὐτῷ ἀποκριτέον ὑπὲρ αὑτοῦ, ἐγὼ δὲ ἥρως εἰμὶ καὶ μαντεύομαι, ἤν τις κατέλθῃ παρ' ἐμέ. σὺ δὲ ἔοικας οὐκ ἐπιδεδημηκέναι Λεβαδείᾳ τὸ παράπαν· οὐ γὰρ ἂν <note xml:lang="mul" n="7.50.1">οὐ γὰρ ἂν rec.: οὐ γὰρ βγ.</note> ἠπίστεις σὺ τούτοις.</p></sp> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:10" n="2"> 
+<div type="textpart" subtype="section" n="2"> 
 <sp><speaker>ΜΕΝΙΠΠΟΣ</speaker>
 <p>Τί φῄς; εἰ μὴ εἰς Λεβάδειαν γὰρ παρέλθω καὶ ἐσταλμένος ταῖς ὀθόναις γελοίως μᾶζαν ἐν ταῖν χεροῖν <milestone unit="altpage" n="340"/> ἔχων εἰσερπύσω διὰ τοῦ στομίου ταπεινοῦ ὄντος ἐς τὸ σπήλαιον, οὐκ ἂν ἠδυνάμην εἰδέναι, ὅτι νεκρὸς εἶ ὥσπερ ἡμεῖς μόνῃ τῇ γοητείᾳ διαφέρων; ἀλλὰ πρὸς τῆς μαντικῆς, τί δαὶ ὁ ἥρως ἐστίν; ἀγνοῶ γάρ.</p></sp> <pb n="v.7.p.52"/> 
 <sp><speaker>ΤΡΟΦΩΝΙΟΣ</speaker>
@@ -510,9 +500,9 @@
 <sp><speaker>ΜΕΝΙΠΠΟΣ</speaker>
 <p>Οὐκ οἶδα, ὦ Τροφώνιε, ὅ τι καὶ λέγεις· ὅτι μέντοι ὅλος εἶ νεκρὸς ἀκριβῶς ὁρῶ.</p></sp> </div> </div> 
 
-<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3" n="11"> <milestone unit="altbook" n="16"/> <head><milestone unit="altchap" n="402"/>ΔΙΟΓΕΝΟΥΣ ΚΑΙ ΗΡΑΚΛΕΟΥΣ</head> 
+<div type="textpart" subtype="book" n="11"> <milestone unit="altbook" n="16"/> <head><milestone unit="altchap" n="402"/>ΔΙΟΓΕΝΟΥΣ ΚΑΙ ΗΡΑΚΛΕΟΥΣ</head> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:11" n="1"> 
+<div type="textpart" subtype="section" n="1"> 
 <sp><speaker>ΔΙΟΓΕΝΗΣ</speaker>
 <p>Οὐχ Ἡρακλῆς οὗτός ἐστιν; οὐ μὲν οὖν ἄλλος, μὰ τὸν Ἡρακλέα. τὸ τόξον, τὸ ῥόπαλον, ἡ λεοντῆ, τὸ μέγεθος, ὅλος Ἡρακλῆς ἐστιν. εἶτα τέθνηκεν Διὸς υἱὸς ὤν; εἰπέ μοι, ὦ καλλίνικε, νεκρὸς εἶ; ἐγὼ γάρ σοι ἔθυον ὑπὲρ γῆς ὡς θεῷ.</p></sp> 
 <sp><speaker>ΗΡΑΚΛΗΣ</speaker>
@@ -522,7 +512,7 @@
 <sp><speaker>ΗΡΑΚΛΗΣ</speaker>
 <p>Ναί· οὐ γὰρ ἐκεῖνος τέθνηκεν, ἀλλ’ ἐγὼ ἡ εἰκὼν αὐτοῦ.</p></sp> <milestone unit="altpage" n="403"/> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:11" n="2"> 
+<div type="textpart" subtype="section" n="2"> 
 <sp><speaker>ΔΙΟΓΕΝΗΣ</speaker>
 <p>Μανθάνω· ἄντανδρόν σε τῷ Πλούτωνι παραδέδωκεν <note xml:lang="mul" n="7.54.1">παρέδωκεν β.</note> ἀνθ' ἑαυτοῦ, καὶ σὺ νῦν ἀντ' ἐκείνου νεκρὸς εἶ.</p></sp> 
 <sp><speaker>ΗΡΑΚΛΗΣ</speaker>
@@ -534,7 +524,7 @@
 <sp><speaker>ΔΙΟΓΕΝΗΣ</speaker>
 <p>Ἀληθῆ λέγεις· ἀκριβῶς γάρ, ὥστε αὐτὸς ἐκεῖνος εἶναι. ὅρα γοῦν μὴ τὸ ἐναντίον ἐστὶ καὶ σὺ μὲν εἶ ὁ Ἡρακλῆς, τὸ δὲ εἴδωλον γεγάμηκεν τὴν Ἥβην παρὰ τοῖς θεοῖς.</p></sp> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:11" n="3"> 
+<div type="textpart" subtype="section" n="3"> 
 <sp><speaker>ΗΡΑΚΛΗΣ</speaker>
 <p>Θρασύς εἶ καὶ λάλος, καὶ εἰ μὴ παύσῃ σκώπτων εἰς ἐμέ, εἴσῃ αὐτίκα οἵου θεοῦ εἴδωλόν εἰμι.</p></sp> 
 <sp><speaker>ΔΙΟΓΕΝΗΣ</speaker>
@@ -542,7 +532,7 @@
 <sp><speaker>ΗΡΑΚΛΗΣ</speaker>
 <p>Ἐχρῆν μὲν μηδὲ ἀποκρίνεσθαι πρὸς ἄνδρα ἐξεπίτηδες <note xml:lang="mul" n="7.56.1">ἐξεπίτηδες γ: οὕτως β.</note> ἐρεσχηλοῦντα· ὅμως δ’ οὖν καὶ τοῦτο ἄκουσον· ὁπόσον μὲν γὰρ Ἀμφιτρύωνος ἐν τῷ Ἡρακλεῖ ἦν, τοῦτο τέθνηκεν καί εἰμι ἐγὼ ἐκεῖνο πᾶν, ὃ δὲ ἦν τοῦ Διός, ἐν οὐρανῷ σύνεστι τοῖς θεοῖς.</p></sp> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:11" n="4"> 
+<div type="textpart" subtype="section" n="4"> 
 <sp><speaker>ΔΙΟΓΕΝΗΣ</speaker>
 <p>Σαφῶς νῦν μανθάνω· δύο γὰρ φῂς ἔτεκεν ἡ Ἀλκμήνη κατὰ τὸ αὐτὸ Ἡρακλέας, τὸν μὲν ὑπ' Ἀμφιτρύωνι, τὸν δὲ παρὰ τοῦ Διός, ὥστε ἐλελήθειτε δίδυμοι ὄντες ὁμομήτριοι.</p></sp> 
 <sp><speaker>ΗΡΑΚΛΗΣ</speaker>
@@ -552,7 +542,7 @@
 <sp><speaker>ΗΡΑΚΛΗΣ</speaker>
 <p>Οὐ γὰρ καὶ πάντες οὕτως σοι δοκοῦσι συγκεῖσθαι ἐκ δυεῖν, ψυχῆς καὶ σώματος; ὥστε τί τὸ <pb n="v.7.p.58"/> <milestone unit="altpage" n="405"/> κωλῦόν ἐστι τὴν μὲν ψυχὴν ἐν οὐρανῷ εἶναι, ἥπερ ἦν ἐκ Διός, τὸ δὲ θνητὸν ἐμὲ παρὰ τοῖς νεκροῖς;</p></sp> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:11" n="5"> 
+<div type="textpart" subtype="section" n="5"> 
 <sp><speaker>ΔΙΟΓΕΝΗΣ</speaker>
 <p>Ἀλλ', ὦ βέλτιστε Ἀμφιτρυωνιάδη, καλῶς ἂν ταῦτα ἔλεγες, εἰ σῶμα ἦσθα, νῦν δὲ ἀσώματον εἴδωλον εἶ· ὥστε κινδυνεύεις τριπλοῦν ἤδη ποιῆσαι τὸν Ἡρακλέα.</p></sp> 
 <sp><speaker>ΗΡΑΚΛΗΣ</speaker>
@@ -564,9 +554,9 @@
 <sp><speaker>ΔΙΟΓΕΝΗΣ</speaker>
 <p>Διογένους τοῦ Σινωπέως εἴδωλον, αὐτὸς δὲ οὐ μὰ Δία “μετ' ἀθανάτοισι θεοῖσιν,” ἀλλὰ τοῖς βελτίστοις τῶν νεκρῶν σύνεστιν <note xml:lang="mul" n="7.58.2">τῶν νεκρῶν σύνεστιν γ: νεκρῶν ἀνδρῶν συνὼν β.</note> Ὁμήρου καὶ τῆς τοιαύτης <note xml:lang="mul" n="7.58.3">τοσαύτης β.</note> ψυχρολογίας καταγελῶν.</p></sp> <pb n="v.7.p.60"/> </div> </div> 
 
-<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3" n="12"> <milestone unit="altbook" n="14"/> <head>ΦΙΛΙΠΠΟΥ ΚΑΙ ΑΛΕΞΑΝΔΡΟΥ</head> 
+<div type="textpart" subtype="book" n="12"> <milestone unit="altbook" n="14"/> <head>ΦΙΛΙΠΠΟΥ ΚΑΙ ΑΛΕΞΑΝΔΡΟΥ</head> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:12" n="1"> 
+<div type="textpart" subtype="section" n="1"> 
 <sp><speaker>ΦΙΛΙΠΠΟΣ</speaker>
 <p>Νῦν μέν, ὦ Ἀλέξανδρε, οὐκ ἂν ἔξαρνος γένοιο μὴ οὐκ ἐμὸς υἱὸς εἶναι·<milestone unit="altpage" n="395"/>οὐ γὰρ ἂν τεθνήκεις Ἄμμωνός γε ὤν.</p></sp> 
 <sp><speaker>ΑΛΕΞΑΝΔΡΟΣ</speaker>
@@ -576,35 +566,35 @@
 <sp><speaker>ΑΛΕΞΑΝΔΡΟΣ</speaker>
 <p>Οὐ τοῦτο, ἀλλ’ οἱ βάρβαροι κατεπλάγησάν με καὶ οὐδεὶς ἔτι ἀνθίστατο οἰόμενοι θεῷ μάχεσθαι, ὥστε ῥᾷον ἐκράτουν αὐτῶν.</p></sp> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:12" n="2"> 
+<div type="textpart" subtype="section" n="2"> 
 <sp><speaker>ΦΙΛΙΠΠΟΣ</speaker>
 <p>Τίνων δὲ ἐκράτησας σύ γε ἀξιομάχων ἀνδρῶν, ὃς δειλοῖς ἀεὶ συνηνέχθης τοξάρια καὶ πελτίδια <note xml:lang="mul" n="7.60.1">πελτάρια β.</note> καὶ γέρρα οἰσύϊνα προβεβλημένοις; Ἑλλήνων κρατεῖν ἔργον ἦν, Βοιωτῶν καὶ Φωκέων καὶ Ἀθηναίων, καὶ τὸ Ἀρκάδων ὁπλιτικὸν καὶ τὴν Θετταλὴν ἵππον καὶ τοὺς Ἠλείων ἀκοντιστὰς καὶ τὸ Μαντινέων πελταστικὸν ἢ Θρᾷκας ἢ Ἰλλυριοὺς ἢ <pb n="v.7.p.62"/> καὶ Παίονας χειρώσασθαι, ταῦτα μεγάλα· Μήδων <milestone unit="altpage" n="396"/> δὲ καὶ Περσῶν καὶ Χαλδαίων, χρυσοφόρων ἀνθρώπων καὶ ἁβρῶν, οὐκ οἶσθα ὡς πρὸ σοῦ μύριοι μετὰ Κλεάρχου ἀνελθόντες ἐκράτησαν οὐδ’ εἰς χεῖρας ὑπομεινάντων ἐλθεῖν ἐκείνων, ἀλλὰ πρὶν ἢ τόξευμα ἐξικνεῖσθαι φυγόντων;</p></sp> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:12" n="3"> 
+<div type="textpart" subtype="section" n="3"> 
 <sp><speaker>ΑΛΕΞΑΝΔΡΟΣ</speaker>
 <p>Ἀλλ' οἱ Σκύθαι γε, ὦ πάτερ, καὶ οἱ Ἰνδῶν ἐλέφαντες οὐκ εὐκαταφρόνητόν τι ἔργον, καὶ ὅμως οὐ διαστήσας <note xml:lang="mul" n="7.62.1">διασπάσας γ.</note> αὐτοὺς οὐδὲ προδοσίαις ὠνούμενος τὰς νίκας ἐκράτουν αὐτῶν· οὐδ’ ἐπιώρκησα πώποτε ἢ ὑποσχόμενος ἐψευσάμην ἢ ἄπιστον ἔπραξά τι τοῦ νικᾶν ἕνεκα. καὶ τοὺς Ἕλληνας δὲ τοὺς μὲν ἀναιμωτὶ παρέλαβον, Θηβαίους δὲ ἴσως ἀκούεις ὅπως μετῆλθον.</p></sp> 
 <sp><speaker>ΦΙΛΙΠΠΟΣ</speaker>
 <p>Οἶδα ταῦτα πάντα· Κλεῖτος γὰρ ἀπήγγειλέ μοι, ὃν σὺ τῷ δορατίῳ διελάσας μεταξὺ δειπνοῦντα ἐφόνευσας, ὅτι με πρὸς τὰς σὰς πράξεις ἐπαινέσαι ἐτόλμησεν.</p></sp></div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:12" n="4"> 
+<div type="textpart" subtype="section" n="4"> 
  <sp rend="merge"><speaker>ΦΙΛΙΠΠΟΣ</speaker>
 <p>σὺ δὲ καὶ τὴν Μακεδονικὴν χλαμύδα καταβαλὼν κάνδυν, ὥς φασι, μετενέδυς καὶ τιάραν <milestone unit="altpage" n="397"/> ὀρθὴν ἐπέθου καὶ προσκυνεῖσθαι ὑπὸ Μακεδόνων, ἐλευθέρων ἀνδρῶν, ἠξίους, καὶ τὸ πάντων γελοιότατον, ἐμιμοῦ τὰ τῶν νενικημένων. ἐῶ γὰρ λέγειν ὅσα ἄλλα ἔπραξας, λέουσι συγκατακλείων πεπαιδευμένους ἄνδρας καὶ τοσούτους γαμῶν γάμους καὶ Ἡφαιστίωνα ὑπεραγαπῶν. ἓν ἐπῄνεσα <pb n="v.7.p.64"/> μόνον ἀκούσας, ὅτι ἀπέσχου τῆς τοῦ Δαρείου γυναικὸς καλῆς οὔσης, καὶ τῆς μητρὸς αὐτοῦ καὶ τῶν θυγατέρων ἐπεμελήθης· βασιλικὰ γὰρ ταῦτα.</p></sp> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:12" n="5"> 
+<div type="textpart" subtype="section" n="5"> 
 <sp><speaker>ΑΛΕΞΑΝΔΡΟΣ</speaker>
 <p>Τὸ φιλοκίνδυνον δέ, ὦ πάτερ, οὐκ ἐπαινεῖς καὶ τὸ ἐν Ὀξυδράκαις πρῶτον καθαλέσθαι ἐντὸς τοῦ τείχους καὶ τοσαῦτα λαβεῖν τραύματα;</p></sp> 
 <sp><speaker>ΦΙΛΙΠΠΟΣ</speaker>
 <p>Οὐκ ἐπαινῶ τοῦτο, ὦ Ἀλέξανδρε, οὐχ ὅτι μὴ καλὸν οἴομαι εἶναι καὶ τιτρώσκεσθαί ποτε τὸν βασιλέα καὶ προκινδυνεύειν τοῦ στρατοῦ, ἀλλ’ ὅτι σοι τὸ τοιοῦτο ἥκιστα συνέφερεν· θεὸς γὰρ εἶναι δοκῶν εἴ ποτε τρωθείης, καὶ βλέποιέν σε φοράδην τοῦ πολέμου ἐκκομιζόμενον, αἵματι ῥεόμενον, οἰμώζοντα ἐπὶ τῷ τραύματι, ταῦτα γέλως ἦν τοῖς <milestone unit="altpage" n="398"/> ὁρῶσιν, ᾗ καὶ ὁ Ἄμμων γόης καὶ ψευδόμαντις ἠλέγχετο καὶ οἱ προφῆται κόλακες. ἢ τίς οὐκ ἂν ἐγέλασεν ὁρῶν τὸν τοῦ Διὸς υἱὸν ἀποψύχοντα, <note xml:lang="mul" n="7.64.1">λειποψυχοῦντα β.</note> δεόμενον τῶν ἰατρῶν βοηθεῖν; νῦν μὲν γὰρ ὁπότε ἤδη τέθνηκας, οὐκ οἴει πολλοὺς εἶναι τοὺς τὴν προσποίησιν ἐκείνην ἐπικερτομοῦντας, ὁρῶντας τὸν νεκρὸν τοῦ θεοῦ ἐκτάδην κείμενον, μυδῶντα ἤδη καὶ ἐξῳδηκότα κατὰ νόμον ἁπάντων τῶν σωμάτων; ἄλλως τε καὶ τοῦτο, ὃ χρήσιμον ἔφης, ὦ Ἀλέξανδρε, τὸ διὰ τοῦτο κρατεῖν ῥᾳδίως, πολὺ τῆς δόξης ἀφῄρει τῶν κατορθουμένων· πᾶν γὰρ ἐδόκει ἐνδεὲς ὑπὸ θεοῦ γίγνεσθαι δοκοῦν.</p></sp> <pb n="v.7.p.66"/> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:12" n="6"> 
+<div type="textpart" subtype="section" n="6"> 
 <sp><speaker>ΑΛΕΞΑΝΔΡΟΣ</speaker>
 <p>Οὐ ταῦτα φρονοῦσιν οἱ ἄνθρωποι περὶ ἐμοῦ, ἀλλὰ Ἡρακλεῖ καὶ Διονύσῳ ἐνάμιλλον τιθέασί με. καίτοι τὴν Ἄορνον ἐκείνην, οὐδετέρου ἐκείνων λαβόντος, ἐγὼ μόνος ἐχειρωσάμην.</p></sp> 
 <sp><speaker>ΦΙΛΙΠΠΟΣ</speaker>
 <p>Ὁρᾷς ὅτι ταῦτα ὡς Ἄμμωνος υἱὸς λέγεις, ὃς Ἡρακλεῖ καὶ Διονύσῳ παραβάλλεις σεαυτόν; καὶ οὐκ αἰσχύνῃ, ὦ Ἀλέξανδρε, οὐδὲ τὸν τῦφον ἀπομαθήσῃ καὶ γνώσῃ σεαυτὸν καὶ συνήσεις <note xml:lang="mul" n="7.66.1">συνήσεις recc.: συνῇς β: συνιεὶς γ.</note> ἤδη νεκρὸς ὤν;</p></sp> </div> </div> 
 
-<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3" n="13"> <milestone unit="altbook" n="13"/> <head>ΔΙΟΓΕΝΟΥΣ ΚΑΙ ΑΛΕΞΑΝΔΡΟΥ</head> 
+<div type="textpart" subtype="book" n="13"> <milestone unit="altbook" n="13"/> <head>ΔΙΟΓΕΝΟΥΣ ΚΑΙ ΑΛΕΞΑΝΔΡΟΥ</head> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:13" n="1"> 
+<div type="textpart" subtype="section" n="1"> 
 <sp><speaker>ΔΙΟΓΕΝΗΣ</speaker>
 <p>Τί τοῦτο, ὦ Ἀλέξανδρε; καὶ σὺ τέθνηκας ὥσπερ καὶ ἡμεῖς ἅπαντες;</p></sp> <milestone unit="altpage" n="390"/> 
 <sp><speaker>ΑΛΕΞΑΝΔΡΟΣ</speaker>
@@ -620,7 +610,7 @@
 <sp><speaker>ΔΙΟΓΕΝΗΣ</speaker>
 <p>Ἀλλὰ τὸ ψεῦδος αὐτῶν οὐκ ἄχρηστόν σοι, ὦ Ἀλέξανδρε, πρὸς τὰ πράγματα ἐγένετο·<milestone unit="altpage" n="391"/>πολλοὶ γὰρ ὑπέπτησσον θεὸν εἶναί σε νομίζοντες.</p></sp></div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:13" n="2"> 
+<div type="textpart" subtype="section" n="2"> 
  <sp rend="merge"><speaker>ΔΙΟΓΕΝΗΣ</speaker>
 <p>ἀτὰρ εἰπέ μοι, τίνι τὴν τοσαύτην ἀρχὴν καταλέλοιπας;</p></sp> 
 <sp><speaker>ΑΛΕΞΑΝΔΡΟΣ</speaker>
@@ -628,7 +618,7 @@
 <sp><speaker>ΔΙΟΓΕΝΗΣ</speaker>
 <p>Τί γὰρ ἄλλο ἢ ἀνεμνήσθην οἷα ἐποίει ἡ Ἑλλάς, ἄρτι σε παρειληφότα τὴν ἀρχὴν κολακεύοντες καὶ προστάτην αἱρούμενοι καὶ στρατηγὸν ἐπὶ τοὺς βαρβάρους, ἔνιοι δὲ καὶ τοῖς δώδεκα θεοῖς προστιθέντες καὶ οἰκοδομοῦντές σοι νεὼς καὶ θύοντες ὡς δράκοντος υἱῷ. </p></sp> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:13" n="3"> 
+<div type="textpart" subtype="section" n="3"> 
  <sp rend="merge"><speaker>ΔΙΟΓΕΝΗΣ</speaker>
 <p><milestone unit="altchap" n="392"/>ἀλλ’ εἰπέ μοι, ποῦ σε οἱ Μακεδόνες ἔθαψαν;</p></sp> <pb n="v.7.p.70"/> 
 <sp><speaker>ΑΛΕΞΑΝΔΡΟΣ</speaker>
@@ -636,21 +626,21 @@
 <sp><speaker>ΔΙΟΓΕΝΗΣ</speaker>
 <p>Μὴ γελάσω οὖν, ὦ Ἀλέξανδρε, ὁρῶν καὶ ἐν ᾅδου ἔτι σε μωραίνοντα καὶ ἐλπίζοντα Ἄνουβιν ἢ Ὄσιριν γενήσεσθαι; πλὴν ἀλλὰ ταῦτα μέν, ὦ θειότατε, μὴ ἐλπίσῃς· οὐ γὰρ θέμις ἀνελθεῖν τινα τῶν ἅπαξ διαπλευσάντων τὴν λίμνην καὶ εἰς τὸ εἴσω τοῦ στομίου παρελθόντων· οὐ γὰρ ἀμελὴς ὁ Αἰακὸς οὐδὲ ὁ Κέρβερος εὐκαταφρόνητος.</p></sp></div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:13" n="4"> 
+<div type="textpart" subtype="section" n="4"> 
  <sp rend="merge"><speaker>ΔΙΟΓΕΝΗΣ</speaker>
 <p>ἐκεῖνο δέ γε ἡδέως ἂν μάθοιμι παρὰ σοῦ, πῶς φέρεις, ὁπόταν ἐννοήσῃς ὅσην εὐδαιμονίαν ὑπὲρ γῆς ἀπολιπὼν ἀφῖξαι, σωματοφύλακας καὶ ὑπασπιστὰς καὶ σατράπας καὶ χρυσὸν τοσοῦτον καὶ ἔθνη προσκυνοῦντα καὶ Βαβυλῶνα καὶ Βάκτρα καὶ <milestone unit="altpage" n="393"/> τὰ μεγάλα θηρία καὶ τιμὴν καὶ δόξαν καὶ τὸ ἐπίσημον εἶναι ἐξελαύνοντα διαδεδεμένον ταινίᾳ λευκῇ τὴν κεφαλὴν πορφυρίδα ἐμπεπορπημένον. οὐ λυπεῖ ταῦτά σε ὑπὲρ τὴν μνήμην <note xml:lang="mul" n="7.70.2">ὑπὸ τὴν μνήμην β.</note> ἰόντα; τί δακρύεις, ὦ μάταιε; οὐδὲ ταῦτά σε ὁ σοφὸς Ἀριστοτέλης ἐπαίδευσεν μὴ οἴεσθαι βέβαια εἶναι τὰ παρὰ τῆς τύχης;</p></sp> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:13" n="5"> 
+<div type="textpart" subtype="section" n="5"> 
 <sp><speaker>ΑΛΕΞΑΝΔΡΟΣ</speaker>
 <p>Ὁ σοφὸς ἐκεῖνος ἁπάντων κολάκων ἐπιτριπτότατος ὤν; ἐμὲ μόνον ἔασον τὰ Ἀριστοτέλους <pb n="v.7.p.72"/> εἰδέναι, ὅσα μὲν ᾔτησεν παρ' ἐμοῦ, οἷα δὲ ἐπέστελλεν, ὡς δὲ κατεχρῆτό μου τῇ περὶ παιδείαν φιλοτιμίᾳ θωπεύων καὶ ἐπαινῶν ἄρτι μὲν πρὸς τὸ κάλλος, ὠς καὶ τοῦτο μέρος ὂν τἀγαθοῦ, ἄρτι δὲ ἐς τὰς πράξεις καὶ τὸν πλοῦτον. καὶ γὰρ αὖ καὶ τοῦτο ἀγαθὸν ἡγεῖτο εἶναι, ὡς μὴ αἰσχύνοιτο καὶ αὐτὸς λαμβάνων· γόης, ὦ Διόγενες, ἅνθρωπος καὶ τεχνίτης. πλὴν ἀλλὰ τοῦτό γε ἀπολέλαυκα τῆς σοφίας αὐτοῦ, τὸ λυπεῖσθαι ὡς ἐπὶ μεγίστοις ἀγαθοῖς ἐκείνοις, ἃ κατηριθμήσω μικρῷ γε ἔμπροσθεν. </p></sp> <milestone unit="altchap" n="394"/> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:13" n="6"> 
+<div type="textpart" subtype="section" n="6"> 
 <sp><speaker>ΔΙΟΓΕΝΗΣ</speaker>
 <p>Ἀλλ' οἶσθα ὃ δράσεις; ἄκος γάρ σοι τῆς λύπης ὑποθήσομαι. ἐπεὶ ἐνταῦθά γε ἐλλέβορος οὐ φύεται, σὺ δὲ κἂν τὸ Λήθης ὕδωρ χανδὸν ἐπισπασάμενος πίε καὶ αὖθις πίε καὶ πολλάκις· οὕτω γὰρ ἂν παύσαιο ἐπὶ τοῖς Ἀριστοτέλους ἀγαθοῖς ἀνιώμενος. καὶ γὰρ Κλεῖτον ἐκεῖνον ὁρῶ καὶ Καλλισθένην καὶ ἄλλους πολλοὺς ἐπὶ σὲ ὁρμῶντας, ὡς διασπάσαιντο καὶ ἀμύναιντο σε ὧν ἔδρασας αὐτούς. ὥστε τὴν ἑτέραν σὺ ταύτην βάδιζε καὶ πῖνε πολλάκις, ὡς ἔφην.</p></sp> </div> </div> 
 
-<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3" n="14"> <milestone unit="altbook" n="4"/> <head><milestone unit="altchap" n="341"/>ΕΡΜΟΥ ΚΑΙ ΧΑΡΩΝΟΣ</head> 
+<div type="textpart" subtype="book" n="14"> <milestone unit="altbook" n="4"/> <head><milestone unit="altchap" n="341"/>ΕΡΜΟΥ ΚΑΙ ΧΑΡΩΝΟΣ</head> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:14" n="1"> 
+<div type="textpart" subtype="section" n="1"> 
 <sp><speaker>ΕΡΜΗΣ</speaker>
 <p>Λογισώμεθα, ὦ πορθμεῦ, εἰ δοκεῖ, ὁπόσα μοι ὀφείλεις ἤδη, ὅπως μὴ αὖθις ἐρίζωμέν τι περὶ αὐτῶν.</p></sp> <pb n="v.7.p.74"/> 
 <sp><speaker>ΧΑΡΩΝ</speaker>
@@ -676,7 +666,7 @@
 <sp><speaker>ΧΑΡΩΝ</speaker>
 <p>Νῦν μέν, ὦ Ἑρμῆ, ἀδύνατον, ἢν δὲ λοιμός τις ἢ πόλεμος καταπέμψῃ ἀθρόους τινάς, ἐνέσται τότε ἀποκερδᾶναι παραλογιζόμενον ἐν τῷ πλήθει <note xml:lang="mul" n="7.76.1">ἐν τῷ πλήθει om. β.</note> τὰ πορθμεῖα.</p></sp> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:14" n="2"> 
+<div type="textpart" subtype="section" n="2"> 
 <sp><speaker>ΕΡΜΗΣ</speaker>
 <p>Νῦν οὖν ἐγὼ καθεδοῦμαι τὰ κάκιστα εὐχόμενος γενέσθαι, ὡς ἂν ἀπὸ τούτων ἀπολάβοιμι;</p></sp> 
 <sp><speaker>ΧΑΡΩΝ</speaker>
@@ -688,9 +678,9 @@
 <sp><speaker>ΕΡΜΗΣ</speaker>
 <p>Οὐκοῦν οὐδ’ ἐγὼ δόξαιμι ἂν ἁμαρτάνειν πικρῶς ἀπαιτῶν τὰ ὀφειλόμενα παρὰ σοῦ.</p></sp> </div> </div> 
 
-<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3" n="15"> <milestone unit="altbook" n="5"/> <head>ΠΔΟΥΤΩΝΟΣ ΚΑΙ ΕΡΜΟΥ</head> 
+<div type="textpart" subtype="book" n="15"> <milestone unit="altbook" n="5"/> <head>ΠΔΟΥΤΩΝΟΣ ΚΑΙ ΕΡΜΟΥ</head> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:15" n="1"> 
+<div type="textpart" subtype="section" n="1"> 
 <sp><speaker>ΠΛΟΥΤΩΝ</speaker>
 <p>Τὸν γέροντα οἶσθα, τὸν πάνυ γεγηρακότα <milestone unit="altpage" n="344"/> λέγω, τὸν πλούσιον Εὐκράτην, ᾧ παῖδες μὲν οὐκ εἰσίν, οἱ τὸν κλῆρον δὲ θηρῶντες πεντακισμύριοι;</p></sp> 
 <sp><speaker>ΕΡΜΗΣ</speaker>
@@ -702,7 +692,7 @@
 <sp><speaker>ΠΛΟΥΤΩΝ</speaker>
 <p>Οὐ μὲν οὖν, ἀλλὰ δικαιότατον· τί γὰρ ἐκεῖνοι παθόντες εὔχονται ἀποθανεῖν ἐκεῖνον ἢ τῶν χρημάτων ἀντιποιοῦνται οὐδὲν προσήκοντες;<milestone unit="altpage" n="345"/>ὃ δὲ πάντων ἐστὶ μιαρώτατον, ὅτι καὶ τὰ τοιαῦτα εὐχόμενοι ὅμως θεραπεύουσιν ἔν γε τῷ φανερῷ, καὶ νοσοῦντος ἃ μὲν βουλεύονται πᾶσι πρόδηλα, θύσειν δὲ ὅμως <pb n="v.7.p.80"/> ὑπισχνοῦνται, ἢν ῥαΐσῃ, καὶ ὅλως ποικίλη τις ἡ κολακεία τῶν ἀνδρῶν. διὰ ταῦτα ὁ μὲν ἔστω ἀθάνατος, οἱ δὲ προαπίτωσαν αὐτοῦ μάτην ἐπιχ ανόντες.</p></sp> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:15" n="2"> 
+<div type="textpart" subtype="section" n="2"> 
 <sp><speaker>ΕΡΜΗΣ</speaker>
 <p>Γελοῖα πείσονται, πανοῦργοι ὄντες.</p></sp> 
 <sp><speaker>ΠΛΟΥΤΩΝ</speaker>
@@ -712,9 +702,9 @@
 <sp><speaker>ΠΛΟΥΤΩΝ</speaker>
 <p>Κατάσπα, ὁ δὲ παραπέμψει ἕκαστον ἀντὶ γέροντος αὖθις πρωθήβης γενόμενος.</p></sp> <pb n="v.7.p.82"/> </div> </div> 
 
-<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3" n="16"> <milestone unit="altbook" n="6"/> <head>ΤΕΡΨΙΩΝΟΣ ΚΑΙ ΠΛΟΥΤΩΝΟΣ</head> 
+<div type="textpart" subtype="book" n="16"> <milestone unit="altbook" n="6"/> <head>ΤΕΡΨΙΩΝΟΣ ΚΑΙ ΠΛΟΥΤΩΝΟΣ</head> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:16" n="1"> 
+<div type="textpart" subtype="section" n="1"> 
 <sp><speaker>ΤΕΡΨΙΩΝ</speaker>
 <p>Τοῦτο, ὦ Πλούτων, δίκαιον, ἐμὲ μὲν τεθνάναι τριάκοντα ἔτη γεγονότα, τὸν δὲ ὑπὲρ τὰ ἐνενήκοντα γέροντα Θούκριτον ζῆν ἔτι; </p></sp> <milestone unit="altchap" n="347"/> 
 <sp><speaker>ΠΛΟΥΤΩΝ</speaker>
@@ -724,19 +714,19 @@
 <sp><speaker>ΠΛΟΥΤΩΝ</speaker>
 <p>Καινά, ὦ Τερψίων, νομοθετεῖς, τὸν μηκέτι τῷ πλούτῳ χρήσασθαι δυνάμενον πρὸς ἡδονὴν ἀποθνήσκειν· τὸ δὲ ἄλλως ἡ Μοῖρα καὶ ἡ φύσις διέταξεν.</p></sp> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:16" n="2"> 
+<div type="textpart" subtype="section" n="2"> 
 <sp><speaker>ΤΕΡΨΙΩΝ</speaker>
 <p>Οὐκοῦν ταύτης αἰτιῶμαι τῆς διατάξεως· ἐχρῆν γὰρ τὸ πρᾶγμα ἑξῆς πως γίνεσθαι, τὸν πρεσβύτερον πρότερον καὶ μετὰ τοῦτον ὅστις καὶ τῇ ἡλικίᾳ μετ' αὐτόν, ἀναστρέφεσθαι δὲ μηδαμῶς, μηδὲ ζῆν μὲν τὸν ὑπέργηρων ὀδόντας τρεῖς ἔτι λοιποὺς ἔχοντα, μόγις ὁρῶντα, οἰκέταις γε τέτταρσιν ἐπικεκυφότα, κορύζης μὲν τὴν ῥῖνα, λήμης δὲ <pb n="v.7.p.84"/> τοὺς ὀφθαλμοὺς μεστὸν ὄντα, οὐδὲν ἔτι ἡδὺ εἰδότα, <milestone unit="altpage" n="348"/> ἔμψυχόν τινα τάφον ὑπὸ τῶν νέων καταγελώμενον, ἀποθνήσκειν δὲ καλλίστους καὶ ἐρρωμενεστάτους νεανίσκους· ἄνω γὰρ ποταμῶν τοῦτό γε· ἢ τὸ τελευταῖον εἰδέναι γε ἐχρῆν, πότε καὶ τεθνήξεται τῶν γερόντων ἕκαστος, ἵνα μὴ μάτην ἂν ἐνίους ἐθεράπευον. <milestone unit="altchap" n="349"/> νῦν δὲ τὸ τῆς παροιμίας, ἡ ἅμαξα τὸν βοῦν πολλάκις ἐκφέρει.</p></sp> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:16" n="3"> 
+<div type="textpart" subtype="section" n="3"> 
 <sp><speaker>ΠΛΟΥΤΩΝ</speaker>
 <p>Ταῦτα μέν, ὦ Τερψίων, πολὺ συνετώτερα γίνεται ἤπερ σοὶ δοκεῖ. καὶ ὑμεῖς δὲ τί παθόντες ἀλλοτρίοις ἐπιχαίνετε <note xml:lang="mul" n="7.84.1">ἐπιχαίνετε recc.: ἐπιχαίρετε γβ.</note> καὶ τοῖς ἀτέκνοις τῶν γερόντων εἰσποιεῖτε φέροντες αὑτούς;<milestone unit="altpage" n="350"/>τοιγαροῦν γέλωτα ὀφλισκάνετε πρὸ ἐκείνων κατορυττόμενοι, καὶ τὸ πρᾶγμα τοῖς πολλοῖς ἥδιστον γίνεται· ὅσῳ γὰρ ὑμεῖς ἐκείνους ἀποθανεῖν εὔχεσθε, τοσούτῳ ἅπασιν ἡδὺ προαποθανεῖν ὑμᾶς αὐτῶν. καινὴν γάρ τινα ταύτην τὴν τέχνην ἐπινενοήκατε γραῶν καὶ γερόντων ἐρῶντες, καὶ μάλιστα εἰ ἄτεκνοι εἶεν, οἱ δὲ ἔντεκνοι ὑμῖν ἀνέραστοι. καίτοι πολλοὶ ἤδη τῶν ἐρωμένων <milestone unit="altpage" n="351"/> συνέντες ὑμῶν τὴν πανουργίαν τοῦ ἔρωτος, ἢν καὶ τύχωσι παῖδας ἔχοντες, μισεῖν αὐτοὺς πλάττονται, ὡς καὶ αὐτοὶ ἐραστὰς ἔχωσιν· εἶτα ἐν ταῖς διαθήκαις ἀπεκλείσθησαν μὲν οἱ πάλαι δορυφορήσαντες, ὁ δὲ παῖς καὶ ἡ φύσις, ὥσπερ ἐστὶ δίκαιον, κρατοῦσι πάντων, οἱ δὲ ὑποπρίουσι τοὺς ὀδόντας ἀπομυγέντες. <note xml:lang="mul" n="7.84.2">ἀποσμυγέντες β.</note> </p></sp> <pb n="v.7.p.86"/> <milestone unit="altpage" n="352"/> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:16" n="4"> 
+<div type="textpart" subtype="section" n="4"> 
 <sp><speaker>ΤΕΡΨΙΩΝ</speaker>
 <p>Ἀληθῆ ταῦτα φῄς· ἐμοῦ γοῦν Θούκριτος πόσα <milestone unit="altpage" n="353"/> κατέφαγεν ἀεὶ τεθνήξεσθαι δοκῶν καὶ ὁπότε εἰσίοιμι <milestone unit="altpage" n="354"/> ὑποστένων καὶ μύχιόν τι καθάπερ ἐξ ᾠοῦ νεοττὸς ἀτελὴς ὑποκρώζων ὥστ' ἐμε ὅσον αὐτίκα οἰόμενον ἐπιβήσειν αὐτὸν τῆς σοροῦ ἐσπέμπειν <note xml:lang="mul" n="7.86.1">ἐσπέμπειν recc.: ἐσέπεμπον β: ἐσπέμπει γ.</note> τὰ πολλά, ὡς μὴ ὑπερβάλλοιντό με οἱ ἀντερασταὶ τῇ μεγαλοδωρεᾷ, καὶ τὰ πολλὰ ὑπὸ φροντίδων ἄγρυπνος ἐκείμην ἀριθμῶν ἕκαστα καὶ διατάττων. ταῦτα γοῦν μοι καὶ τοῦ ἀποθανεῖν αἴτια γεγένηται, ἀγρυπνία καὶ φροντίδες· ὁ δὲ τοσοῦτόν μοι δέλεαρ καταπιὼν ἐφειστήκει θαπτομένῳ πρῴην ἐπιγελῶν.</p></sp> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:16" n="5"> 
+<div type="textpart" subtype="section" n="5"> 
 <sp><speaker>ΠΛΟΥΤΩΝ</speaker>
 <p>Εὖ γε, ὦ Θούκριτε, ζῴης ἐπὶ μήκιστον πλουτῶν ἅμα καὶ τῶν τοιούτων καταγελῶν, μηδὲ πρότερόν γε σὺ ἀποθάνοις ἢ προπέμψας πάντας τοὺς κόλακας.</p></sp> 
 <sp><speaker>ΤΕΡΨΙΩΝ</speaker>
@@ -746,9 +736,9 @@
 <sp><speaker>ΤΕΡΨΙΩΝ</speaker>
 <p>Ἐπαινῶ ταῦτα. ζῴης ἐπὶ μήκιστον, ὡ Θούκριτε.</p></sp> <pb n="v.7.p.88"/> </div> </div> 
 
-<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3" n="17"> <milestone unit="altbook" n="7"/> <head>ΖΗΝΟΦΑΝΤΟΥ ΚΑΙ ΚΑΛΛΙΔΗΜΙΔΟΥ</head> 
+<div type="textpart" subtype="book" n="17"> <milestone unit="altbook" n="7"/> <head>ΖΗΝΟΦΑΝΤΟΥ ΚΑΙ ΚΑΛΛΙΔΗΜΙΔΟΥ</head> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:17" n="1"> 
+<div type="textpart" subtype="section" n="1"> 
 <sp><speaker>ΖΗΝΟΦΑΝΤΟΣ</speaker>
 <p>Σὺ δὲ, ὦ Καλλιδημίδη, πῶς ἀπέθανες; ἐγὼ μὲν γὰρ ὅτι παράσιτος ὢν Δεινίου πλέον τοῦ ἱκανοῦ ἐμφαγὼν ἀπεπνίγην, οἶσθα· παρῆς γὰρ ἀποθνήσκοντί μοι.</p></sp> 
 <sp><speaker>ΚΑΛΛΙΔΗΜΙΔΗΣ</speaker>
@@ -760,7 +750,7 @@
 <sp><speaker>ΖΗΝΟΦΑΝΤΟΣ</speaker>
 <p>Τί οὖν ἐγένετο; πάνυ γάρ τι παράδοξον ἐρεῖν ἔοικας.</p></sp> <pb n="v.7.p.90"/> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:17" n="2"> 
+<div type="textpart" subtype="section" n="2"> 
 <sp><speaker>ΚΑΛΛΙΔΗΜΙΔΗΣ</speaker>
 <p>Ἐπεὶ τοίνυν λουσάμενοι ἥκομεν, δύο δὴ ὁ μειρακίσκος κύλικας ἑτοίμους ἔχων τὴν μὲν τῷ Πτοιοδώρῳ τὴν ἔχουσαν τὸ φάρμακον, τὴν δὲ <milestone unit="altpage" n="357"/> ἑτέραν ἐμοί, σφαλεὶς οὐκ οἶδ’ ὅπως ἐμοὶ μὲν τὸ φάρμακον, Πτοιοδώρῳ δὲ τὸ ἀφάρμακτον ἔδωκεν· εἶτα ὁ μὲν ἔπινεν, ἐγὼ δὲ αὐτίκα μάλα ἐκτάδην ἐκείμην ὑποβολιμαῖος ἀντ' ἐκείνου νεκρός. τί τοῦτο γελᾷς, ὦ Ζηνόφαντε; καὶ μὴν οὐκ ἔδει γε ἑταίρῳ ἀνδρὶ ἐπιγελᾶν.</p></sp> 
 <sp><speaker>ΖΗΝΟΦΑΝΤΟΣ</speaker>
@@ -770,9 +760,9 @@
 <sp><speaker>ΖΗΝΟΦΑΝΤΟΣ</speaker>
 <p>Πλὴν ἀλλ’ οὐδὲ σὲ τὴν ἐπίτομον ἐχρῆν τραπέσθαι· ἧκε γὰρ ἄν σοι διὰ τῆς λεωφόρου ἀσφαλέστερον, εἰ καὶ ὀλίγῳ βραδύτερος ἦν.</p></sp> </div> </div> 
 
-<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3" n="18"> <milestone unit="altbook" n="8"/> <head><milestone unit="altchap" n="358"/>ΚΝΗΜΩΝΟΣ ΚΑΙ ΔΑΜΝΙΠΠΟΥ</head> 
+<div type="textpart" subtype="book" n="18"> <milestone unit="altbook" n="8"/> <head><milestone unit="altchap" n="358"/>ΚΝΗΜΩΝΟΣ ΚΑΙ ΔΑΜΝΙΠΠΟΥ</head> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:18" n="1"> 
+<div type="textpart" subtype="section" n="1"> 
 <sp><speaker>ΚΝΗΜΩΝ</speaker>
 <p>Τοῦτο ἐκεῖνο τὸ τῆς παροιμίας· ὁ νεβρὸς τὸν λέοντα.</p></sp> <pb n="v.7.p.92"/> 
 <sp><speaker>ΔΑΜΝΙΠΠΟΣ</speaker>
@@ -792,9 +782,9 @@
 <sp><speaker>ΚΝΗΜΩΝ</speaker>
 <p>Ἔοικα· οἰμώζω τοιγαροῦν.</p></sp> </div> </div> 
 
-<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3" n="19"> <milestone unit="altbook" n="9"/> <head>ΣΙΜΥΛΟΥ ΚΑΙ ΠΟΛΥΣΤΡΑΤΟΥ</head> 
+<div type="textpart" subtype="book" n="19"> <milestone unit="altbook" n="9"/> <head>ΣΙΜΥΛΟΥ ΚΑΙ ΠΟΛΥΣΤΡΑΤΟΥ</head> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:19" n="1"> 
+<div type="textpart" subtype="section" n="1"> 
 <sp><speaker>ΣΙΜΥΛΟΣ</speaker>
 <p>Ἥκεις ποτέ, ὦ Πολύστρατε, καὶ σὺ παρ' ἡμᾶς ἔτη οἶμαι οὐ πολύ ἀποδέοντα τῶν ἑκατὸν βεβιωκώς;</p></sp> 
 <sp><speaker>ΠΟΛΥΣΤΡΑΤΟΣ</speaker>
@@ -806,7 +796,7 @@
 <sp><speaker>ΣΙΜΥΛΟΣ</speaker>
 <p>Παράδοξον, εἰ γέρων τε καὶ ἀσθενὴς ἄτεκνός τε προσέτι ἥδεσθαι τοῖς ἐν τῷ βίῳ ἐδύνασο.</p></sp> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:19" n="2"> 
+<div type="textpart" subtype="section" n="2"> 
 <sp><speaker>ΠΟΛΥΣΤΡΑΤΟΣ</speaker>
 <p>Τὸ μὲν πρῶτον ἅπαντα ἐδυνάμην· ἔτι καὶ παῖδες ὡραῖοι ἦσαν πολλοὶ καὶ γυναῖκες ἁβρόταται καὶ μύρα καὶ οἶνος ἀνθοσμίας καὶ τράπεζα ὑπὲρ τὰς ἐν Σικελίᾳ.</p></sp> 
 <sp><speaker>ΣΙΜΥΛΟΣ</speaker>
@@ -828,7 +818,7 @@
 <sp><speaker>ΣΙΜΥΛΟΣ</speaker>
 <p>Αἰνίγματα λέγεις.</p></sp> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:19" n="3"> 
+<div type="textpart" subtype="section" n="3"> 
 <sp><speaker>ΠΟΛΥΣΤΡΑΤΟΣ</speaker>
 <p>Καὶ μὴν πρόδηλός γε ὁ ἔρως οὑτοσὶ πολὺς ὢν ὁ περὶ τοὺς ἀτέκνους καὶ πλουσίους γέροντας.</p></sp> 
 <sp><speaker>ΣΙΜΥΛΟΣ</speaker>
@@ -840,7 +830,7 @@
 <sp><speaker>ΠΟΛΥΣΤΡΑΤΟΣ</speaker>
 <p>Εἰς τὸ φανερὸν μὲν ἕκαστον αὐτῶν κληρονόμον ἀπολιπεῖν ἔφασκον, ὁ δ’ ἐπίστευέν τε ἂν καὶ κολακευτικώτερον παρεσκεύαζεν αὑτόν, ἄλλας δὲ τὰς ἀληθεῖς διαθήκας ἐκείνας ἔχων κατέλιπον οἰμώζειν ἅπασι φράσας.</p></sp> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:19" n="4"> 
+<div type="textpart" subtype="section" n="4"> 
 <sp><speaker>ΣΙΜΥΛΟΣ</speaker>
 <p>Τίνα δὲ αἱ τελευταῖαι τὸν κληρονόμον ἔσχον; ἦ πού τινα τῶν ἀπὸ τοῦ γένους;</p></sp> 
 <sp><speaker>ΠΟΛΓΣΤΡΑΤΟΣ</speaker>
@@ -856,9 +846,9 @@
 <sp><speaker>ΣΙΜΥΛΟΣ</speaker>
 <p>Οὔ μοι μέλει· καὶ στρατηγησάτω τῆς Ἑλλάδος, εἰ δοκεῖ, ἐκεῖνοι δὲ <add>μὴ</add> <note xml:lang="mul" n="7.100.1">μὴ om. Vett.. corr. recc..</note> κληρονομείτωσαν μόνον.</p></sp> </div> </div> 
 
-<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3" n="20"> <milestone unit="altbook" n="10"/> <head>ΧΑΡΩΝΟΣ ΚΑΙ ΕΡΜΟΥ</head> 
+<div type="textpart" subtype="book" n="20"> <milestone unit="altbook" n="10"/> <head>ΧΑΡΩΝΟΣ ΚΑΙ ΕΡΜΟΥ</head> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:20" n="1"> 
+<div type="textpart" subtype="section" n="1"> 
 <sp><speaker>ΧΑΡΩΝ</speaker>
 <p>Ἀκούσατε ὡς ἔχει ὑμῖν τὰ πράγματα. μικρὸν μὲν ὑμῖν, ὡς ὁρᾶτε, τὸ σκαφίδιον καὶ ὑπόσαθρόν ἐστιν καὶ διαρρεῖ τὰ πολλά, καὶ ἢν τραπῇ ἐπὶ θάτερα, οἰχήσεται περιτραπέν, ὑμεῖς δὲ τοσοῦτοι ἅμα ἥκετε πολλὰ ἐπιφερόμενοι ἕκαστος. ἢν οὖν <pb n="v.7.p.102"/> μετὰ τούτων ἐμβῆτε, δέδια μὴ ὕστερον μετανοήσητε, καὶ μάλιστα ὁπόσοι νεῖν οὐκ ἐπίστασθε. </p></sp> <milestone unit="altchap" n="364"/> 
 <sp><speaker>ΕΡΜΗΣ</speaker>
@@ -866,7 +856,7 @@
 <sp><speaker>ΧΑΡΩΝ</speaker>
 <p>Ἐγὼ ὑμῖν φράσω· γυμνοὺς ἐπιβαίνειν χρὴ τὰ περιττὰ ταῦτα πάντα ἐπὶ τῆς ἠϊόνος καταλιπόντας· μόλις γὰρ ἂν καὶ οὕτως δέξαιτο <note xml:lang="mul" n="7.102.1">δέξαιτο recc.: δέξοιτο βγ.</note> ὑμᾶς τὸ πορθμεῖον. σοὶ δέ, ὦ Ἑρμῆ, μελήσει τὸ ἀπὸ τούτου μηδένα παραδέχεσθαι αὐτῶν, ὃς ἂν μὴ ψιλὸς ᾖ καὶ τὰ ἔπιπλα, ὥσπερ ἔφην, ἀποβαλών. παρὰ δὲ τὴν ἀποβάθραν ἑστὼς διαγίνωσκε αὐτοὺς καὶ ἀναλάμβανε γυμνοὺς ἐπιβαίνειν ἀναγκάζων.</p></sp> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:20" n="2"> 
+<div type="textpart" subtype="section" n="2"> 
 <sp><speaker>ΕΡΜΗΣ</speaker>
 <p>Εὖ λέγεις, καὶ οὕτω ποιήσωμεν.—Οὑτοσὶ τίς ὁ πρῶτός ἐστιν;</p></sp> 
 <sp><speaker>ΜΕΝΙΠΠΟΣ</speaker>
@@ -874,7 +864,7 @@
 <sp><speaker>ΕΡΜΗΣ</speaker>
 <p>Ἔμβαινε, ὦ Μένιππε ἀνδρῶν ἄριστε, καὶ τὴν προεδρίαν ἔχε παρὰ τὸν κυβερνήτην ἐφ' ὑψηλοῦ, ὡς ἐπισκοπῇς ἅπαντας.</p></sp></div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:20" n="3"> 
+<div type="textpart" subtype="section" n="3"> 
  <sp rend="merge"><speaker>ΕΡΜΗΣ</speaker>
 <p>ὁ καλὸς δ’ οὗτος τίς ἐστιν;</p></sp> 
 <sp><speaker>ΧΑΡΜΟΛΕΩΣ</speaker>
@@ -882,7 +872,7 @@
 <sp><speaker>ΕΡΜΗΣ</speaker>
 <p>Ἀπόδυθι τοιγαροῦν τὸ κάλλος καὶ τὰ χείλη αὐτοῖς φιλήμασι καὶ τὴν κόμην τὴν βαθεῖαν καὶ τὸ ἐπὶ τῶν παρειῶν ἐρύθημα καὶ τὸ δέρμα ὅλον. ἔχει καλῶς, εὔζωνος εἶ, ἐπίβαινε ἤδη.</p></sp></div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:20" n="4"> 
+<div type="textpart" subtype="section" n="4"> 
  <sp rend="merge"><speaker>ΕΡΜΗΣ</speaker>
 <p>ὁ δὲ τὴν πορφυρίδα οὑτοσὶ καὶ τὸ διάδημα ὁ βλοσυρὸς τίς ὢν τυγχάνεις;</p></sp> <milestone unit="altpage" n="366"/> 
 <sp><speaker>ΛΑΜΠΙΧΟΣ</speaker>
@@ -908,7 +898,7 @@
 <sp><speaker>ΛΑΜΠΙΧΟΣ</speaker>
 <p>Ἰδού σοι ψιλός εἰμι.</p></sp> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:20" n="5"> 
+<div type="textpart" subtype="section" n="5"> 
 <sp><speaker>ΕΡΜΗΣ</speaker>
 <p>Ἔμβαινε ἤδη. σὺ δὲ ὁ παχύς, ὁ πολύσαρκος τίς ὢν τυγχάνεις;</p></sp> 
 <sp><speaker>ΔΑΜΑΣΙΑΣ</speaker>
@@ -922,13 +912,13 @@
 <sp><speaker>ΔΑΜΑΣΙΑΣ</speaker>
 <p>Ἰδού σοι γυμνός, ὡς ὁρᾷς, ἀληθῶς εἰμι καὶ ἰσοστάσιος τοῖς ἄλλοις νεκροῖς.</p></sp> <pb n="v.7.p.108"/> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:20" n="6"> 
+<div type="textpart" subtype="section" n="6"> 
 <sp><speaker>ΕΡΜΗΣ</speaker>
 <p>Οὕτως ἄμεινον ἀβαρῆ εἶναι· ὥστε ἔμβαινε. καὶ σὺ τὸν πλοῦτον ἀποθέμενος, ὦ Κράτων, καὶ τὴν μαλακίαν δὲ προσέτι καὶ τὴν τρυφὴν μηδὲ τὰ ἐντάφια κόμιζε μηδὲ τὰ τῶν προγόνων ἀξιώματα, κατάλιπε δὲ καὶ γένος καὶ δόξαν καὶ εἴ ποτέ σε ἡ πόλις ἀνεκήρυξεν καὶ τὰς τῶν ἀνδριάντων ἐπιγραφάς, μηδέ ὅτι μέγαν τάφον ἐπί σοι ἔχωσαν λέγε· βαρύνει γὰρ καὶ ταῦτα μνημονευόμενα.</p></sp> 
 <sp><speaker>ΚΡΑΤΩΝ</speaker>
 <p>Οὐχ ἑκὼν μέν, ἀπορρίψω δέ· τί γὰρ ἂν καὶ πάθοιμι;</p></sp> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:20" n="7"> 
+<div type="textpart" subtype="section" n="7"> 
 <sp><speaker>ΕΡΜΗΣ</speaker>
 <p>βαβαί. σὺ δὲ ὁ ἔνοπλος τί βούλει; ἢ τί τὸ τρόπαιον τοῦτο φέρεις;</p></sp> 
 <sp><speaker>ΣΤΡΑΤΗΓΟΣ</speaker>
@@ -936,7 +926,7 @@
 <sp><speaker>ΕΡΜΗΣ</speaker>
 <p>Ἄφες ὑπὲρ γῆς τὸ τρόπαιον· ἐν ᾅδου γὰρ εἰρήνη καὶ οὐδὲν ὅπλων δεήσει.</p></sp></div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:20" n="8"> 
+<div type="textpart" subtype="section" n="8"> 
  <sp rend="merge"><speaker>ΕΡΜΗΣ</speaker>
 <p>ὁ σεμνὸς δὲ οὗτος ἀπό γε τοῦ σχήματος καὶ βρενθυόμενος, ὁ <milestone unit="altpage" n="368"/> τὰς ὀφρῦς ἐπηρκώς, ὁ ἐπὶ τῶν φροντίδων τίς ἐστιν, ὁ τὸν βαθὺν πώγωνα καθειμένος;</p></sp> 
 <sp><speaker>ΜΕΝΙΠΠΟΣ</speaker>
@@ -946,7 +936,7 @@
 <sp><speaker>ΦΙΛΟΣΟΦΟΣ</speaker>
 <p>Ἀποτίθεμαι τοίνυν αὐτά, ἐπείπερ οὕτω κελεύεις.</p></sp> <milestone unit="altpage" n="371"/> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:20" n="9"> 
+<div type="textpart" subtype="section" n="9"> 
 <sp><speaker>ΜΕΝΙΠΠΟΣ</speaker>
 <p>Αλλὰ καὶ τὸν πώγωνα τοῦτον ἀποθέσθω, ὦ Ἑρμῆ, βαρύν τε ὄντα καὶ λάσιον, ὡς ὁρᾷς· πέντε μναῖ τριχῶν εἰσι τοὐλάχιστον.</p></sp> 
 <sp><speaker>ΕΡΜΗΣ</speaker>
@@ -974,7 +964,7 @@
 <sp><speaker>ΕΡΜΗΣ</speaker>
 <p>Μηδαμῶς, ἀλλὰ καὶ ἔχε ταῦτα, κοῦφα γὰρ καὶ πάνυ εὔφορα ὄντα καὶ πρὸς τὸν κατάπλουν χρήσιμα. <pb n="v.7.p.114"/> </p></sp> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:20" n="10"> 
+<div type="textpart" subtype="section" n="10"> 
  <sp rend="merge"><speaker>ΕΡΜΗΣ</speaker>
 <p> καὶ ὁ ῥήτωρ δὲ σὺ ἀπόθου τῶν ῥημάτων τὴν <milestone unit="altpage" n="374"/> τοσαύτην ἀπεραντολογίαν καὶ ἀντιθέσεις καὶ παρισώσεις καὶ περιόδους καὶ βαρβαρισμοὺς καὶ τὰ ἄλλα βάρη τῶν λόγων.</p></sp> 
 <sp><speaker>ΡΗΤΩΡ</speaker>
@@ -982,7 +972,7 @@
 <sp><speaker>ΕΡΜΗΣ</speaker>
 <p>Εὖ ἔχει· ὥστε λύε τὰ ἀπόγεια, τὴν ἀποβάθραν ἀνελώμεθα, τὸ ἀγκύριον ἀνεσπάσθω, πέτασον τὸ ἱστίον, εὔθυνε, ὦ πορθμεῦ, τὸ πηδάλιον· εὖ πάθωμεν. <note xml:lang="mul" n="7.114.1">εὐπλοῶμεν recc.</note> </p></sp></div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:20" n="11"> 
+<div type="textpart" subtype="section" n="11"> 
  <sp rend="merge"><speaker>ΕΡΜΗΣ</speaker>
 <p>τί οἰμώζετε, ὦ μάταιοι, καὶ μάλιστα ὁ φιλόσοφος σὺ ὁ ἀρτίως τὸν πώγωνα δεδῃωμένος;</p></sp> 
 <sp><speaker>ΦΙΛΟΣΟΦΟΣ</speaker>
@@ -998,13 +988,13 @@
 <sp><speaker>ΜΕΝΙΠΠΟΣ</speaker>
 <p>Πῶς, ὃς ἔσπευσα ἐπὶ τὸν θάνατον καλέσαντος μηδενός;</p></sp></div> <milestone unit="altpage" n="375"/> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:20" n="12"> 
+<div type="textpart" subtype="section" n="12"> 
  <sp rend="merge"><speaker>ΜΕΝΙΠΠΟΣ</speaker>
 <p>ἀλλὰ μεταξὺ λόγων οὐ κραυγή τις ἀκούεται ὥσπερ τινῶν ἀπὸ γῆς <note xml:lang="mul" n="7.116.1">ἀπὸ γῆς recc.. ὑπὸ γῆς βγ.</note> βοώντων;</p></sp> 
 <sp><speaker>ΕΡΜΗΣ</speaker>
 <p>Ναί, ὦ Μένιππε, οὐκ ἀφ' ἑνός γε χώρου, ἀλλ’ οἱ μὲν εἰς τὴν ἐκκλησίαν συνελθόντες ἄσμενοι γελῶσι πάντες ἐπὶ τῷ Λαμπίχου θανάτῳ καὶ ἡ γυνὴ αὐτοῦ συνέχεται πρὸς τῶν γυναικῶν καὶ τὰ παιδία νεογνὰ ὄντα ὁμοίως κἀκεῖνα ὑπὸ τῶν παίδων βάλλεται ἀφθόνοις τοῖς λίθοις· ἄλλοι δὲ Διόφαντον τὸν ῥήτορα ἐπαινοῦσιν ἐν Σικυῶνι ἐπιταφίους λόγους διεξιόντα ἐπὶ Κράτωνι τούτῳ. καὶ νὴ Δία γε ἡ Δαμασίου μήτηρ κωκύουσα ἐξάρχει τοῦ θρήνου σὺν γυναιξὶν ἐπὶ τῷ Δαμασίᾳ· σὲ δὲ οὐδείς, ὧ Μένιππε, δακρύει, καθ' ἡσυχίαν δὲ κεῖσαι μόνος.</p></sp> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:20" n="13"> 
+<div type="textpart" subtype="section" n="13"> 
 <sp><speaker>ΜΕΝΙΠΠΟΣ</speaker>
 <p>Οὐδαμῶς, ἀλλ’ ἀκούσῃ τῶν κυνῶν μετ' ὀλίγον ὠρυομένων οἴκτιστον ἐπ' ἐμοὶ καὶ τῶν κοράκων τυπτομένων τοῖς πτεροῖς, ὁπόταν συνελθόντες θάπτωσί με.</p></sp> 
 <sp><speaker>ΕΡΜΗΣ</speaker>
@@ -1012,9 +1002,9 @@
 <sp><speaker>ΜΕΝΙΠΠΟΣ</speaker>
 <p>Εὐπλοεῖτε, ὦ Ἑρμῆ· προΐωμεν δὲ καὶ ἡμεῖς. τί οὖν ἔτι καὶ μέλλετε; δικασθῆναι δεήσει, καὶ τὰς καταδίκας φασὶν εἶναι βαρείας, τροχοὺς καὶ λίθους καὶ γῦπας· δειχθήσεται δὲ ὁ ἑκάστου βίος.</p></sp> </div> </div> 
 
-<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3" n="21"> <milestone unit="altbook" n="11"/> <head>ΚΡΑΤΗΤΟΣ ΚΑΙ ΔΙΟΓΕΝΟΥΣ</head> 
+<div type="textpart" subtype="book" n="21"> <milestone unit="altbook" n="11"/> <head>ΚΡΑΤΗΤΟΣ ΚΑΙ ΔΙΟΓΕΝΟΥΣ</head> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:21" n="1"> 
+<div type="textpart" subtype="section" n="1"> 
 <sp><speaker>ΚΡΑΤΗΣ</speaker>
 <p>Μοίριχον τὸν πλούσιον ἐγίνωσκες, ὦ Διόγενες, τὸν πάνυ πλούσιον, τὸν ἐκ Κορίνθου, τὸν τὰς πολλὰς ὁλκάδας ἔχοντα, οὗ ἀνεψιὸς Ἀριστέας, πλούσιος καὶ αὐτὸς ὤν, τὸ Ὁμηρικὸν ἐκεῖνο εἰώθει ἐπιλέγειν, ῾ἤ μ' ἀνάειρ' ἢ ἐγὼ σέ'.</p></sp> 
 <sp><speaker>ΔΙΟΓΕΝΗΣ</speaker>
@@ -1022,13 +1012,13 @@
 <sp><speaker>ΚΡΑΤΗΣ</speaker>
 <p>Ἐθεράπευον ἀλλήλους τοῦ <note xml:lang="mul" n="7.118.1">ὦ κρατης, ἐθεράπευον ἀλλήλους: (= change of speaker). βγ: corr. recc..</note> κλήρου ἕνεκα ἑκάτερος ἡλικιῶται ὄντες, καὶ τὰς διαθήκας εἰς τὸ φανερὸν ἐτίθεντο, Ἀριστέαν μὲν ὁ Μοίριχος, εἰ προαποθάνοι, δεσπότην ἀφιεὶς τῶν ἑαυτοῦ πάντων, Μοίριχον δὲ ὁ Ἀριστέας, εἰ προαπέλθοι αὐτοῦ. ταῦτα μὲν ἐγέγραπτο, οἱ δὲ ἐθεράπευον ὑπερβαλλόμενοι ἀλλήλους τῇ κολακείᾳ. καὶ οἱ μάντεις, εἴτε ἀπὸ τῶν ἄστρων τεκμαιρόμενοι τὸ μέλλον εἴτε ἀπὸ τῶν <pb n="v.7.p.120"/> ὀνειράτων, ὥς γε Χαλδαίων παῖδες, ἀλλὰ καὶ ὁ Πύθιος αὐτὸς ἄρτι μὲν Ἀριστέᾳ παρεῖχε τὸ κράτος, ἄρτι δὲ Μοιρίχῳ, καὶ τὰ τάλαντα ποτὲ μὲν ἐπὶ τοῦτον, νῦν δ’ ἐπ' ἐκεῖνον ἔρρεπε.</p></sp> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:21" n="2"> 
+<div type="textpart" subtype="section" n="2"> 
 <sp><speaker>ΔΙΟΓΕΝΗΣ</speaker>
 <p>Τί οὖν πέρας ἐγένετο, ὦ Κράτης; ἀκοῦσαι γὰρ ἄξιον.</p></sp> 
 <sp><speaker>ΚΡΑΤΗΣ</speaker>
 <p>Ἄμφω τεθνᾶσιν ἐπὶ μιᾶς ἡμέρας, οἱ δὲ κλῆροι <milestone unit="altpage" n="378"/> εἰς Εὐνόμιον καὶ Θρασυκλέα περιῆλθον ἄμφω συγγενεῖς ὄντας οὐδὲ πώποτε προμαντευομένους οὕτω γενέσθαι ταῦτα· διαπλέοντες γὰρ ἀπὸ Σικυῶνος εἰς Κίρραν κατὰ μέσον τὸν πόρον πλαγίῳ περιπεσόντες τῷ Ἰάπυγι ἀνετράπησαν.</p></sp> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:21" n="3"> 
+<div type="textpart" subtype="section" n="3"> 
 <sp><speaker>ΔΙΟΓΕΝΗΣ</speaker>
 <p>Εὖ ἐποίησαν. ἡμεῖς δὲ ὁπότε ἐν τῷ βίῳ ἦμεν, οὐδὲν τοιοῦτον ἐνενοοῦμεν περὶ ἀλλήλων· οὔτε πώποτε ηὐξάμην Ἀντισθένην ἀποθανεῖν, ὡς κληρονομήσαιμι τῆς βακτηρίας αὐτοῦ—εἶχεν δὲ πάνυ καρτερὰν ἐκ κοτίνου ποιησάμενος—οὔτε οἶμαι σὺ ὁ Κράτης ἐπεθύμεις <note xml:lang="mul" n="7.120.1">ἐπεθύμησας γ.</note> κληρονομεῖν ἀποθανόντος ἐμοῦ τὰ κτήματα καὶ τὸν πίθον καὶ τὴν πήραν χοίνικας δύο θέρμων ἔχουσαν.</p></sp> 
 <sp><speaker>ΚΡΑΤΗΣ</speaker>
@@ -1040,7 +1030,7 @@
 <sp><speaker>ΔΙΟΓΕΝΗΣ</speaker>
 <p> Νὴ Δία, μέμνημαι τοῦτον διαδεξάμενος τὸν πλοῦτον παρὰ Ἀντισθένους καὶ σοὶ ἔτι πλείω καταλιπών.</p></sp> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:21" n="4"> 
+<div type="textpart" subtype="section" n="4"> 
 <sp><speaker>ΚΡΑΤΗΣ</speaker>
 <p>Ἀλλ' οἱ ἄλλοι ἠμέλουν τῶν τοιούτων κτημάτων καὶ οὐδεὶς ἐθεράπευεν ἡμᾶς κληρονομήσειν προσδοκῶν, εἰς δὲ τὸ χρυσίον πάντες ἔβλεπον.</p></sp> 
 <sp><speaker>ΔΙΟΓΕΝΗΣ</speaker>
@@ -1048,9 +1038,9 @@
 <sp><speaker>ΚΡΑΤΗΣ</speaker>
 <p>Οὐκοῦν ἡμεῖς μὲν ἕξομεν κἀνταῦθα τὸν πλοῦτον, οἱ δὲ ὀβολὸν ἥξουσι κομίζοντες καὶ τοῦτον ἄχρι τοῦ πορθμέως.</p></sp> <pb n="v.7.p.124"/> </div> </div> 
 
-<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3" n="22"> <milestone unit="altbook" n="27"/> <head><milestone unit="altchap" n="437"/>ΔΙΟΓΕΝΟΥΣ ΚΑΙ ΑΝΤΙΣΘΕΝΟΥΣ ΚΑΙ ΚΡΑΤΗΤΟΣ</head> 
+<div type="textpart" subtype="book" n="22"> <milestone unit="altbook" n="27"/> <head><milestone unit="altchap" n="437"/>ΔΙΟΓΕΝΟΥΣ ΚΑΙ ΑΝΤΙΣΘΕΝΟΥΣ ΚΑΙ ΚΡΑΤΗΤΟΣ</head> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:22" n="1"> 
+<div type="textpart" subtype="section" n="1"> 
 <sp><speaker>ΔΙΟΓΕΝΗΣ</speaker>
 <p>Ἀντίσθενες καὶ Κράτης, σχολὴν ἄγομεν· ὥστε τί οὐκ ἄπιμεν εὐθὺ τῆς καθόδου περιπατήσοντες, ὀψόμενοι τοὺς κατιόντας οἷοί τινές εἰσι καὶ τί ἕκαστος αὐτῶν ποιεῖ;</p></sp> 
 <sp><speaker>ΑΝΤΙΣΘΕΝΗΣ</speaker>
@@ -1060,37 +1050,37 @@
 <sp><speaker>ΔΙΟΓΕΝΗΣ</speaker>
 <p>Διήγησαι, ὦ Κράτης· ἔοικας γάρ τινα ἑωρακέναι <note xml:lang="mul" n="7.124.1">ἑωρακέναι γ: ἐρεῖν β.</note> παγγέλοια. </p></sp> <milestone unit="altchap" n="438"/> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:22" n="2"> 
+<div type="textpart" subtype="section" n="2"> 
 <sp><speaker>ΚΡΑΤΗΣ</speaker>
 <p>Καὶ ἄλλοι μὲν πολλοὶ συγκατέβαινον ἡμῖν, ἐν αὐτοῖς δὲ ἐπίσημοι Ἰσμηνόδωρός <note xml:lang="mul" n="7.124.2">per dialogum Μηνόδωρος β. Ὀροίτης L: Ὀρύτης γ: Ὀρώδης β.</note> τε ὁ πλούσιος ὁ ἡμέτερος καὶ Ἀρσάκης ὁ Μηδίας ὕπαρχος καὶ Ὀροίτης <note xml:lang="mul" n="7.124.2">per dialogum Μηνόδωρος β. Ὀροίτης L: Ὀρύτης γ: Ὀρώδης β.</note> ὁ Ἀρμένιος. ὁ μὲν οὖν Ἰσμηνόδωρος— <pb n="v.7.p.126"/> ἐπεφόνευτο γὰρ ὑπὸ τῶν λῃστῶν ὑπὸ <note xml:lang="mul" n="7.126.1">ὑπὸ γ: περὶ β.</note> τὸν Κιθαιρῶνα Ἐλευσῖνάδε οἶμαι βαδίζων—ἔστενε καὶ τὸ τραῦμα ἐν ταῖν χεροῖν εἶχε καὶ τὰ παιδία, ἃ νεογνὰ καταλελοίπει, ἀνεκαλεῖτο καὶ ἑαυτῷ ἐπεμέμφετο τῆς τόλμης, ὃς <note xml:lang="mul" n="7.126.2">καὶ . . . ὃς β: καὶ αὑτὸν ᾐτιᾶτο τῆς τόλμης ὡς γ.</note> Κιθαιρῶνα ὑπερβάλλων καὶ τὰ περὶ τὰς Ἐλευθερὰς χωρία πανέρημα ὄντα ὑπὸ τῶν <milestone unit="altpage" n="439"/> πολέμων διοδεύων <note xml:lang="mul" n="7.126.3">πολέμων διοδεύων β: πολεμίων γ.</note> δύο μόνους οἰκέτας ἐπηγάγετο, καὶ ταῦτα φιάλας πέντε χρυσᾶς καὶ κυμβία τέτταρα μεθ' ἑαυτοῦ κομίζων.</p></sp></div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:22" n="3"> 
+<div type="textpart" subtype="section" n="3"> 
  <sp rend="merge"><speaker>ΚΡΑΤΗΣ</speaker>
 <p>ὁ δὲ Ἀρσάκης—γηραιὸς ἤδη καὶ νὴ Δί' οὐκ ἄσεμνος τὴν ὄψιν—εἰς τὸ βαρβαρικὸν ἤχθετο καὶ ἠγανάκτει πεζὸς βαδίζων καὶ ἠξίου τὸν ἵππον αὐτῷ προσαχθῆναι· καὶ γὰρ καὶ ὁ ἵππος αὐτῷ συνετεθνήκει, μιᾷ πληγῇ ἀμφότεροι διαπαρέντες ὑπὸ Θρᾳκός τινος πελταστοῦ ἐν τῇ ἐπὶ τῷ Ἀράξῃ πρὸς τὸν Καππαδόκην <note xml:lang="mul" n="7.126.4">Καππάδοκα β.</note> συμπλοκῇ. ὁ μὲν γὰρ Ἀρσάκης ἐπήλαυνεν, ὡς διηγεῖτο, πολὺ τῶν ἄλλων προεξορμήσας, <note xml:lang="mul" n="7.126.5">ὑπεξορμήσας β.</note> ὑποστὰς δὲ ὁ Θρᾷξ τῇ <milestone unit="altpage" n="440"/> πέλτῃ μὲν ὑποδὺς ἀποσείεται τοῦ Ἀρσάκου τὸν κοντόν, ὑποθεὶς δὲ τὴν σάρισαν αὐτόν τε διαπείρει καὶ τὸν ἵππον.</p></sp> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:22" n="4"> 
+<div type="textpart" subtype="section" n="4"> 
 <sp><speaker>ΑΝΤΙΣΘΕΝΗΣ</speaker>
 <p>Πῶς οἷόν τε, ὦ Κράτης, μιᾷ πληγῇ τοῦτο γενέσθαι;</p></sp> 
 <sp><speaker>ΚΡΑΤΗΣ</speaker>
 <p>Ῥᾷστ', ὦ Ἀντισθένες· ὁ μὲν γὰρ ἐπήλαυνεν εἰκοσάπηχύν τινα κοντὸν προβεβλημένος, ὁ Θρᾷξ δ’ ἐπειδὴ τῇ πέλτῃ παρεκρούσατο <note xml:lang="mul" n="7.126.6">ἀπεκρούσατο β.</note> τὴν προσβολὴν καὶ παρῆλθεν αὐτὸν ἡ ἀκωκή, ἐς τὸ γόνυ ὀκλάσας δέχεται τῇ σαρίσῃ τὴν ἐπέλασιν καὶ τιτρώσκει τὸν <pb n="v.7.p.128"/> ἵππον ὑπὸ τὸ στέρνον ὑπὸ θυμοῦ καὶ σφοδρότητος ἑαυτὸν διαπείραντα· διελαύνεται δὲ καὶ ὁ Ἀρσάκης ἐκ τοῦ βουβῶνος διαμπὰξ ἄχρι ὑπὸ τὴν πυγήν. ὁρᾷς οἷόν τι ἐγένετο, οὐ τοῦ ἀνδρός, ἀλλὰ τοῦ ἵππου μᾶλλον τὸ ἔργον. ἠγανάκτει δ’ ὅμως ὁμότιμος ὢν τοῖς ἄλλοις καὶ ἠξίου ἱππεὺς κατιέναι. </p></sp></div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:22" n="5"> 
+<div type="textpart" subtype="section" n="5"> 
  <sp rend="merge"><speaker>ΚΡΑΤΗΣ</speaker>
 <p>ὁ δέ γε Ὀροίτης καὶ πάνυ ἁπαλὸς ἦν τὼ πόδε καὶ οὐδ’ ἑστάναι χαμαί, οὐχ ὅπως βαδίζειν ἐδύνατο· πάσχουσι δ’ αὐτὸ ἀτεχνῶς Μῆδοι πάντες, ἢν <note xml:lang="mul" n="7.128.1">ἐπὴν β.</note> ἀποβῶσι τῶν ἵππων· <milestone unit="altchap" n="441"/> ὥσπερ οἱ ἐπὶ τῶν ἀκανθῶν <note xml:lang="mul" n="7.128.2">οἱ . . . ἀκανθῶν β: ἐπὶ τῶν ἀκανθῶν βαίνοντες γ.</note> ἀκροποδητὶ μόλις βαδίζουσιν. ὥστε ἐπεὶ καταβαλὼν ἑαυτὸν ἔκειτο καὶ οὐδεμιᾷ μηχανῇ ἀνίστασθαι ἤθελεν, ὁ βέλτιστος Ἑρμῆς ἀράμενος αὐτὸν ἐκόμισεν ἄχρι πρὸς τὸ πορθμεῖον, ἐγὼ δὲ ἐγέλων.</p></sp> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:22" n="6"> 
+<div type="textpart" subtype="section" n="6"> 
 <sp><speaker>ΑΝΤΙΣΘΕΝΗΣ</speaker>
 <p>Κἀγὼ δὲ ὁπότε κατῄειν, οὐδ’ ἀνέμιξα ἐμαυτὸν τοῖς ἄλλοις, ἀλλ’ ἀφεὶς οἰμώζοντας αὐτοὺς προδραμὼν ἐπὶ τὸ πορθμεῖον προκατέλαβον χώραν, ὡς ἂν ἐπιτηδείως πλεύσαιμι· καὶ παρὰ τὸν πλοῦν οἱ μὲν ἐδάκρυόν τε καὶ ἐναυτίων, ἐγὼ δὲ μάλα ἐτερπόμην ἐπ' αὐτοῖς.</p></sp> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:22" n="7"> 
+<div type="textpart" subtype="section" n="7"> 
 <sp><speaker>ΔΙΟΓΕΝΗΣ</speaker>
 <p>Σὺ μέν, ὦ Κράτης καὶ Ἀντίσθενες, τοιούτων ἐτύχετε τῶν ξυνοδοιπόρων, ἐμοὶ δὲ Βλεψίας τε ὁ δανειστικὸς ὁ ἐκ Πειραιῶς <note xml:lang="mul" n="7.128.3">ὁ δανειστὴς ἐκ Πίσης β.</note> καὶ Λάμπις ὁ Ἀκαρνὰν ξεναγὸς ὢν καὶ Δᾶμις ὁ πλούσιος ὁ ἐκ Κορίνθου <pb n="v.7.p.130"/> <milestone unit="altpage" n="442"/> συγκατῄεσαν, ὁ μὲν Δᾶμις ὑπὸ τοῦ παιδὸς ἐκ φαρμάκων ἀποθανών, ὁ δὲ Λάμπις δι’ ἔρωτα Μυρτίου τῆς ἑταίρας ἀποσφάξας ἑαυτόν, ὁ δὲ Βλεψίας λιμῷ ἄθλιος ἐλέγετο ἀπεσκληκέναι καὶ ἐδήλου δὲ ὠχρὸς εἰς ὑπερβολὴν καὶ λεπτὸς εἰς τὸ ἀκριβέστατον φαινόμενος. ἐγὼ δὲ καίπερ εἰδὼς ἀνέκρινον, ὃν τρόπον ἀποθάνοιεν. εἶτα τῷ μὲν Δάμιδι αἰτιωμένῳ τὸν υἱόν, Οὐκ ἄδικα μέντοι ἔπαθες, ἔφην, ὑπ' αὐτοῦ, εἰ τάλαντα ἔχων ὁμοῦ χίλια καὶ τρυφῶν αὐτὸς ἐνενηκοντούτης ὢν ὀκτωκαιδεκαέτει νεανίσκῳ τέτταρας ὀβολοὺς παρεῖχες. σὺ δέ, ὦ Ἀκαρνάν,—ἔστενε γὰρ κἀκεῖνος καὶ κατηρᾶτο τῇ Μυρτίῳ—τί αἰτιᾷ τὸν Ἔρωτα, σεαυτὸν δέον, ὃς τοὺς μὲν πολεμίους οὐδεπώποτε ἔτρεσας, ἀλλὰ φιλοκινδύνως ἠγωνίζου πρὸ τῶν ἄλλων, ἀπὸ δὲ τοῦ τυχόντος παιδισκαρίου καὶ δακρύων ἐπιπλάστων καὶ στεναγμῶν ἑάλως ὁ γενναῖος; ὁ μὲν γὰρ Βλεψίας αὐτὸς ἑαυτοῦ κατηγόρει φθάσας πολλὴν <milestone unit="altpage" n="443"/> τὴν ἄνοιαν, ὡς τὰ χρήματα ἐφύλαττεν τοῖς οὐδὲν προσήκουσιν κληρονόμοις, εἰς ἀεὶ βιώσεσθαι ὁ μάταιος νομίζων. πλὴν ἔμοιγε οὐ τὴν τυχοῦσαν τερπωλὴν παρέσχον τότε στένοντες.</p></sp></div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:22" n="8"> 
+<div type="textpart" subtype="section" n="8"> 
  <sp rend="merge"><speaker>ΔΙΟΓΕΝΗΣ</speaker>
 <p>ἀλλ’ ἤδη μὲν ἐπὶ τῷ στομίῳ ἐσμέν, ἀποβλέπειν δὲ χρὴ καὶ ἀποσκοπεῖν πόρρωθεν τοὺς ἀφικνουμένους. βαβαί, πολλοί γε καὶ ποικίλοι καὶ πάντες δακρύοντες πλὴν τῶν νεογνῶν τούτων καὶ νηπίων. ἀλλὰ καὶ οἱ πάνυ γέροντες ὀδύρονται. τί τοῦτο; ἆρα τὸ φίλτρον αὐτοὺς ἔχει τοῦ βίοῦ;</p></sp></div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:22" n="9"> 
+<div type="textpart" subtype="section" n="9"> 
  <sp rend="merge"><speaker>ΔΙΟΓΕΝΗΣ</speaker>
 <p>τοῦτον οὖν τὸν ὑπέργηρων ἐρέσθαι βούλομαι. τί δακρύεις τηλικοῦτος ἀποθανών; τί ἀγανακτεῖς, ὦ βέλτιστε, καὶ ταῦτα γέρων ἀφιγμένος; ἦ που βασιλεύς τις ἦσθα;</p></sp> <pb n="v.7.p.132"/> 
 <sp><speaker>ΠΤΩΧΟΣ</speaker>
@@ -1110,9 +1100,9 @@
 <sp><speaker>ΔΙΟΓΕΝΗΣ</speaker>
 <p>Παραπαίεις, ὦ γέρον, καὶ μειρακιεύῃ πρὸς τὸ χρεών, καὶ ταῦτα ἡλικιώτης ὢν τοῦ πορθμέως. τί οὖν ἄν τις ἔτι λέγοι περὶ τῶν νέων, ὁπότε οἱ τηλικοῦτοι φιλόζωοί εἰσιν, οὓς ἐχρῆν διώκειν τὸν θάνατον ὡς τῶν ἐν τῷ γήρᾳ κακῶν φάρμακον. ἀλλ’ ἀπίωμεν ἤδη, μὴ καί τις ἡμᾶς ὑπίδηται ὡς ἀπόδρασιν βουλεύοντας, ὁρῶν περὶ τὸ στόμιον εἰλουμένους.</p></sp> <pb n="v.7.p.134"/> </div> </div> 
 
-<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3" n="23"> <milestone unit="altbook" n="29"/> <head><milestone unit="altchap" n="448"/>ΑΙΑΝΤΟΣ ΚΑΙ ΑΓΑΜΕΜΝΟΝΟΣ</head> 
+<div type="textpart" subtype="book" n="23"> <milestone unit="altbook" n="29"/> <head><milestone unit="altchap" n="448"/>ΑΙΑΝΤΟΣ ΚΑΙ ΑΓΑΜΕΜΝΟΝΟΣ</head> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:23" n="1"> 
+<div type="textpart" subtype="section" n="1"> 
 <sp><speaker>ΑΓΑΜΕΜΝΩΝ</speaker>
 <p>Εἰ σὺ μανείς, ὠ Αἶαν, σεαυτὸν ἐφόνευσας, ἐμέλλησας δὲ καὶ ἡμᾶς ἅπαντας, τί <note xml:lang="mul" n="7.134.1">τί om. γ.</note> αἰτιᾷ τὸν Ὀδυσσέα καὶ πρῴην οὔτε προσέβλεψας αὐτόν, ὁπότε ἧκεν μαντευσόμενος, οὔτε προσειπεῖν ἠξίωσας ἄνδρα συστρατιώτην καὶ ἑταῖρον, ἀλλ’ ὑπεροπτικῶς μεγάλα βαίνων παρῆλθες;</p></sp> 
 <sp><speaker>ΑΙΑΣ</speaker>
@@ -1122,7 +1112,7 @@
 <sp><speaker>ΑΙΑΣ</speaker>
 <p> Ναί, τά γε τοιαῦτα· οἰκεία γάρ μοι ἦν ἡ πανοπλία τοῦ ἀνεψιοῦ γε οὖσα. καὶ ὑμεῖς οἱ ἄλλοι πολὺ ἀμείνους ὄντες ἀπείπασθε τὸν ἀγῶνα καὶ παρεχωρήσατέ μοι τῶν ἄθλων, <note xml:lang="mul" n="7.134.2">τῶν ἄθλων om. β.</note> ὁ δὲ Λαέρτου, ὃν ἐγὼ πολλάκις ἔσωσα κινδυνεύοντα κατακεκόφθαι ὑπὸ τῶν Φρυγῶν, ἀμείνων ἠξίου εἶναι καὶ ἐπιτηδειότερος ἔχειν τὰ ὅπλα.</p></sp> <pb n="v.7.p.136"/> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:23" n="2"> 
+<div type="textpart" subtype="section" n="2"> 
 <sp><speaker>ΑΓΑΜΕΜΝΩΝ</speaker>
 <p>Αἰτιῶ τοιγαροῦν, ὦ γενναῖε, τὴν Θέτιν, ἣ δέον σοὶ τὴν κληρονομίαν τῶν ὅπλων παραδοῦναι συγγενεῖ γε ὄντι, φέρουσα ἐς τὸ κοινὸν κατέθετο αὐτά.</p></sp> 
 <sp><speaker>ΑΙΑΣ</speaker>
@@ -1132,9 +1122,9 @@
 <sp><speaker>ΑΙΑΣ</speaker>
 <p>Οἶδα ἐγώ, ἥτις μου κατεδίκασεν· ἀλλ’ οὐ θέμις λέγειν τι περὶ τῶν θεῶν. τὸν δ’ οὖν Ὀδυσσέα μὴ οὐχὶ μισεῖν οὐκ ἂν δυναίμην, ὦ Ἀγάμεμνον, οὐδ’ εἰ αὐτή μοι ἡ Ἀθηνᾶ τοῦτο ἐπιτάττοι.</p></sp> </div> </div> 
 
-<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3" n="24"> <milestone unit="altbook" n="30"/> <head>ΜΙΝΩΟΣ ΚΑΙ ΣΩΣΤΡΑΤΟΥ</head> 
+<div type="textpart" subtype="book" n="24"> <milestone unit="altbook" n="30"/> <head>ΜΙΝΩΟΣ ΚΑΙ ΣΩΣΤΡΑΤΟΥ</head> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:24" n="1"> 
+<div type="textpart" subtype="section" n="1"> 
 <sp><speaker>ΜΙΝΩΣ</speaker>
 <p>Ὁ μὲν λῃστὴς οὑτοσὶ Σώστρατος εἰς τὸν Πυριφλεγέθοντα ἐμβεβλήσθω, ὁ δὲ ἱερόσυλος ὑπὸ τῆς Χιμαίρας διασπασθήτω, ὁ δὲ τύραννος, ὦ <pb n="v.7.p.138"/> Ἑρμῆ, παρὰ τὸν Τιτυὸν ἀποταθεὶς ὑπὸ τῶν γυπῶν καὶ αὐτὸς κειρέσθω τὸ ἧπαρ, ὑμεῖς δὲ οἱ ἀγαθοὶ ἄπιτε κατὰ τάχος εἰς τὸ Ἠλύσιον πεδίον καὶ τὰς μακάρων νήσους κατοικεῖτε, ἀνθ' ὧν δίκαια ἐποιεῖτε παρὰ τὸν βίον.</p></sp> 
 <sp><speaker>ΣΩΣΤΡΑΤΟΣ</speaker>
@@ -1150,7 +1140,7 @@
 <sp><speaker>ΜΙΝΩΣ</speaker>
 <p>Λέγε, μὴ μακρὰ μόνον, ὡς <note xml:lang="mul" n="7.138.1">ὅπως β.</note> καὶ τοὺς ἄλλους διακρίνωμεν ἤδη.</p></sp> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:24" n="2"> 
+<div type="textpart" subtype="section" n="2"> 
 <sp><speaker>ΣΩΣΤΡΑΤΟΣ</speaker>
 <p>Ὁπόσα ἔπραττον ἐν τῷ βίῳ, πότερα ἑκὼν ἔπραττον ἢ ἐπεκέκλωστό μοι ὑπὸ τῆς Μοίρας;</p></sp> 
 <sp><speaker>ΜΙΝΩΣ</speaker>
@@ -1168,15 +1158,15 @@
 <sp><speaker>ΜΙΝΩΣ</speaker>
 <p>Τὸν πέμψαντα, ὦ Σώστρατε· διάκονος γὰρ ὁ κομίσας <note xml:lang="mul" n="7.140.3">ὁ κομίσας γ: ὁ πεμφθεὶς β.</note> ἦν.</p></sp> <pb n="v.7.p.142"/> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:24" n="3"> 
+<div type="textpart" subtype="section" n="3"> 
 <sp><speaker>ΣΩΣΤΡΑΤΟΣ</speaker>
 <p>Οὐκοῦν ὁρᾷς πῶς ἄδικα ποιεῖς κολάζων ἡμᾶς ὑπηρέτας γενομένους ὧν ἡ Κλωθὼ προσέταττεν, καὶ τούτους τιμήσας <note xml:lang="mul" n="7.142.1">τιμήσας scripsi: τιμήσεις codd.: τιμῶν edd..</note> τοὺς διακονησαμένους <note xml:lang="mul" n="7.142.2">διακονησαμένους recc.: διακονησομένους βγ.</note> ἀλλοτρίοις ἀγαθοῖς; οὐ γὰρ δὴ ἐκεῖνό γε εἰπεῖν ἔχοι τις ὡς ἀντιλέγειν δυνατὸν ἦν τοῖς μετὰ πάσης ἀνάγκης προστεταγμένοις.</p></sp> 
 <sp><speaker>ΜΙΝΩΣ</speaker>
 <p>Ὦ Σώστρατε, πολλὰ ἴδοις ἂν καὶ ἄλλα οὐ κατὰ λόγον γιγνόμενα, εἰ ἀκριβῶς ἐξετάζοις. πλὴν ἀλλὰ σὺ τοῦτο ἀπολαύσεις τῆς ἐπερωτήσεως, διότι οὐ λῃστὴς μόνον, ἀλλὰ καὶ σοφιστής τις εἶναι δοκεῖς. ἀπόλυσον αὐτόν, ὦ Ἑρμῆ, καὶ μηκέτι κολαζέσθω. ὅρα δὲ μὴ καὶ τοὺς ἄλλους νεκροὺς τὰ ὅμοια ἐρωτᾶν διδάξῃς.</p></sp> </div> </div> 
 
- <div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3" n="25"> <milestone unit="altbook" n="12"/> <milestone unit="altpage" n="380"/> <head> ΑΛΕΞΑΝΔΡΟΥ, ΑΝΝΙΒΟΥ, ΜΙΝΩΟΣ ΚΑΙ ΣΚΙΠΙΩΝΟΣ</head> 
+ <div type="textpart" subtype="book" n="25"> <milestone unit="altbook" n="12"/> <milestone unit="altpage" n="380"/> <head> ΑΛΕΞΑΝΔΡΟΥ, ΑΝΝΙΒΟΥ, ΜΙΝΩΟΣ ΚΑΙ ΣΚΙΠΙΩΝΟΣ</head> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:25" n="1"> 
+<div type="textpart" subtype="section" n="1"> 
 <sp><speaker>ΑΛΕΞΑΝΔΡΟΣ</speaker>
 <p>Ἐμὲ δεῖ προκεκρίσθαι σου, ὦ Λίβυ· ἀμείνων γάρ εἰμι.</p></sp> 
 <sp><speaker>ΑΝΝΙΒΑΣ</speaker>
@@ -1194,29 +1184,29 @@
 <sp><speaker>ΜΙΝΩΣ</speaker>
 <p>Οὐκοῦν ἐν μέρει ἑκάτερος εἰπάτω, σὺ δὲ πρῶτος ὁ Λίβυς λέγε.</p></sp> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:25" n="2"> 
+<div type="textpart" subtype="section" n="2"> 
 <sp><speaker>ΑΝΝΙΒΑΣ</speaker>
 <p>Ἓν μὲν τοῦτο, ὦ Μίνως, ὠνάμην, ὅτι ἐνταῦθα καὶ τὴν Ἑλλάδα φωνὴν ἐξέμαθον· ὥστε οὐδὲ ταύτῃ πλέον οὗτος ἐνέγκαιτό μου. φημὶ δὲ τούτους μάλιστα ἐπαίνου ἀξίους εἶναι, ὅσοι τὸ μηδὲν ἐξ ἀρχῆς ὄντες ὅμως ἐπὶ μέγα προεχώρησαν δι’ αὑτῶν δύναμίν τε περιβαλόμενοι καὶ ἄξιοι δόξαντες ἀρχῆς. ἔγωγ' οὖν μετ' ὀλίγων ἐξορμήσας <pb n="v.7.p.146"/> εἰς τὴν Ἰβηρίαν τὸ πρῶτον ὕπαρχος ὢν τῷ ἀδελφῷ μεγίστων ἠξιώθην ἄριστος κριθείς, καὶ τούς τε Κελτίβηρας εἷλον καὶ Γαλατῶν ἐκράτησα τῶν ἑσπερίων <milestone unit="altpage" n="382"/> καὶ τὰ μεγάλα ὄρη ὑπερβὰς τὰ περὶ τὸν Ἠριδανὸν ἅπαντα κατέδραμον καὶ ἀναστάτους ἐποίησα τοσαύτας πόλεις καὶ τὴν πεδινὴν Ἰταλίαν ἐχειρωσάμην καὶ μέχρι τῶν προαστείων τῆς προὐχούσης πόλεως ἦλθον καὶ τοσούτους ἀπέκτεινα μιᾶς ἡμέρας, ὥστε τοὺς δακτυλίους αὐτῶν μεδίμνοις ἀπομετρῆσαι καὶ τοὺς ποταμοὺς γεφυρῶσαι νεκροῖς. καὶ ταῦτα πάντα ἔπραξα οὔτε Ἄμμωνος υἱὸς ὀνομαζόμενος οὔτε θεὸς εἶναι προσποιούμενος ἢ ἐνύπνια τῆς μητρὸς διεξιών, ἀλλ’ ἄνθρωπος εἶναι ὁμολογῶν, στρατηγοῖς τε τοῖς συνετωτάτοις ἀντεξεταζόμενος καὶ στρατιώταις τοῖς μαχιμωτάτοις <milestone unit="altpage" n="383"/> συμπλεκόμενος, οὐ Μήδους καὶ Ἀρμενίους καταγωνιζόμενος <note xml:lang="mul" n="7.146.1">καταγωνιζόμενος recc.: om. βγ.</note> ὑποφεύγοντας πρὶν διώκειν τινὰ καὶ τῷ τολμήσαντι παραδιδόντας εὐθὺς τὴν νίκην. </p></sp></div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:25" n="3"> 
+<div type="textpart" subtype="section" n="3"> 
  <sp rend="merge"><speaker>ΑΝΝΙΒΑΣ</speaker>
 <p>Ἀλέξανδρος δὲ πατρῴαν ἀρχὴν παραλαβὼν ηὔξησεν καὶ παρὰ πολὺ ἐξέτεινε χρησάμενος τῇ τῆς τύχης ὁρμῇ. ἐπεὶ δ’ οὖν ἐνίκησέ τε καὶ τὸν ὄλεθρον ἐκεῖνον Δαρεῖον ἐν Ἰσσῷ τε καὶ Ἀρβήλοις ἐκράτησεν, ἀποστὰς τῶν πατρῴων προσκυνεῖσθαι ἠξίου καὶ <milestone unit="altpage" n="384"/> δίαιταν <note xml:lang="mul" n="7.146.2">ἐς δίαιταν edd..</note> τὴν Μηδικὴν μετεδιῄτησεν ἑαυτὸν καὶ ἐμιαιφόνει ἐν τοῖς συμποσίοις τοὺς φίλους καὶ συνελάμβανεν ἐπὶ θανάτῳ. ἐγὼ δὲ ἦρξα ἐπ' ἴσης τῆς πατρίδος, καὶ ἐπειδὴ μετεπέμπετο τῶν πολεμίων μεγάλῳ στόλῳ ἐπιπλευσάντων τῇ Λιβύῃ, ταχέως ὑπήκουσα, καὶ ἰδιώτην ἐμαυτὸν παρέσχον <pb n="v.7.p.148"/> καὶ καταδικασθεὶς ἤνεγκα εὐγνωμόνως τὸ πρᾶγμα. καὶ ταῦτα ἔπραξα βάρβαρος ὢν καὶ ἀπαίδευτος παιδείας τῆς Ἑλληνικῆς καὶ οὔτε Ὅμηρον ὥσπερ οὗτος ῥαψῳδῶν <note xml:lang="mul" n="7.148.1">ῥαψῳδῶν edd.: ἐρραψώδουν βγ.</note> οὔτε ὑπ' Ἀριστοτέλει τῷ <milestone unit="altpage" n="385"/> σοφιστῇ παιδευθείς, μόνῃ δὲ τῇ φύσει ἀγαθῇ χρησάμενος. ταῦτά ἐστιν ἃ ἐγὼ Αλεξάνδρου ἀμείνων φημὶ εἶναι. εἰ δέ ἐστι καλλίων οὑτοσί, διότι διαδήματι τὴν κεφαλὴν διεδέδετο, Μακεδόσι ἴσως καὶ ταῦτα σεμνά, οὐ μὴν διὰ τοῦτο ἀμείνων μὲν δόξειεν ἂν γενναίου καὶ στρατηγικοῦ ἀνδρὸς τῇ γνώμῃ πλέον ἤπερ τῇ τύχῃ κεχρημένου.</p></sp> 
 <sp><speaker>ΜΙΝΩΣ</speaker>
 <p>Ὁ μὲν εἴρηκεν οὐκ ἀγεννῆ τὸν λόγον οὐδὲ ὡς Λίβυν εἰκὸς ἦν ὑπὲρ αὑτοῦ. σὺ δέ, ὦ Ἀλέξανδρε, τί πρὸς ταῦτα φῄς;</p></sp> <milestone unit="altpage" n="386"/> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:25" n="4"> 
+<div type="textpart" subtype="section" n="4"> 
 <sp><speaker>ΑΛΕΞΑΝΔΡΟΣ</speaker>
 <p>Ἐχρῆν μέν, ὦ Μίνως, μηδὲν πρὸς ἄνδρα οὕτω θρασὺν· ἱκανὴ γὰρ ἡ φήμη διδάξαι σε, οἷος μὲν ἐγὼ βασιλεύς, οἷος δὲ οὗτος λῃστὴς ἐγένετο. ὅμως δὲ ὅρα εἰ κατ' ὀλίγον αὐτοῦ διήνεγκα, ὃς νέος ὢν ἔτι παρελθὼν ἐπὶ τὰ πράγματα καὶ τὴν ἀρχὴν τεταραγμένην κατέσχον καὶ τοὺς φονέας τοῦ πατρὸς μετῆλθον, κᾆτα φοβήσας τὴν Ἑλλάδα τῇ Θηβαίων ἀπωλείᾳ στρατηγὸς ὑπ' αὐτῶν χειροτονηθεὶς οὐκ ἠξίωσα τὴν Μακεδόνων ἀρχὴν περιέπων ἀγαπᾶν ἄρχειν <note xml:lang="mul" n="7.148.2">ἄρχων γ.</note> ὁπόσων ὁ πατὴρ κατέλιπεν, ἀλλὰ πᾶσαν ἐπινοήσας τὴν γῆν καὶ δεινὸν ἡγησάμενος, εἰ μὴ ἁπάντων κρατήσαιμι, ὀλίγους ἄγων εἰσέβαλον εἰς τὴν Ἀσίαν, καὶ ἐπί τε Γρανικῷ ἐκράτησα <pb n="v.7.p.150"/> μεγάλῃ μάχῃ καὶ τὴν Λυδίαν λαβὼν καὶ Ἰωνίαν καὶ Φρυγίαν καὶ ὅλως τὰ ἐν ποσὶν ἀεὶ χειρούμενος ἦλθον ἐπὶ Ἰσσόν, ἔνθα Δαρεῖος ὑπέμεινεν μυριάδας πολλὰς στρατοῦ ἄγων.</p></sp></div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:25" n="5"> 
+<div type="textpart" subtype="section" n="5"> 
  <sp rend="merge"><speaker>ΑΛΕΞΑΝΔΡΟΣ</speaker>
 <p>καὶ τὸ ἀπὸ τούτου, ὦ Μίνως, ὑμεῖς ἴστε ὅσους ὑμῖν νεκροὺς ἐπὶ μιᾶς ἡμέρας κατέπεμψα· φησὶ γοῦν ὁ πορθμεὺς μὴ διαρκέσαι αὐτοῖς τότε τὸ σκάφος, ἀλλὰ σχεδίας διαπηξαμένους τοὺς πολλοὺς αὐτῶν διαπλεῦσαι. <milestone unit="altchap" n="387"/> καὶ ταῦτα δὲ ἔπραττον αὐτὸς προκινδυνεύων καὶ τιτρώσκεσθαι ἀξιῶν. καὶ ἵνα σοὶ μὴ τὰ ἐν Τύρῳ μηδὲ τὰ ἐν Ἀρβήλοις διηγήσωμαι, ἀλλὰ καὶ μέχρι Ἰνδῶν ἦλθον καὶ τὸν Ὠκεανὸν ὅρον ἐποιησάμην τῆς ἀρχῆς καὶ τοὺς ἐλέφαντας αὐτῶν εἶχον <note xml:lang="mul" n="7.150.1">εἶχον codd.: εἷλον edd..</note> καὶ Πῶρον ἐχειρωσάμην, καὶ Σκύθας δὲ οὐκ εὐκαταφρονήτους ἄνδρας ὑπερβὰς τὸν Τάναϊν ἐνίκησα μεγάλῃ ἱππομαχίᾳ, καὶ τοὺς φίλους εὖ ἐποίησα καὶ τοὺ ἐχθροὺς ἠμυνάμην. εἰ δὲ καὶ θεὸς ἐδόκουν τοῖς ἀνθρώποις, συγγνωστοὶ ἐκεῖνοι πρὸς τὸ μέγεθος τῶν πραγμάτων καὶ τοιοῦτόν τι πιστεύσαντες περὶ ἐμοῦ.</p></sp></div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:25" n="6"> 
+<div type="textpart" subtype="section" n="6"> 
  <sp rend="merge"><speaker>ΑΛΕΞΑΝΔΡΟΣ</speaker>
 <p>τὸ δ’ οὖν τελευταῖον ἐγὼ μὲν βασιλεύων ἀπέθανον, οὗτος δὲ ἐν φυγῇ ὢν παρὰ Προυσίᾳ τῷ Βιθυνῷ, καθάπερ ἄξιον ἦν πανουργότατον καὶ ὠμότατον ὄντα· ὡς γὰρ δὴ ἐκράτησεν τῶν Ἰταλῶν, ἐῶ λέγειν ὅτι οὐκ ἰσχύι, ἀλλὰ πονηρίᾳ καὶ ἀπιστίᾳ καὶ δόλοις, νόμιμον δὲ ἢ προφανὲς οὐδέν. ἐπεὶ δέ μοι ὠνείδισεν τὴν τρυφήν, <milestone unit="altpage" n="388"/> ἐκλελῆσθαί μοι δοκεῖ οἷα ἐποίει ἐν Καπύῃ ἑταίραις συνὼν καὶ τοὺς τοῦ πολέμου καιροὺς ὁ θαυμάσιος καθηδυπαθῶν. ἐγὼ δὲ εἰ μὴ μικρὰ τὰ ἑσπέρια δόξας <pb n="v.7.p.152"/> ἐπὶ τὴν ἕω μᾶλλον ὥρμησα, τί ἂν μέγα ἔπραξα Ἰταλίαν ἀναιμωτὶ λαβὼν καὶ Λιβύην καὶ τὰ μέχρι Γαδείρων ὑπαγόμενος; ἀλλ’ οὐκ ἀξιόμαχα ἔδοξέ μοι ἐκεῖνα ὑποπτήσσοντα ἤδη καὶ δεσπότην ὁμολογοῦντα. εἴρηκα· σὺ δέ, ὦ Μίνως, δίκαζε· ἱκανὰ γὰρ ἀπὸ πολλῶν καὶ ταῦτα.</p></sp> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:25" n="7"> 
+<div type="textpart" subtype="section" n="7"> 
 <sp><speaker>ΣΚΙΠΙΩΝ</speaker>
 <p>Μὴ πρότερον, ἢν μὴ καὶ ἐμοῦ ἀκούσῃς.</p></sp> 
 <sp><speaker>ΜΙΝΩΣ</speaker>
@@ -1230,29 +1220,29 @@
 <sp><speaker>ΜΙΝΩΣ</speaker>
 <p>Νὴ Δί' εὐγνώμονα φῄς, ὦ Σκιπίων· ὥστε πρῶτος μὲν κεκρίσθω Ἀλέξανδρος, μετ' αὐτὸν δὲ σύ, εἶτα, εἰ δοκεῖ, τρίτος Ἀννίβας οὐδὲ οὗτος εὐκαταφρόνητος ὤν.</p></sp> </div> </div> 
 
-<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3" n="26"> <milestone unit="altbook" n="15"/> <head><milestone unit="altchap" n="399"/>ΑΧΙΛΛΕΩΣ ΚΑΙ ΑΝΤΙΛΟΧΟΥ</head> 
+<div type="textpart" subtype="book" n="26"> <milestone unit="altbook" n="15"/> <head><milestone unit="altchap" n="399"/>ΑΧΙΛΛΕΩΣ ΚΑΙ ΑΝΤΙΛΟΧΟΥ</head> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:26" n="1"> 
+<div type="textpart" subtype="section" n="1"> 
 <sp><speaker>ΑΝΤΙΛΟΧΟΣ</speaker>
 <p>Οἷα πρῴην, Ἀχιλλεῦ, πρὸς τὸν Ὀδυσσέα σοι εἴρηται περὶ τοῦ θανάτου, ὡς ἀγεννῆ καὶ ἀνάξια τοῖν διδασκάλοιν ἀμφοῖν, Χείρωνός τε καὶ Φοίνικος. ἠκροώμην γάρ, ὁπότε ἔφης βούλεσθαι ἐπάρουρος ὢν θητεύειν παρά τινι <note xml:lang="mul" n="7.154.1">παρά τισι βγ: corr. rec..</note> τῶν ἀκλήρων, “ᾧ μὴ βίοτος πολὺς <note xml:lang="mul" n="7.154.2">βίος τινὶ πολὺς βγ.</note> εἴη,” μᾶλλον ἢ πάντων ἀνάσσειν τῶν νεκρῶν. ταῦτα μὲν οὖν ἀγεννῆ τινα Φρύγα δειλὸν καὶ πέρα τοῦ καλῶς ἔχοντος φιλόζῳον ἴσως ἐχρῆν λέγειν, τὸν Πηλέως δὲ υἱόν, τὸν φιλοκινδυνότατον ἡρώων ἁπάντων, ταπεινὰ οὕτω περὶ αὑτοῦ διανοεῖσθαι πολλὴ αἰσχύνη καὶ ἐναντιότης πρὸς τὰ πεπραγμένα σοι ἐν τῷ βίῳ, ὃς <milestone unit="altpage" n="400"/> ἐξὸν ἀκλεῶς ἐν τῇ Φθιώτιδι πολυχρόνιον βασιλεύειν, ἑκὼν προείλου τὸν μετὰ τῆς ἀγαθῆς δόξης θάνατον.</p></sp> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:26" n="2"> 
+<div type="textpart" subtype="section" n="2"> 
 <sp><speaker>ΑΧΙΛΛΕΥΣ</speaker>
 <p>Ὦ παῖ Νέστορος, ἀλλὰ τότε μὲν ἄπειρος ἔτι τῶν ἐνταῦθα ὢν καὶ τὸ βέλτιον ἐκείνων ὁπότερον <pb n="v.7.p.156"/> ἦν ἀγνοῶν τὸ δύστηνον ἐκεῖνο δοξάριον προετίμων τοῦ βίου, νῦν δὲ συνίημι ἤδη ὡς ἐκείνη μὲν ἀνωφελής, εἰ καὶ ὅτι μάλιστα οἱ ἄνω ῥαψῳδήσουσιν. μετὰ νεκρῶν δὲ ὁμοτιμία, καὶ οὔτε τὸ κάλλος ἐκεῖνο, ὦ Ἀντίλοχε, οὔτε ἡ ἰσχὺς πάρεστιν, ἀλλὰ κείμεθα ἅπαντες ὑπὸ τῷ αὐτῷ ζόφῳ ὅμοιοι καὶ κατ' οὐδὲν ἀλλήλων διαφέροντες, καὶ οὔτε οἱ τῶν Τρώων νεκροὶ δεδίασίν με οὔτε οἱ τῶν Ἀχαιῶν θεραπεύουσιν, ἰσηγορία δὲ ἀκριβὴς καὶ νεκρὸς ὅμοιος, “ἠμὲν κακὸς ἠδὲ καὶ ἐσθλός.” ταῦτά με ἀνιᾷ καὶ ἄχθομαι, ὅτι μὴ θητεύω ζῶν.</p></sp> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:26" n="3"> 
+<div type="textpart" subtype="section" n="3"> 
 <sp><speaker>ΑΝΤΙΛΟΧΟΣ</speaker>
 <p>Ὅμως τί οὖν ἄν τις πάθοι, ὦ Ἀχιλλεῦ; ταῦτα γὰρ ἔδοξε τῇ φύσει, πάντως ἀποθνήσκειν ἅπαντας, ὥστε χρὴ ἐμμένειν τῷ νόμῳ καὶ μὴ ἀνιᾶσθαι τοῖς διατεταγμένοις.<milestone unit="altpage" n="401"/>ἄλλως τε ὁρᾷς τῶν ἑταίρων ὅσοι περὶ σέ ἐσμεν οἵδε· <note xml:lang="mul" n="7.156.1">οἵδε γ: ὧδε β.</note> μετὰ μικρὸν δὲ καὶ Ὀδυσσεὺς ἀφίξεται πάντως. φέρει δὲ παραμυθίαν καὶ ἡ κοινωνία τοῦ πράγματος καὶ τὸ μὴ μόνον αὐτὸν πεπονθέναι. ὁρᾷς τὸν Ηρακλέα καὶ τὸν Μελέαγρον καὶ ἄλλους θαυμαστοὺς ἄνδρας, οἳ οὐκ ἂν οἶμαι δέξαιντο ἀνελθεῖν, εἴ τις αὐτοὺς ἀναπέμψειε θητεύσοντας ἀκλήροις καὶ ἀβίοις ἀνδράσιν.</p></sp> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:26" n="4"> 
+<div type="textpart" subtype="section" n="4"> 
 <sp><speaker>ΑΧΙΛΛΕΥΣ</speaker>
 <p>Ἑταιρικὴ μὲν ἡ παραίνεσις, ἐμὲ δὲ οὐκ οἶδ’ ὅπως ἡ μνήμη τῶν παρὰ τὸν βίον ἀνιᾷ, οἶμαι δὲ καὶ ὑμῶν ἕκαστον· εἰ δὲ μὴ ὁμολογεῖτε, ταύτῃ χείρους ἐστὲ καθ' ἡσυχίαν αὐτὸ πάσχοντες.</p></sp> <pb n="v.7.p.158"/> 
 <sp><speaker>ΑΝΤΙΛΟΧΟΣ</speaker>
 <p>Οὔκ, ἀλλ’ ἀμείνους, ὦ Ἀχιλλεῦ· τὸ γὰρ ἀνωφελὲς τοῦ λέγειν ὁρῶμεν· σιωπᾶν γὰρ καὶ φέρειν καὶ ἀνέχεσθαι δέδοκται ἡμῖν, μὴ καὶ γέλωτα ὄφλωμεν ὥσπερ σὺ τοιαῦτα εὐχόμενος.</p></sp> </div> </div> 
 
-<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3" n="27"> <milestone unit="altbook" n="19"/> <head><milestone unit="altchap" n="410"/>ΑΙΑΚΟΥ ΚΑΙ ΠΡΩΤΕΣΙΛΑΟΥ</head> 
+<div type="textpart" subtype="book" n="27"> <milestone unit="altbook" n="19"/> <head><milestone unit="altchap" n="410"/>ΑΙΑΚΟΥ ΚΑΙ ΠΡΩΤΕΣΙΛΑΟΥ</head> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:27" n="1"> 
+<div type="textpart" subtype="section" n="1"> 
 <sp><speaker>ΑΙΑΚΟΣ</speaker>
 <p>Τί ἄγχεις, ὦ Πρωτεσίλαε, τὴν Ἑλένην προσπεσών;</p></sp> 
 <sp><speaker>ΠΡΩΤΕΣΙΛΑΟΣ</speaker>
@@ -1268,7 +1258,7 @@
 <sp><speaker>ΠΑΡΙΣ</speaker>
 <p>Ἄδικα ποιῶν, ὦ Πρωτεσίλαε, καὶ ταῦτα ὁμότεχνον ὄντα σοι· ἐρωτικὸς γὰρ καὶ αὐτός εἰμι καὶ τῷ αὐτῷ θεῷ κατέσχημαι· οἶσθα δὲ ὡς ἀκούσιόν τί ἐστιν καί τις ἡμᾶς δαίμων ἄγει ἔνθα ἂν ἐθέλῃ, καὶ ἀδύνατόν ἐστιν ἀντιτάττεσθαι αὐτῷ.</p></sp> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:27" n="2"> 
+<div type="textpart" subtype="section" n="2"> 
 <sp><speaker>ΠΡΩΤΕΣΙΛΑΟΣ</speaker>
 <p>Εὖ λέγεις. εἴθε οὖν μοι τὸν Ἔρωτα ἐνταῦθα λαβεῖν δυνατὸν ἦν.</p></sp> 
 <sp><speaker>ΑΙΑΚΟΣ</speaker>
@@ -1278,9 +1268,9 @@
 <sp><speaker>ΑΙΑΚΟΣ</speaker>
 <p>Ὀρθῶς· τί οὖν τούτους αἰτιᾷ;</p></sp> <pb n="v.7.p.162"/> </div> </div> 
 
-<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3" n="28"> <milestone unit="altbook" n="23"/> <milestone unit="altpage" n="426"/> <head> ΠΡΩΤΕΣΙΛΑΟΥ, ΠΛΟΥΤΩΝΟΣ ΚΑΙ ΠΕΡΣΕΦΟΝΗΣ</head> 
+<div type="textpart" subtype="book" n="28"> <milestone unit="altbook" n="23"/> <milestone unit="altpage" n="426"/> <head> ΠΡΩΤΕΣΙΛΑΟΥ, ΠΛΟΥΤΩΝΟΣ ΚΑΙ ΠΕΡΣΕΦΟΝΗΣ</head> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:28" n="1"> 
+<div type="textpart" subtype="section" n="1"> 
 <sp><speaker>ΠΡΩΤΕΣΙΛΑΟΣ</speaker>
 <p>Ὦ δέσποτα καὶ βασιλεῦ καὶ ἡμέτερε Ζεῦ καὶ σὺ Δήμητρος θύγατερ, μὴ ὑπερίδητε δέησιν ἐρωτικήν.</p></sp> 
 <sp><speaker>ΠΛΟΥΤΩΝ</speaker>
@@ -1292,7 +1282,7 @@
 <sp><speaker>ΠΡΩΤΕΣΙΛΑΟΣ</speaker>
 <p> Ἀλλ' οὐ τοῦ ζῆν, Ἀϊδωνεῦ, ἐρῶ ἔγωγε, τῆς γυναικὸς δέ, ἣν νεόγαμον ἔτι ἐν τῷ θαλάμῳ καταλιπὼν ᾠχόμην ἀποπλέων, εἶτα ὁ κακοδαίμων ἐν τῇ ἀποβάσει ἀπέθανον ὑπὸ τοῦ Ἕκτορος. ὁ οὖν ἔρως τῆς γυναικὸς οὐ μετρίως ἀποκναίει με, ὦ δέσποτα, καὶ βούλομαι κἂν πρὸς ὀλίγον ὀφθεὶς αὐτῇ καταβῆναι πάλιν.</p></sp> <pb n="v.7.p.164"/> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:28" n="2"> 
+<div type="textpart" subtype="section" n="2"> 
 <sp><speaker>ΠΛΟΥΤΩΝ</speaker>
 <p>Οὐκ ἔπιες, ὦ Πρωτεσίλαε, τὸ Λήθης ὕδωρ;</p></sp> 
 <sp><speaker>ΠΡΩΤΕΣΙΛΑΟΣ</speaker>
@@ -1308,7 +1298,7 @@
 <sp><speaker>ΠΛΟΥΤΩΝ</speaker>
 <p>Οὐ <note xml:lang="mul" n="7.164.1">οὐ θέμις . . . πώποτε. om. γ.</note> θέμις γενέσθαι ταῦτα οὐδὲ γέγονε <note xml:lang="mul" n="7.164.2">γέγονε recc.: γίνεται β.</note> πώποτε.</p></sp> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:28" n="3"> 
+<div type="textpart" subtype="section" n="3"> 
 <sp><speaker>ΠΡΩΤΕΣΙΛΑΟΣ</speaker>
 <p>Ἀναμνήσω σε, ὦ Πλούτων· Ὀρφεῖ γὰρ δι’ αὐτὴν ταύτην τὴν αἰτίαν τὴν Εὐρυδίκην παρέδοτε καὶ τὴν ὁμογενῆ μου Ἄλκηστιν παρεπέμψατε Ἡρακλεῖ χαριζόμενοι.</p></sp> <pb n="v.7.p.166"/> 
 <sp><speaker>ΠΛΟΥΤΩΝ</speaker>
@@ -1318,15 +1308,15 @@
 <sp><speaker>ΠΛΟΥΤΩΝ</speaker>
 <p>Ἐπεὶ Φερσεφόνῃ συνδοκεῖ, ἀναγαγὼν τοῦτον αὖθις ποίησον νυμφίον· σὺ δὲ μέμνησο μίαν λαβὼν ἡμέραν.</p></sp> </div> </div> 
 
-<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3" n="29"> <milestone unit="altbook" n="24"/> <head>ΔΙΟΓΕΝΟΥΣ ΚΑΙ ΜΑΥΣΩΛΟΥ</head> 
+<div type="textpart" subtype="book" n="29"> <milestone unit="altbook" n="24"/> <head>ΔΙΟΓΕΝΟΥΣ ΚΑΙ ΜΑΥΣΩΛΟΥ</head> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:29" n="1"> 
+<div type="textpart" subtype="section" n="1"> 
 <sp><speaker>ΔΙΟΓΕΝΗΣ</speaker>
 <p>Ὠ Κάρ, ἐπὶ τίνι μέγα φρονεῖς καὶ πάντων ἡμῶν προτιμᾶσθαι ἀξιοῖς;</p></sp> 
 <sp><speaker>ΜΑΥΣΩΛΟΣ</speaker>
 <p>Καὶ ἐπὶ τῇ βασιλείᾳ μέν, ὦ Σινωπεῦ, ὃς ἐβασίλευσα Καρίας μὲν ἁπάσης, ἦρξα δὲ καὶ Λυδῶν ἐνίων καὶ νήσους δέ τινας ὑπηγαγόμην καὶ ἄχρι Μιλήτου ἐπέβην τὰ πολλὰ τῆς Ἰωνίας καταστρεφόμενος· καὶ καλὸς ἦν καὶ μέγας καὶ ἐν πολέμοις καρτερός·<milestone unit="altpage" n="430"/>τὸ <pb n="v.7.p.168"/> δὲ μέγιστον, ὅτι ἐν Ἁλικαρνασσῷ μνῆμα παμμέγεθες ἔχω ἐπικείμενον, ἡλίκον οὐκ ἄλλος νεκρός, ἀλλ’ οὐδὲ οὕτως ἐς κάλλος ἐξησκημένον, ἵππων καὶ ἀνδρῶν ἐς τὸ ἀκριβέστατον εἰκασμένων λίθου τοῦ καλλίστου, οἷον οὐδὲ νεὼν εὕροι τις ἂν ῥᾳδίως. οὐ δοκῶ σοι δικαίως ἐπὶ τούτοις μέγα φρονεῖν;</p></sp> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:29" n="2"> 
+<div type="textpart" subtype="section" n="2"> 
 <sp><speaker>ΔΙΟΓΕΝΗΣ</speaker>
 <p>Ἐπὶ τῇ βασιλείᾳ φῄς καὶ τῷ κάλλει καὶ τῷ βάρει τοῦ τάφου;</p></sp> 
 <sp><speaker>ΜΑΥΣΩΛΟΣ</speaker>
@@ -1334,15 +1324,15 @@
 <sp><speaker>ΔΙΟΓΕΝΗΣ</speaker>
 <p>Ἀλλ', ὦ καλὲ Μαύσωλε, οὔτε ἡ ἰσχὺς ἔτι σοι ἐκείνη οὔτε ἡ μορφὴ πάρεστιν· εἰ γοῦν τινα ἑλοίμεθα δικαστὴν εὐμορφίας πέρι, οὐκ ἔχω εἰπεῖν, τίνος ἕνεκα τὸ σὸν κρανίον προτιμηθείη ἂν τοῦ ἐμοῦ· φαλακρὰ γὰρ ἄμφω καὶ γυμνά, καὶ τοὺς ὀδόντας ὁμοίως προφαίνομεν καὶ τοὺς ὀφθαλμοὺς ἀφῃρήμεθα καὶ τὰς ῥῖνας ἀποσεσιμώμεθα. ὁ δὲ τάφος καὶ οἱ πολυτελεῖς ἐκεῖνοι λίθοι Ἁλικαρνασσεῦσι μὲν ἴσως εἶεν ἐπιδείκνυσθαι καὶ φιλοτιμεῖσθαι πρὸς τοὺς ξένους, ὡς δή τι μέγα οἰκοδόμημα αὐτοῖς ἐστιν· σὺ δέ, ὦ βέλτιστε, οὐχ ὁρῶ ὅ τι ἀπολαύεις αὐτοῦ, πλὴν εἰ μὴ τοῦτο φῄς, ὅτι μᾶλλον ἡμῶν ἀχθοφορεῖς ὑπὸ τηλικούτοις λίθοις πιεζόμενος.</p></sp> <milestone unit="altpage" n="431"/> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:29" n="3"> 
+<div type="textpart" subtype="section" n="3"> 
 <sp><speaker>ΜΑΥΣΩΛΟΣ</speaker>
 <p>Ἀνόνητα οὖν μοι ἐκεῖνα πάντα καὶ ἰσότιμος ἔσται Μαύσωλος καὶ Διογένης;</p></sp> <pb n="v.7.p.170"/> 
 <sp><speaker>ΔΙΟΓΕΝΗΣ</speaker>
 <p>Οὐκ ἰσότιμος, ὦ γενναιότατε, οὐ γὰρ· Μαύσωλος μὲν γὰρ οἰμώξεται μεμνημένος τῶν ὑπὲρ γῆς, ἐν οἷς εὐδαιμονεῖν ᾤετο, Διογένης δὲ καταγελάσεται αὐτοῦ. καὶ τάφον ὁ μὲν ἐν Ἁλικαρνασσῷ ἐρεῖ ἑαυτοῦ ὑπὸ Ἀρτεμισίας τῆς γυναικὸς καὶ ἀδελφῆς κατεσκευασμένον, ὁ Διογένης δὲ τοῦ μὲν σώματος εἰ καί τινα τάφον ἔχει οὐκ οἶδεν· οὐδὲ γὰρ ἔμελεν αὐτῷ τούτου· λόγον δὲ τοῖς ἀρίστοις περὶ τούτου καταλέλοιπεν ἀνδρὸς βίον βεβιωκὼς ὑψηλότερον, ὦ Καρῶν ἀνδραποδωδέστατε, τοῦ σοῦ μνήματος καὶ ἐν βεβαιοτέρῳ χωρίῳ κατεσκευασμένον.</p></sp> </div> </div> 
 
-<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3" n="30"> <milestone unit="altbook" n="25"/> <head>ΝΙΡΕΩΣ ΚΑΙ ΘΕΡΣΙΤΟΥ ΚΑΙ ΜΕΝΙΠΠΟΥ</head> 
+<div type="textpart" subtype="book" n="30"> <milestone unit="altbook" n="25"/> <head>ΝΙΡΕΩΣ ΚΑΙ ΘΕΡΣΙΤΟΥ ΚΑΙ ΜΕΝΙΠΠΟΥ</head> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:30" n="1"> 
+<div type="textpart" subtype="section" n="1"> 
 <sp><speaker>ΝΙΡΕΥΣ</speaker>
 <p>Ἰδοὺ δή, Μένιππος οὑτοσὶ δικάσει, πότερος εὐμορφότερός ἐστιν.<milestone unit="altpage" n="432"/>εἰπέ, ὦ Μένιππε, οὐ καλλίων σοι δοκῶ;</p></sp> 
 <sp><speaker>ΜΕΝΙΠΠΟΣ</speaker>
@@ -1356,7 +1346,7 @@
 <sp><speaker>ΝΙΡΕΥΣ</speaker>
 <p>Ἐμέ γε τὸν Ἀγλαΐας καὶ Χάροπος, “ὃς κάλλιστος ἀνὴρ ὑπὸ Ἴλιον ἦλθον.”</p></sp> <milestone unit="altpage" n="433"/> </div> 
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg066.perseus-grc3:30" n="2"> 
+<div type="textpart" subtype="section" n="2"> 
 <sp><speaker>ΜΕΝΙΠΠΟΣ</speaker>
 <p>Ἀλλ' οὐχὶ καὶ ὑπὸ γῆν, ὡς οἶμαι, κάλλιστος ἦλθες, ἀλλὰ τὰ μὲν ὀστᾶ ὅμοια, τὸ δὲ κρανίον ταύτῃ μόνον ἄρα διακρίνοιτο ἀπὸ τοῦ Θερσίτου κρανίου, ὅτι εὔθρυπτον τὸ σόν· ἀλαπαδνὸν γὰρ αὐτὸ καὶ οὐκ ἀνδρῶδες ἔχεις.</p></sp> 
 <sp><speaker>ΝΙΡΕΥΣ</speaker>

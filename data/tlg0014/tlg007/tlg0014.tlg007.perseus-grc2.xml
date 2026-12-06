@@ -49,25 +49,13 @@
 	</fileDesc>
 
 		<encodingDesc>
-			<refsDecl n="CTS">
-				<cRefPattern n="section"
-					matchPattern="(\w+)"
-					replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
-					<p>This pointer pattern extracts section</p>
-				</cRefPattern>
-			</refsDecl>
 			
-			<refsDecl>
-				<refState unit="section"/>
-			</refsDecl>
 			<editorialDecl>
 				<quotation marks="none"/>
 			</editorialDecl>
-				<refsDecl xml:id="CTS">
-		  <citeStructure match="/TEI/text/body" use="@xml:base">
-		    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
-		  </citeStructure>
-		</refsDecl>
+				<refsDecl n="default" default="true">
+				  <citeStructure match="/TEI/text/body/div/div" use="@n" unit="section" />
+				</refsDecl>
 </encodingDesc>
 		<profileDesc>
 			<langUsage>
@@ -87,7 +75,7 @@
 
 	</teiHeader>
 	<text xml:lang="grc">
-		<body xml:base="urn:cts:greekLit:tlg0014.tlg007.perseus-grc2">
+		<body>
 			<div n="urn:cts:greekLit:tlg0014.tlg007.perseus-grc2" type="edition" xml:lang="grc">
 				<div type="textpart" subtype="section" n="1"><p rend="indent">ὦ ἄνδρες Ἀθηναῖοι, οὐκ ἔστιν ὅπως αἱ αἰτίαι, ἃς Φίλιππος αἰτιᾶται τοὺς ὑπὲρ τῶν δικαίων πρὸς ὑμᾶς λέγοντας, κωλύσουσι συμβούλους ἡμᾶς γίγνεσθαι ὑπὲρ τῶν ὑμῖν συμφερόντων· δεινὸν γὰρ ἂν εἴη, εἰ τὴν ἐπὶ τοῦ βήματος παρρησίαν αἱ παρʼ ἐκείνου πεμπόμεναι ἐπιστολαὶ ἀνέλοιεν. ἐγὼ δʼ ὑμῖν, ὦ ἄνδρες Ἀθηναῖοι, βούλομαι πρῶτον μὲν περὶ ὧν Φίλιππος ἐπέσταλκε, περὶ τούτων διεξελθεῖν· ὕστερον δέ, περὶ ὧν οἱ πρέσβεις λέγουσι, καὶ ἡμεῖς λέξομεν.</p></div>  
 				<div type="textpart" subtype="section" n="2"><p rend="indent">Φίλιππος γὰρ ἄρχεται μὲν περὶ Ἁλοννήσου λέγων ὡς ὑμῖν δίδωσιν ἑαυτοῦ οὖσαν, ὑμᾶς δὲ οὔ φησι δικαίως αὐτὸν ἀπαιτεῖν· οὐ γὰρ ὑμετέραν οὖσαν οὔτε λαβεῖν οὔτε νῦν ἔχειν. ἔλεγε δὲ καὶ πρὸς ἡμᾶς τοιούτους λόγους, ὅτε πρὸς αὐτὸν ἐπρεσβεύσαμεν, ὡς λῃστὰς ἀφελόμενος ταύτην τὴν νῆσον κτήσαιτο, καὶ προσήκειν αὐτὴν ἑαυτοῦ εἶναι.</p></div>  

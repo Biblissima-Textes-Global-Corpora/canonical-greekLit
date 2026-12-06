@@ -47,24 +47,12 @@
 			</sourceDesc>
 		</fileDesc>
 		<encodingDesc>
-			<refsDecl n="CTS">
-				<cRefPattern n="section"
-					matchPattern="(\w+)"
-					replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
-					<p>This pointer pattern extracts section</p>
-				</cRefPattern>
-			</refsDecl>
-			<refsDecl>
-				<refState unit="section"/>
-			</refsDecl>
 			<editorialDecl>
 				<quotation marks="none"/>
 			</editorialDecl>
-				<refsDecl xml:id="CTS">
-		  <citeStructure match="/TEI/text/body" use="@xml:base">
-		    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
-		  </citeStructure>
-		</refsDecl>
+				<refsDecl n="default" default="true">
+				  <citeStructure match="/TEI/text/body/div/div" use="@n" unit="section" />
+				</refsDecl>
 </encodingDesc>
 		<profileDesc>
 			<langUsage>
@@ -81,7 +69,7 @@
 	</teiHeader>
 	
 	<text xml:lang="grc">
-		<body xml:base="urn:cts:greekLit:tlg0014.tlg044.perseus-grc2">
+		<body>
 			<div n="urn:cts:greekLit:tlg0014.tlg044.perseus-grc2" type="edition" xml:lang="grc">
 <div type="textpart" subtype="section" n="1"><p rend="indent">αἴτιος μέν ἐστι Λεωχάρης οὑτοσί, ὦ ἄνδρες δικασταί, τοῦ καὶ αὐτὸς κρίνεσθαι καὶ ἐμὲ νεώτερον ὄντα λέγειν ἐν ὑμῖν, ἀξιῶν κληρονομεῖν ὧν οὐ προσῆκεν αὐτῷ, καὶ ὑπὲρ τούτων ψευδῆ διαμαρτυρίαν πρὸς τῷ ἄρχοντι ποιησάμενος. </p> </div> 
 <div type="textpart" subtype="section" n="2"><p>ἡμῖν μὲν γὰρ ἀναγκαῖον ἦν, τοῦ νόμου τὰς ἀγχιστείας τοῖς ἐγγυτάτω γένους ἀποδιδόντος, οὖσιν οἰκείοις Ἀρχιάδου τοῦ ἐξ ἀρχῆς καταλιπόντος τὸν κλῆρον, μήτε τὸν οἶκον ἐξερημωθέντα τὸν ἐκείνου περιιδεῖν μήτε τῆς οὐσίας ἑτέρους κληρονομήσαντας, οἷς οὐδʼ ὁτιοῦν προσήκει· οὑτοσὶ δὲ οὔτε γόνῳ τοῦ τετελευτηκότος υἱὸς ὢν οὔτʼ εἰσποιηθεὶς κατὰ τοὺς νόμους, ὡς ἐγὼ δείξω, διαμεμαρτύρηκεν οὕτως τὰ ψευδῆ προπετῶς, ἀφαιρούμενος ἡμῶν τὴν κληρονομίαν. </p> </div> 

@@ -52,19 +52,9 @@
     </fileDesc>
 
     <encodingDesc>
-      <refsDecl n="CTS">
-      <cRefPattern n="section" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
-          <p>This pointer pattern extracts section.</p>
-        </cRefPattern>
-      </refsDecl>
-      <refsDecl>
-        <refState n="chunk context" unit="section"/>
-      </refsDecl>
-        <refsDecl xml:id="CTS">
-      <citeStructure match="/TEI/text/body" use="@xml:base">
-        <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
-      </citeStructure>
-    </refsDecl>
+        <refsDecl n="default" default="true">
+          <citeStructure match="/TEI/text/body/div/div" use="@n" unit="section" />
+        </refsDecl>
 </encodingDesc>
     
     <profileDesc>
@@ -122,7 +112,7 @@
   </teiHeader>
   
   <text xml:lang="grc">
-    <body xml:base="urn:cts:greekLit:tlg0010.tlg007.perseus-grc2">
+    <body>
       <div n="urn:cts:greekLit:tlg0010.tlg007.perseus-grc2" type="edition" xml:lang="grc">
       <div subtype="section" type="textpart" n="1">
         <p> ἐν πολλοῖς μέν, ὦ Δημόνικε, πολὺ διεστώσας εὑρήσομεν τάς τε τῶν σπουδαίων γνώμας καὶ τὰς

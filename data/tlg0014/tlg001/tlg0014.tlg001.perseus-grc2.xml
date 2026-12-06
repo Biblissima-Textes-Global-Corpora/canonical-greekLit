@@ -48,24 +48,12 @@
 		</fileDesc>
 
 		<encodingDesc>
-			<refsDecl n="CTS">
-				<cRefPattern n="section"
-					matchPattern="(\w+)"
-					replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
-					<p>This pointer pattern extracts section</p>
-				</cRefPattern>
-			</refsDecl>
-			<refsDecl>
-				<refState unit="section"/>
-			</refsDecl>
 			<editorialDecl>
 				<quotation marks="none"/>
 			</editorialDecl>
-				<refsDecl xml:id="CTS">
-		  <citeStructure match="/TEI/text/body" use="@xml:base">
-		    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
-		  </citeStructure>
-		</refsDecl>
+				<refsDecl n="default" default="true">
+				  <citeStructure match="/TEI/text/body/div/div" use="@n" unit="section" />
+				</refsDecl>
 </encodingDesc>
 		<profileDesc>
 			<langUsage>
@@ -85,7 +73,7 @@
 
 	</teiHeader>
 	<text xml:lang="grc">
-		<body xml:base="urn:cts:greekLit:tlg0014.tlg001.perseus-grc2">
+		<body>
 			<div n="urn:cts:greekLit:tlg0014.tlg001.perseus-grc2" type="edition" xml:lang="grc"> 
 <div type="textpart" subtype="section" n="1"><p rend="indent">ἀντὶ πολλῶν ἄν, ὦ ἄνδρες Ἀθηναῖοι, χρημάτων ὑμᾶς ἑλέσθαι νομίζω, εἰ φανερὸν γένοιτο τὸ μέλλον συνοίσειν τῇ πόλει περὶ ὧν νυνὶ σκοπεῖτε. ὅτε τοίνυν τοῦθʼ οὕτως ἔχει, προσήκει προθύμως ἐθέλειν ἀκούειν τῶν βουλομένων συμβουλεύειν· οὐ γὰρ μόνον εἴ τι χρήσιμον ἐσκεμμένος ἥκει τις, τοῦτʼ ἂν ἀκούσαντες λάβοιτε, ἀλλὰ καὶ τῆς ὑμετέρας τύχης ὑπολαμβάνω πολλὰ τῶν δεόντων ἐκ τοῦ παραχρῆμʼ ἐνίοις ἂν ἐπελθεῖν εἰπεῖν, ὥστʼ ἐξ ἁπάντων ῥᾳδίαν τὴν τοῦ συμφέροντος ὑμῖν αἵρεσιν γενέσθαι.</p></div>
 				<div type="textpart" subtype="section" n="2"><p rend="indent">ὁ μὲν οὖν παρὼν καιρός, ὦ ἄνδρες Ἀθηναῖοι, μόνον οὐχὶ λέγει φωνὴν ἀφιεὶς ὅτι τῶν πραγμάτων ὑμῖν ἐκείνων αὐτοῖς ἀντιληπτέον ἐστίν, εἴπερ ὑπὲρ σωτηρίας αὐτῶν φροντίζετε· ἡμεῖς δʼ οὐκ οἶδʼ ὅντινά μοι δοκοῦμεν ἔχειν τρόπον πρὸς αὐτά. ἔστι δὴ τά γʼ ἐμοὶ δοκοῦντα, ψηφίσασθαι μὲν ἤδη τὴν βοήθειαν, καὶ παρασκευάσασθαι τὴν ταχίστην ὅπως ἐνθένδε βοηθήσετε (καὶ μὴ πάθητε ταὐτὸν ὅπερ καὶ πρότερον), πρεσβείαν δὲ πέμπειν, ἥτις ταῦτʼ ἐρεῖ καὶ παρέσται τοῖς πράγμασιν·</p></div>

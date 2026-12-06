@@ -16,17 +16,9 @@
             </sourceDesc>
         </fileDesc>
         <encodingDesc>
-            <refsDecl n="CTS">
-                <cRefPattern matchPattern="(\w+)" n="book" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"/>
-            </refsDecl>
-            <refsDecl>
-                <refState unit="section"/>
-            </refsDecl>
-                <refsDecl xml:id="CTS">
-          <citeStructure match="/TEI/text/body" use="@xml:base">
-            <citeStructure unit="work" delim=":" match="div[@type='edition']/div[@subtype='work']" use="@n"/>
-          </citeStructure>
-        </refsDecl>
+                <refsDecl n="default" default="true">
+                  <citeStructure match="/TEI/text/body/div/div" use="@n" unit="book" />
+                </refsDecl>
 </encodingDesc>
         <profileDesc>
             <langUsage>
@@ -38,7 +30,7 @@
     </revisionDesc>
 </teiHeader>
     <text xml:lang="grc">
-        <body xml:base="urn:cts:greekLit:tlg4036.tlg023.cypria-grc1">
+        <body>
             <div n="urn:cts:greekLit:tlg4036.tlg023.cypria-grc1" type="edition" xml:lang="grc">
                 <div type="textpart" subtype="work" n="1">
                     <head>Τοῦ αὐτοῦ περὶ τῶν <title>Κυπρίων</title> λεγομένων ποιημάτων ⁑</head>    

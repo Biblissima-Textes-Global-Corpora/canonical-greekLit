@@ -45,34 +45,16 @@
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
-         <refsDecl n="CTS">
-            <cRefPattern n="Entry"
-                         matchPattern="(\\w+)"
-                         replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n=\'$1\']/tei:div[@n=\'$2\'])">
-               <p>This pointer pattern extracts Entry</p>
-            </cRefPattern>
-           <cRefPattern n="Letter"
-             matchPattern="(\\w+)"
-             replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n=\'$1\'])">
-             <p>This pointer pattern extracts Letter of the alaphabet</p>
-           </cRefPattern>
-         </refsDecl>
          <editorialDecl>
             <correction status="high" method="silent">
                <p>optical character recognition</p>
             </correction>
          </editorialDecl>
-         <refsDecl>
-            <refState unit="letter" delim="."/>
-            <refState unit="entry"/>
-         </refsDecl>
-            <refsDecl xml:id="CTS">
-        <citeStructure match="/TEI/text/body" use="@xml:base">
-          <citeStructure unit="letter" delim=":" match="div[@type='edition']/div[@subtype='letter']" use="@n">
+            <refsDecl n="default" default="true">
+<citeStructure unit="letter" match="/TEI/text/body/div[@type='edition']/div[@subtype='letter']" use="@n">
             <citeStructure unit="entry" delim="." match="div[@subtype='entry']" use="@n"/>
           </citeStructure>
-        </citeStructure>
-      </refsDecl>
+            </refsDecl>
 </encodingDesc>
       <profileDesc>
          <langUsage default="false">
@@ -89,7 +71,7 @@
      </revisionDesc>
    </teiHeader>
    <text xml:lang="grc">
-      <body xml:base="urn:cts:greekLit:tlg1389.tlg001.perseus-grc2">
+      <body>
         <div n="urn:cts:greekLit:tlg1389.tlg001.perseus-grc2" type="edition" xml:lang="grc">
          <div type="textpart"
               subtype="letter"

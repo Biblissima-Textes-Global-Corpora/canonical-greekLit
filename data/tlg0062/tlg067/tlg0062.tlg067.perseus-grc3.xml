@@ -60,19 +60,9 @@
 <p>optical character recognition</p>
 </correction>
 </editorialDecl>
-<refsDecl n="CTS">
-    <cRefPattern n="section" matchPattern="(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
-        <p>This pointer pattern extracts book and section.</p>
-    </cRefPattern>
-    <cRefPattern n="book" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
-        <p>This pointer pattern extracts book.</p>
-    </cRefPattern>
-</refsDecl>
-<refsDecl xml:id="CTS">
-  <citeStructure match="/TEI/text/body" use="@xml:base">
-    <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
-      <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
-    </citeStructure>
+<refsDecl n="default" default="true">
+  <citeStructure match="/TEI/text/body/div/div" use="@n" unit="book">
+    <citeStructure match="./div" use="@n" unit="section" delim="." />
   </citeStructure>
 </refsDecl>
 </encodingDesc>
@@ -87,14 +77,14 @@
 </teiHeader>
 
 <text xml:lang="grc">
-<body xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3">
+<body>
 <div n="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3" type="edition" xml:lang="grc">
 <pb n="v.7.p.178"/>
 <head>ΕΝΑΛΙΟΙ ΔΙΑΛΟΓΟΙ</head>
-<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3" n="1">
+<div type="textpart" subtype="book" n="1">
 
 <head>ΔΩΡΙΔΟΣ ΚΑΙ ΓΑΛΑΤΕΙΑΣ</head>
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3:1" n="1">
+<div type="textpart" subtype="section" n="1">
 <sp><speaker>ΔΩΡΙΣ</speaker><p>Καλὸν ἐραστήν, ὦ Γαλάτεια, τὸν Σικελὸν
 τοῦτον ποιμένα φασὶν ἐπιμεμηνέναι σοί.</p></sp>
 
@@ -117,7 +107,7 @@
 <pb n="v.7.p.180"/>
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3:1" n="2">
+<div type="textpart" subtype="section" n="2">
 <milestone unit="altchap" n="289"/>
 <sp><speaker>ΓΑΛΑΤΕΙΑ</speaker><p>Οὐκ ἐρώμενον, ἀλλὰ τὸ πάνυ ὀνειδιστικὸν
 τοῦτο οὐ φέρω ὑμῶν, καί μοι δοκεῖτε ὑπὸ φθόνου
@@ -138,7 +128,7 @@
 οἶμαι, ὅτι συνήθης ἐστὶ τυρῷ καὶ γάλακτι· πάντα
 οὖν τὰ ὅμοια τούτοις ἡγεῖται καλά.</p></sp></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3:1" n="3">
+<div type="textpart" subtype="section" n="3">
  <sp rend="merge"><speaker>ΔΩΡΙΣ</speaker><p>ἐπεὶ τά γε
 ἄλλα ὁπόταν ἐθελήσῃς μαθεῖν, οἵα τυγχάνεις οὖσα
 <milestone unit="altpage" n="290"/>τὴν ὄψιν, ἀπὸ πέτρας τινός, εἴ ποτε γαλήνη εἴη,
@@ -155,7 +145,7 @@
 <pb n="v.7.p.182"/>
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3:1" n="4">
+<div type="textpart" subtype="section" n="4">
 <sp><speaker>ΔΩΡΙΣ</speaker><p>Σιώπα, ὦ Γαλάτεια· ἠκούσαμεν αὐτοῦ ᾄδοντος
 ὁπότε ἐκώμασε πρῴην ἐπὶ σέ· Ἀφροδίτη φίλη, ὄνον
 ἄν τις ὀγκᾶσθαι ἔδοξεν. καὶ αὐτὴ δὲ ἡ πηκτὶς οἵα;
@@ -172,7 +162,7 @@
 εἰ φανείη μιμουμένη τραχεῖαν ᾠδὴν καὶ καταγέλαστον.
 </p></sp></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3:1" n="5">
+<div type="textpart" subtype="section" n="5">
  <sp rend="merge"><speaker>ΔΩΡΙΣ</speaker>
 <p><milestone unit="altpage" n="291"/> ἔφερεν δὲ ὁ ἐπέραστος ἐν ταῖς
 ἀγκάλαις ἀθυρμάτιον
@@ -202,10 +192,10 @@
 </div>
 </div>
 
-<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3" n="2">
+<div type="textpart" subtype="book" n="2">
 
 <head>ΚΥΚΛΩΠΟΣ ΚΑΙ ΠΟΣΕΙΔΩΝΟΣ</head>
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3:2" n="1">
+<div type="textpart" subtype="section" n="1">
 <sp><speaker>ΚΥΚΛΩΨ</speaker><p>Ὦ πάτερ, οἷα πέπονθα ὑπὸ τοῦ καταράτου
 ξένου, ὃς μεθύσας ἐξετύφλωσέ με κοιμωμένῳ ἐπιχειρήσας.</p></sp>
 
@@ -222,7 +212,7 @@
 
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3:2" n="2">
+<div type="textpart" subtype="section" n="2">
 <sp><speaker>ΚΥΚΛΩΨ</speaker><p>Κατέλαβον αὐτοὺς ἐν τῷ ἄντρῳ ἀπὸ τῆς νομῆς
 ἀναστρέψας πολλούς τινας, ἐπιβουλεύοντας δῆλον ὅτι
 τοῖς ποιμνίοις· ἐπεὶ γὰρ ἐπέθηκα τῇ θύρᾳ τὸ
@@ -255,7 +245,7 @@
 
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3:2" n="3">
+<div type="textpart" subtype="section" n="3">
 <sp><speaker>ΠΟΣΕΙΔΩΝ</speaker><p>Ὡς βαθὺν ἐκοιμήθης, ὦ τέκνον, ὃς οὐκ
 ἐξέθορες μεταξὺ τυφλούμενος. ὁ δ’ οὖν Ὀδυσσεὺς
 πῶς διέφυγεν; οὐ γὰρ ἂν εὖ οἶδ’ ὅτι ἠδυνήθη
@@ -268,7 +258,7 @@
 αὐτὸν ὑπὲρ ἐμοῦ.</p></sp>
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3:2" n="4">
+<div type="textpart" subtype="section" n="4">
 <sp><speaker>ΠΟΣΕΙΔΩΝ</speaker><p>Μανθάνω· ὑπ' ἐκείνοις ἔλαθον ὑπεξελθόντες· σὲ δὲ
 τοὺς ἄλλους Κύκλωπας ἔδει ἐπιβοήσασθαι ἐπ' αὐτόν.</p></sp>
 
@@ -296,10 +286,10 @@
 </div>
 </div>
 
-<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3" n="3">
+<div type="textpart" subtype="book" n="3">
 
 <head><milestone unit="altpage" n="295"/> ΠΟΣΕΙΔΩΝΟΣ ΚΑΙ ΑΛΦΕΙΟΥ</head>
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3:3" n="1">
+<div type="textpart" subtype="section" n="1">
 <sp><speaker>ΠΟΣΕΙΔΩΝ</speaker><p>Τί τοῦτο, ὦ Ἀλφειέ; μόνος τῶν ἄλλων ἐμπεσὼν
 ἐς τὸ πέλαγος οὔτε ἀναμίγνυσαι τῇ ἅλμῃ, ὡς
 νόμος
@@ -331,7 +321,7 @@
 
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3:3" n="2">
+<div type="textpart" subtype="section" n="2">
 <sp><speaker>ΠΟΣΕΙΔΩΝ</speaker><p>Οἶδα οὐκ ἄμορφον, ὦ Ἀλφειέ, τὴν Ἀρέθουσαν,
 ἀλλὰ διαυγής ἐστι καὶ διὰ καθαροῦ
 ἀναβλύζει καὶ τὸ ὕδωρ ἐπιπρέπει ταῖς ψηφῖσιν
@@ -361,10 +351,10 @@
 </div>
 </div>
 
-<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3" n="4">
+<div type="textpart" subtype="book" n="4">
 
 <head><milestone unit="altpage" n="298"/> ΜΕΝΕΛΑΟΥ ΚΑΙ ΠΡΩΤΕΩΣ</head>
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3:4" n="1">
+<div type="textpart" subtype="section" n="1">
 <sp><speaker>ΜΕΝΕΛΑΟΣ</speaker><p>Ἀλλὰ ὕδωρ μέν σε γενέσθαι, ὦ Πρωτεῦ, οὐκ
 ἀπίθανον, ἐνάλιόν γε ὄντα, καὶ δένδρον, ἔτι φορητόν,
 καὶ εἰς λέοντα δὲ εἰ ἀλλαγείης, ὅμως οὐδὲ τοῦτο
@@ -379,7 +369,7 @@
 αὐτὸς οὐδὲν τοιοῦτο γιγνόμενος.</p></sp>
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3:4" n="2">
+<div type="textpart" subtype="section" n="2">
 
 <milestone unit="altchap" n="299"/>
 <sp><speaker>ΠΡΩΤΕΥΣ</speaker><p>Καὶ τίς ἂν ἡ ἀπάτη ἐπὶ τῶν οὕτως ἐναργῶν
@@ -404,7 +394,7 @@
 
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3:4" n="3">
+<div type="textpart" subtype="section" n="3">
 <sp><speaker>ΠΡΩΤΕΥΣ</speaker><p>Ὁποίᾳ ἂν πέτρᾳ προσελθὼν ἁρμόσῃ τὰς
 κοτύλας
 <note xml:lang="mul" n="7.194.2">κοτύλας γ: σκυτάλας β.</note>
@@ -435,11 +425,11 @@
 </div>
 </div>
 
-<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3" n="5">
+<div type="textpart" subtype="book" n="5">
 <milestone unit="altchap" n="8"/>
 
 <head>ΠΟΣΕΙΔΩΝΟΣ ΚΑΙ ΔΕΛΦΙΝΩΝ</head>
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3:5" n="1">
+<div type="textpart" subtype="section" n="1">
 <sp><speaker>ΠΟΣΕΙΔΩΝ</speaker><p>Εὖ γε, ὦ Δελφῖνες, ὅτι ἀεὶ φιλάνθρωποί ἐστε,
 καὶ πάλαι μὲν τὸ τῆς Ἰνοῦς παιδίον ἐπὶ τὸν Ἰσθμὸν
 ἐκομίσατε ὑποδεξάμενοι ἀπὸ τῶν Σκειρωνίδων μετὰ
@@ -461,7 +451,7 @@
 
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3:5" n="2">
+<div type="textpart" subtype="section" n="2">
 <sp><speaker>ΔΕΛΦΙΝΕΣ</speaker><p>Ὁ Περίανδρος, οἶμαι, ἔχαιρεν αὐτῷ καὶ πολλάκις
 μετεπέμπετο αὐτὸν
 <note xml:lang="mul" n="7.196.2">πολλάκις μετεπέμπετο αὐτὸν β: πολλὰ ἐδωρήσατο πολλάκις γ.</note>
@@ -496,11 +486,11 @@
 </div>
 </div>
 
-<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3" n="6">
+<div type="textpart" subtype="book" n="6">
 <milestone unit="altchap" n="9"/>
 
 <head><milestone unit="altpage" n="310"/> ΠΟΣΕΙΔΩΝΟΣ ΚΑΙ ΝΗΡΕΙΔΩΝ</head>
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3:6" n="1">
+<div type="textpart" subtype="section" n="1">
 <sp><speaker>ΠΟΣΕΙΔΩΝ</speaker><p>Τὸ μὲν στενὸν τοῦτο, ἔνθα ἡ παῖς κατηνέχθη,
  Ἑλλήσποντος ἀπ' αὐτῆς καλείσθω· <milestone unit="altpage" n="311"/> τὸν δὲ
 νεκρὸν ὑμεῖς, ὦ Νηρεΐδες, παραλαβοῦσαι τῇ Τρῳάδι
@@ -526,7 +516,7 @@
 
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3:6" n="2">
+<div type="textpart" subtype="section" n="2">
 <sp><speaker>ΑΜΦΙΤΡΙΤΗ</speaker><p>Οὐκ ἐχρῆν οὕτω πονηρὰν οὖσαν.</p></sp>
 
 <sp><speaker>ΠΟΣΕΙΔΩΝ</speaker><p>Ἀλλὰ τῷ Διονύσῳ ἀχαριστεῖν,
@@ -561,11 +551,11 @@
 </div>
 </div>
 
-<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3" n="7">
+<div type="textpart" subtype="book" n="7">
 <milestone unit="altchap" n="5"/>
 
 <head>ΠΑΝΟΠΗΣ ΚΑΙ ΓΑΛΗΝΗΣ</head>
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3:7" n="1">
+<div type="textpart" subtype="section" n="1">
 <sp><speaker>ΠΑΝΟΠΗ</speaker><p>Εἶδες, ὦ Γαλήνη, χθὲς οἷα ἐποίησεν ἡ Ἔρις
 παρὰ τὸ δεῖπνον ἐν Θετταλίᾳ, διότι μὴ καὶ αὐτὴ
 ἐκλήθη εἰς τὸ συμπόσιον;</p></sp>
@@ -586,7 +576,7 @@
 τὸν νοῦν—ἐνέβαλεν ἐς τὸ συμπόσιον μῆλόν τι
 πάγκαλον, χρυσοῦν ὅλον, ὦ Γαλήνη· ἐπεγέγραπτο δὲ “ἡ καλὴ λαβέτω.” κυλινδούμενον δὲ τοῦτο ὥσπερ ἐξεπίτηδες ἧκεν ἔνθα Ἥρα τε καὶ Ἀφροδίτη <pb n="v.7.p.204"/> καὶ Ἀθηνᾶ κατεκλίνοντο.</p></sp></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3:7" n="2">
+<div type="textpart" subtype="section" n="2">
  <sp rend="merge"><speaker>ΠΑΝΟΠΗ</speaker><p>κἀπειδὴ ὁ Ἑρμῆς
 ἀνελόμενος ἐπελέξατο τὰ γεγραμμένα, αἱ μὲν
 Νηρεΐδες ἡμεῖς ἐσιωπήσαμεν. τί γὰρ ἔδει ποιεῖν
@@ -615,11 +605,11 @@
 </div>
 </div>
 
-<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3" n="8">
+<div type="textpart" subtype="book" n="8">
 <milestone unit="altchap" n="6"/>
 
 <head><milestone unit="altpage" n="302"/> ΤΡΙΤΩΝΟΣ ΚΑΙ ΠΟΣΕΙΔΩΝΟΣ</head>
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3:8" n="1">
+<div type="textpart" subtype="section" n="1">
 <sp><speaker>ΤΡΙΤΩΝ</speaker><p>Ἐπὶ τὴν Λέρναν, ὦ Πόσειδον, παραγίνεται
 καθ' ἑκάστην ἡμέραν ὑδρευσομένη παρθένος, πάγκαλόν
 τι χρῆμα· οὐκ οἶδα ἔγωγε καλλίω παῖδα ἰδών.</p></sp>
@@ -638,7 +628,7 @@
 
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3:8" n="2">
+<div type="textpart" subtype="section" n="2">
 <sp><speaker>ΠΟΣΕΙΔΩΝ</speaker><p>Μόνη δὲ παραγίνεται μακρὰν οὕτω τὴν ὁδὸν ἐξ
 Ἄργους εἰς Λέρναν;</p></sp>
 
@@ -676,7 +666,7 @@
 
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3:8" n="3">
+<div type="textpart" subtype="section" n="3">
 <sp><speaker>ΠΟΣΕΙΔΩΝ</speaker><p>Καλή, ὦ Τρίτων, καὶ ὡραία παρθένος· ἀλλὰ
 συλληπτέα ἡμῖν ἐστιν.</p></sp>
 
@@ -710,11 +700,11 @@
 </div>
 </div>
 
-<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3" n="9">
+<div type="textpart" subtype="book" n="9">
 <milestone unit="altchap" n="10"/>
 
 <head>ΙΡΙΔΟΣ ΚΑΙ ΠΟΣΕΙΔΩΝΟΣ</head>
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3:9" n="1">
+<div type="textpart" subtype="section" n="1">
 <sp><speaker>ΙΡΙΣ</speaker><p>Τὴν νῆσον τὴν πλανωμένην, ὦ Πόσειδον, ἣν
 ἀποσπασθεῖσαν τῆς Σικελίας ὕφαλον ἔτι νήχεσθαι
 <note xml:lang="mul" n="7.210.1">ἔτι νήχεσθαι Hemsterhuys: ἐπινήχεσθαι codd..</note>
@@ -745,7 +735,7 @@
 
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3:9" n="2">
+<div type="textpart" subtype="section" n="2">
 <sp><speaker>ΠΟΣΕΙΔΩΝ</speaker><p>Συνίημι. στῆθι, ὦ νῆσε, καὶ ἀνάδυθι αὖθις ἐκ
 τοῦ βυθοῦ καὶ μηκέτι ὐποφέρου, ἀλλὰ βεβαίως μένε
 καὶ ὑπόδεξαι, ὦ εὐδαιμονεσάτη, τοῦ ἀδελφοῦ τα
@@ -764,11 +754,11 @@
 </div>
 </div>
 
-<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3" n="10">
+<div type="textpart" subtype="book" n="10">
 <milestone unit="altchap" n="11"/>
 
 <head>ΞΑΝΘΟΥ ΚΑΙ ΘΑΛΑΣΣΗΣ</head>
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3:10" n="1">
+<div type="textpart" subtype="section" n="1">
 <sp><speaker>ΞΑΝΘΟΣ</speaker><p>Δέξαι με, ὦ θάλασσα, δεινὰ πεπονθότα καὶ
 κατάσβεσόν μου τὰ τραύματα.</p></sp>
 
@@ -793,7 +783,7 @@
 
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3:10" n="2">
+<div type="textpart" subtype="section" n="2">
  <sp rend="merge"><speaker>ΞΑΝΘΟΣ</speaker><p>
 ἐνταῦθα ὁ Ἥφαιστος—ἔτυχε γὰρ πλησίον που ὤν—πᾶν
 οἶμαι ὅσον ἐν τῇ καμίνῳ πῦρ εἶχεν
@@ -832,11 +822,11 @@
 </div>
 </div>
 
-<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3" n="11">
+<div type="textpart" subtype="book" n="11">
 <milestone unit="altchap" n="7"/>
 
 <head>ΝΟΤΟΥ ΚΑΙ ΖΕΦΥΡΟΥ</head>
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3:11" n="1">
+<div type="textpart" subtype="section" n="1">
 <sp><speaker>ΝΟΤΟΣ</speaker><p>Ταύτην, ὦ Ζέφυρε, τὴν δάμαλιν, ἣν διὰ τοῦ
 πελάγους εἰς Αἴγυπτον ὁ Ἑρμῆς ἄγει, ὁ Ζεὺς
 διεκόρησεν
@@ -859,7 +849,7 @@
 
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3:11" n="2">
+<div type="textpart" subtype="section" n="2">
 <sp><speaker>ΝΟΤΟΣ</speaker><p>Ἡ δάμαλις θεός;</p></sp>
 
 
@@ -891,10 +881,10 @@
 </div>
 </div>
 
-<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3" n="12">
+<div type="textpart" subtype="book" n="12">
 
 <head>ΔΩΡΙΔΟΣ ΚΑΙ ΘΕΤΙΔΟΣ</head>
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3:12" n="1">
+<div type="textpart" subtype="section" n="1">
 <sp><speaker>ΔΩΡΙΣ</speaker><p>Τί δακρύεις, ὦ Θέτι;</p></sp>
 
 
@@ -926,7 +916,7 @@
 
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3:12" n="2">
+<div type="textpart" subtype="section" n="2">
 <sp><speaker>ΔΩΡΙΣ</speaker><p>Ἡ δὲ τί ἔπραττεν, ὦ Θέτι, ὁπότε καθίετο;</p></sp>
 
 <sp><speaker>ΘΕΤΙΣ</speaker><p>Ὑπὲρ αὐτῆς μὲν ἐσίγα, ὦ Δωρί, καὶ ἔφερε τὴν
@@ -963,10 +953,10 @@
 </div>
 </div>
 
-<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3" n="13">
+<div type="textpart" subtype="book" n="13">
 
 <head>ΕΝΙΠΕΩΣ ΚΑΙ ΠΟΣΕΙΔΩΝΟΣ</head>
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3:13" n="1">
+<div type="textpart" subtype="section" n="1">
 <sp><speaker>ΕΝΙΠΕΥΣ</speaker><p>Οὐ καλὰ ταῦτα, ὦ Πόσειδον· εἰρήσεται γὰρ
 τἀληθές· ὑπελθών μου τὴν ἐρωμένην εἰκασθεὶς
 ἐμοὶ διεκόρησας
@@ -985,7 +975,7 @@
 
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3:13" n="2">
+<div type="textpart" subtype="section" n="2">
 <sp><speaker>ΕΝΙΠΕΥΣ</speaker><p>Τί οὖν; διὰ τοῦτο ἐχρῆν σε προαρπάσαι τὸν
 ἔρωτα καὶ καθυποκρίνασθαι Ἐνιπέα ἀντὶ Ποσειδῶνος
 εἶναι καὶ κατασοφίσασθαι τὴν Τυρὼ ἀφελῆ
@@ -1012,10 +1002,10 @@
 </div>
 </div>
 
-<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3" n="14">
+<div type="textpart" subtype="book" n="14">
 
 <head>ΤΡΙΤΩΝΟΣ ΚΑΙ ΝΗΡΕΙΔΩΝ</head>
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3:14" n="1">
+<div type="textpart" subtype="section" n="1">
 <sp><speaker>ΤΡΙΤΩΝ</speaker><p>Τὸ κῆτος ὑμῶν, ὦ Νηρεΐδες, ὃ ἐπὶ τὴν τοῦ
 <milestone unit="altpage" n="322"/>Κηφέως θυγατέρα τὴν Ἀνδρομέδαν ἐπέμψατε, οὔτε
 τὴν παῖδα ἠδίκησεν, ὡς οἴεσθε, καὶ αὐτὸ ἤδη τέθνηκεν.</p></sp>
@@ -1041,7 +1031,7 @@
 <pb n="v.7.p.228"/>
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3:14" n="2">
+<div type="textpart" subtype="section" n="2">
 <sp><speaker>ΤΡΙΤΩΝ</speaker><p>Ἐγὼ ὑμῖν φράσω τὸ πᾶν ὡς ἐγένετο· ἐστάλη
 μὲν οὗτος ἐπὶ τὰς Γοργόνας ἆθλόν τινα τῷ βασιλεῖ
 ἐπιτελῶν, ἐπεὶ δὲ ἀφίκετο εἰς τὴν Λιβύην—</p></sp>
@@ -1069,7 +1059,7 @@
 κεφαλὴν αὐτῆς, καὶ πρὶν ἀνεγρέσθαι τὰς ἀδελφὰς
 ἀνέπτατο.</p></sp></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3:14" n="3">
+<div type="textpart" subtype="section" n="3">
  <sp rend="merge"><speaker>ΤΡΙΤΩΝ</speaker><p>ἐπεὶ δὲ κατὰ τὴν παράλιον ταύτην
 Αἰθιοπίαν ἐγένετο, ἤδη πρόσγειος πετόμενος, ὁρᾷ
 τὴν Ἀνδρομέδαν προκειμένην ἐπί τινος πέτρας
@@ -1100,7 +1090,7 @@
 
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3:14" n="4">
+<div type="textpart" subtype="section" n="4">
 <sp><speaker>ΙΦΙΑΝΑΣΣΑ</speaker><p>Ἐγὼ μὲν οὐ πάνυ τῷ γεγονότι ἄχθομαι· τί
 γὰρ ἡ παῖς ἠδίκει ἡμᾶς, εἰ ἡ μήτηρ αὐτῆς,
 ἐμεγαλαυχεῖτο καὶ ἠξίου εἶναι καλλίων;</p></sp>
@@ -1122,10 +1112,10 @@
 </div>
 </div>
 
-<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3" n="15">
+<div type="textpart" subtype="book" n="15">
 
 <head><milestone unit="altpage" n="325"/> ΖΕΦΥΡΟΥ ΚΑΙ ΝΟΤΟΥ</head>
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3:15" n="1">
+<div type="textpart" subtype="section" n="1">
 <sp><speaker>ΖΕΦΥΡΟΣ</speaker><p>Οὐ πώποτε πομπὴν ἐγὼ μεγαλοπρεπεστέραν
 εἶδον ἐν τῇ θαλάσσῃ, ἀφ' οὗ γέ εἰμι καὶ πνέω. σὺ
 δὲ οὐκ εἶδες, ὦ Νότε;</p></sp>
@@ -1154,7 +1144,7 @@
 <sp><speaker>ΖΕΦΥΡΟΣ</speaker><p>Οὐκοῦν τὸν μὲν ἔρωτα οἶσθα, τὰ μετὰ ταῦτα δὲ
 ἤδη ἄκουσον.</p></sp></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3:15" n="2">
+<div type="textpart" subtype="section" n="2">
  <sp rend="merge"><speaker>ΖΕΦΥΡΟΣ</speaker><p>ἡ μὲν Εὐρώπη κατεληλύθει ἐπὶ τὴν
 ἠϊόνα παίζουσα τὰς ἡλικιώτιδας παραλαβοῦσα, ὁ
 <milestone unit="altpage" n="326"/>Ζεὺς δὲ ταύρῳ εἰκάσας ἑαυτὸν συνέπαιζεν αὐταῖς
@@ -1174,13 +1164,13 @@
 
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3:15" n="3">
+<div type="textpart" subtype="section" n="3">
 <sp><speaker>ΝΟΤΟΣ</speaker><p>Ἡδὺ τοῦτο θέαμα εἶδες, ὦ Ζέφυρε, καὶ
 ἐρωτικόν, νηχόμενον τὸν Δία καὶ φέροντα τὴν ἀγαπωμένην.</p></sp>
 
 <sp><speaker>ΖΕΦΥΡΟΣ</speaker><p>Καὶ μὴν τὰ μετὰ ταῦτα ἡδίω παρὰ πολύ, ὦ Νότε· ἥ τε γὰρ θάλασσα εὐθὺς ἀκύμων ἐγένετο καὶ τὴν γαλήνην ἐπισπασαμένη λείαν παρεῖχεν ἑαυτήν, ἡμεῖς δὲ πάντες ἡσυχίαν ἄγοντες οὐδὲν ἄλλο ἢ θεαταὶ μόνον τῶν γιγνομένων παρηκολουθοῦμεν, Ἔρωτες δὲ παραπετόμενοι μικρὸν ὑπὲρ τὴν θάλασσαν, <note xml:lang="mul" n="7.234.3">ἐκ τῆς θαλάσσης β.</note> ὡς ἐνίοτε ἄκροις τοῖς ποσὶν ἐπιψαύειν τοῦ ὕδατος, ἡμμένας τὰς δᾷδας φέροντες ᾖδον ἅμα τὸν ὑμέναιον, αἱ Νηρεΐδες δὲ ἀναδῦσαι παρίππευον <pb n="v.7.p.236"/> <milestone unit="altpage" n="327"/>ἐπὶ τῶν δελφίνων ἐπικροτοῦσαι ἡμίγυμνοι τὰ πολλά, τό τε τῶν Τριτώνων γένος καὶ εἴ τι ἄλλο μὴ φοβερὸν ἰδεῖν <note xml:lang="mul" n="7.236.1">ἰδεῖν β: ὀφθῆναι γ.</note> τῶν θαλασσίων ἅπαντα περιεχόρευε <note xml:lang="mul" n="7.236.2">περιεχόρευον γ.</note> τὴν παῖδα· ὁ μὲν γὰρ Ποσειδῶν ἐπιβεβηκὼς ἅρματος, παροχουμένην τὴν Ἀμφιτρίτην ἔχων, προῆγε <note xml:lang="mul" n="7.236.3">προῄει γ.</note> γεγηθὼς ὁδοποιῶν <note xml:lang="mul" n="7.236.4">προοδοιπορῶν β.</note> νηχομένῳ τῷ ἀδελφῷ· ἐπὶ πᾶσι δὲ τὴν Ἀφροδίτην δύο Τρίτωνες ἔφερον ἐπὶ κόγχης κατακειμένην, ἄνθη παντοῖα ἐπιπάττουσαν τῇ νύμφῃ.</p></sp></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg067.perseus-grc3:15" n="4">
+<div type="textpart" subtype="section" n="4">
  <sp rend="merge"><speaker>ΖΕΦΥΡΟΣ</speaker><p>ταῦτα ἐκ Φοινίκης ἄχρι τῆς
 Κρήτης ἐγένετο· ἐπεὶ δὲ ἐπέβη τῇ νήσῳ
 <note xml:lang="mul" n="7.236.5">ἐπεὶ . . . νήσῳ β: ἐπὶ δὲ τῆς νήσου γ</note>

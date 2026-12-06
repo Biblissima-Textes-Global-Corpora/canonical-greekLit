@@ -56,20 +56,9 @@
                 </correction>
             </editorialDecl>
             
-            <refsDecl n="CTS">             
-                <cRefPattern n="section" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
-                    <p rend="align(indent)">This pointer pattern extracts section.</p>
-                </cRefPattern>
-            </refsDecl>
             
-<refsDecl>
-<refState unit="section" n="chunk" delim="."/>
-<refState unit="section"/>
-</refsDecl>
-<refsDecl xml:id="CTS">
-  <citeStructure match="/TEI/text/body" use="@xml:base">
-    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
-  </citeStructure>
+<refsDecl n="default" default="true">
+  <citeStructure match="/TEI/text/body/div/div" use="@n" unit="section" />
 </refsDecl>
 </encodingDesc>
         
@@ -87,25 +76,25 @@
     </teiHeader>
     
 <text xml:lang="grc">
-<body xml:base="urn:cts:greekLit:tlg0081.tlg007.perseus-grc2">
+<body>
 <div n="urn:cts:greekLit:tlg0081.tlg007.perseus-grc2" type="edition" xml:lang="grc">
 <pb n="p.253"/>
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0081.tlg007.perseus-grc2" n="1">
+<div type="textpart" subtype="section" n="1">
 <p rend="align(indent)">  <cit> <quote>ὁ Ἁλικαρνασσεὺς φησίν· ἁγνεύεται τὸ στόμα τῷ Δημοσθένει.</quote> <bibl xml:lang="lat">TZETZAE scholion in Crameri anecd. Oxon. t. III p. 367, 7</bibl> </cit> </p>
 </div>
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0081.tlg007.perseus-grc2" n="2">
+<div type="textpart" subtype="section" n="2">
 <p rend="align(indent)"> <cit> <quote>δοκεῖ δὲ τραγικώτερον κεχρῆσθαι εὐθὺς ἐν ἀρχῇ τῇ μεταφορᾷ, πολιτικώτερον δὲ ὑπὸ Δημοσθένους εἰρῆσθαι τὸ αὐτὸ νόημα ἐν τῷ τῆς παραπρεσβείας εὐθὺς ἐν ἀρχῇ, ἔχον οὕτως <quote>ὅση μέν, ὦ ἄνδρες Ἀθηναῖοι, σπουδὴ καὶ παραγγελία γέγονε</quote> καὶ τὰ ἑξῆς.</quote> <bibl xml:lang="lat">SCHOLION Aeschinis or. III <foreign xml:lang="grc">τὴν παράταξιν ὅση γεγένηται</foreign> p. 315 Sch.</bibl> </cit> </p>
 <p rend="align(indent)"> <cit> <quote>μέμψαιτο δʼ ἄν τις τὸ προοίμιον ὡς τραγικὸν καὶ περιττὸν καὶ ἐπιλόγῳ μᾶλλον ἐοικός. σξηολιον ιβιδ. π. 353 ρ. ὅρα δὲ πῶς ἐπιλογικῶς ἤρξατο ἀπὸ συνηγόρων ἐκβολῆς, ὥσπερ καὶ ὁ Δημοσθένης.</quote> <bibl xml:lang="lat">argumentum or. III p. 352 R.</bibl> </cit> </p>
 <pb n="p.254"/>
 <p rend="align(indent)">ξφ. <cit> <quote>ἀξιοῦσι τινὲς μέμφεσθαι τῷ ῥήτορι ἐν ἀγῶνι συνηγόρων ἐκβολὴν ποιησαμένῳ, δέον ἐν ἐπιλόγῳ.</quote> <bibl xml:lang="lat">schol. or. I 69</bibl> </cit> </p>
 </div>
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0081.tlg007.perseus-grc2" n="3">
+<div type="textpart" subtype="section" n="3">
 <p rend="align(indent)"> <cit> <quote>πλείους τραπόμενος τροπὰς τοῦ Εὐρίπου π. 331 σξη. ἔστι δὲ τὸ κῶλον χαριεντισμός. ἐπαινοῦσι δὲ τοῦτο τὸ κῶλον οἱ κριτικοὶ λέγοντες σωφρόνως αὐτὸ πεφράσθαι καὶ οὐ κούφως.</quote> <bibl xml:lang="lat">SCHOLION Aeschinis or. III 90 </bibl> </cit> </p>
 </div>
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0081.tlg007.perseus-grc2" n="4">
+<div type="textpart" subtype="section" n="4">
 <p rend="align(indent)"> <cit> <quote>ἐπιλαμβάνεται δὲ Διονύσιος, ὅτι τὸ παρακαταθέσθαι φυλακῆς πλείονʼ ἔνδειξιν ἔχει, ἐπὶ δὲ τῶν σωμάτων τὸ ἐναντίον γίγνεται, διαφθείρονται γὰρ ἔσθʼ ὅτε. οὐκοῦν κακῶς ἐχρήσατο τῇ λέξει ὁ Αἰσχίνης.</quote> <bibl xml:lang="lat">SCHOLION Laur. Aeschinis or. III 180 <foreign xml:lang="grc">τὰ σώματα παρακαταθέμενοι</foreign> p. 346 Sch.</bibl> </cit> </p>
 </div>
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0081.tlg007.perseus-grc2" n="5">
+<div type="textpart" subtype="section" n="5">
 <p rend="align(indent)"> <cit> <quote>ὁ Διονύσιος ἐπιλαμβάνεται. οὐ γάρ, φησί, νικῆσαι βουλόμεθα τὴν ἀρετήν, ὡς τοὺς ἀνταγωνιστάς.</quote> <bibl xml:lang="lat">SCHOLION Laur. Aeschinis or. III 189 <foreign xml:lang="grc">τοῖς μὲν πύκταις ἔστιν ὁ ἀγὼν πρὸς ἀλλήλους, τοῖς δ’ ἀξιοῦσι στεφανοῦσθαι πρὸς αὐτὴν τὴν ἀρετήν</foreign> p. 347 Sch.</bibl> </cit> </p>
 </div></div>
 </body>

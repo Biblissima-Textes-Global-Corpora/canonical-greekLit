@@ -47,24 +47,12 @@
 			</sourceDesc>
 		</fileDesc>
 		<encodingDesc>
-			<refsDecl n="CTS">
-				<cRefPattern n="section"
-					matchPattern="(\w+)"
-					replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
-					<p>This pointer pattern extracts section</p>
-				</cRefPattern>
-			</refsDecl>
-			<refsDecl>
-				<refState unit="section"/>
-			</refsDecl>
 			<editorialDecl>
 				<quotation marks="none"/>
 			</editorialDecl>
-				<refsDecl xml:id="CTS">
-		  <citeStructure match="/TEI/text/body" use="@xml:base">
-		    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
-		  </citeStructure>
-		</refsDecl>
+				<refsDecl n="default" default="true">
+				  <citeStructure match="/TEI/text/body/div/div" use="@n" unit="section" />
+				</refsDecl>
 </encodingDesc>
 		<profileDesc>
 			<langUsage>
@@ -81,7 +69,7 @@
 					</revisionDesc>
 	</teiHeader>
 	<text xml:lang="grc">
-		<body xml:base="urn:cts:greekLit:tlg0014.tlg030.perseus-grc2">
+		<body>
 			<div n="urn:cts:greekLit:tlg0014.tlg030.perseus-grc2" type="edition" xml:lang="grc">	
 <div type="textpart" subtype="section" n="1"><p rend="indent">περὶ πολλοῦ ποιούμενος, ὦ ἄνδρες δικασταί, μήτε πρὸς Ἄφοβόν μοι συμβῆναι τὴν γενομένην διαφορὰν μήτε τὴν νῦν οὖσαν πρὸς Ὀνήτορα τουτονί, κηδεστὴν ὄντʼ αὐτοῦ, πολλὰ καὶ δίκαια προκαλεσάμενος ἀμφοτέρους, οὐδενὸς ἐδυνήθην τυχεῖν τῶν μετρίων, ἀλλʼ ηὕρηκα πολὺ τοῦτον ἐκείνου δυσκολώτερον καὶ μᾶλλον ἄξιον ὄντα δοῦναι δίκην. </p> </div> 
 <div type="textpart" subtype="section" n="2"><p>τὸν μὲν γὰρ οἰόμενος δεῖν ἐν τοῖς φίλοις διαδικάσασθαι τὰ πρὸς ἐμὲ καὶ μὴ λαβεῖν ὑμῶν πεῖραν οὐχ οἷός τʼ ἐγενόμην πεῖσαι· τοῦτον δʼ αὐτὸν αὑτῷ κελεύων γενέσθαι δικαστήν, ἵνα μὴ παρʼ ὑμῖν κινδυνεύσῃ, τοσοῦτον κατεφρονήθην, ὥστʼ οὐχὶ μόνον λόγου τυχεῖν οὐκ ἠξιώθην, ἀλλὰ καὶ ἐκ τῆς γῆς, ἣν Ἄφοβος ἐκέκτηθʼ ὅτʼ ὠφλίσκανέ μοι τὴν δίκην, ὑβριστικῶς ὑπʼ αὐτοῦ πάνυ ἐξεβλήθην. </p> </div> 

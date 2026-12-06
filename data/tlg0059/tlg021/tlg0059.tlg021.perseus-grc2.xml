@@ -59,12 +59,6 @@
 </fileDesc>
 
 <encodingDesc>
-	<refsDecl n="CTS">
-		<cRefPattern n="section" matchPattern="(\w+)"
-			replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">           
-			<p>This pointer pattern extracts section</p>
-		</cRefPattern>
-	</refsDecl>
 
 <!--<refsDecl doctype="TEI.2">
 <state unit="text"/>
@@ -74,10 +68,8 @@
 <state unit="text"/>
 <state unit="page"/>
 </refsDecl>-->
-<refsDecl xml:id="CTS">
-  <citeStructure match="/TEI/text/body" use="@xml:base">
-    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
-  </citeStructure>
+<refsDecl n="default" default="true">
+  <citeStructure match="/TEI/text/body/div/div" use="@n" unit="section" />
 </refsDecl>
 </encodingDesc>
 
@@ -105,7 +97,7 @@
 
 </teiHeader>
 	<text xml:lang="grc">
-		<body xml:base="urn:cts:greekLit:tlg0059.tlg021.perseus-grc2"> <div n="urn:cts:greekLit:tlg0059.tlg021.perseus-grc2" type="edition" xml:lang="grc"> 
+		<body> <div n="urn:cts:greekLit:tlg0059.tlg021.perseus-grc2" type="edition" xml:lang="grc"> 
 		<div type="textpart" subtype="section" resp="perseus" n="271">
 		<p><said who="#Κρίτων"><milestone n="271" unit="page"/><milestone unit="section" resp="Stephanus" n="271a"/><label>ΚΡ.</label> τίς ἦν, ὦ Σώκρατες, ᾧ χθὲς ἐν Λυκείῳ διελέγου; ἦ πολὺς ὑμᾶς ὄχλος περιειστήκει, ὥστʼ ἔγωγε βουλόμενος ἀκούειν προσελθὼν οὐδὲν οἷός τʼ ἦ ἀκοῦσαι σαφές· ὑπερκύψας μέντοι κατεῖδον, καί μοι ἔδοξεν εἶναι ξένος τις ᾧ διελέγου. τίς ἦν;</said></p>
 

@@ -47,24 +47,12 @@
 			</sourceDesc>
 		</fileDesc>
 		<encodingDesc>
-			<refsDecl n="CTS">
-				<cRefPattern n="section"
-					matchPattern="(\w+)"
-					replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
-					<p>This pointer pattern extracts section</p>
-				</cRefPattern>
-			</refsDecl>
-			<refsDecl>
-				<refState unit="section"/>
-			</refsDecl>
 			<editorialDecl>
 				<quotation marks="none"/>
 			</editorialDecl>
-				<refsDecl xml:id="CTS">
-		  <citeStructure match="/TEI/text/body" use="@xml:base">
-		    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
-		  </citeStructure>
-		</refsDecl>
+				<refsDecl n="default" default="true">
+				  <citeStructure match="/TEI/text/body/div/div" use="@n" unit="section" />
+				</refsDecl>
 </encodingDesc>
 		<profileDesc>
 			<langUsage>
@@ -81,7 +69,7 @@
 	</teiHeader>
 	
 	<text xml:lang="grc">
-		<body xml:base="urn:cts:greekLit:tlg0014.tlg032.perseus-grc2">
+		<body>
 			<div n="urn:cts:greekLit:tlg0014.tlg032.perseus-grc2" type="edition" xml:lang="grc">
 			
 <div type="textpart" subtype="section" n="1"><p rend="indent">ἄνδρες δικασταί, βούλομαι παραγεγραμμένος μὴ εἰσαγώγιμον εἶναι τὴν δίκην, περὶ τῶν νόμων πρῶτον εἰπεῖν, καθʼ οὓς παρεγραψάμην. οἱ νόμοι κελεύουσιν, ὦ ἄνδρες δικασταί, τὰς δίκας εἶναι τοῖς ναυκλήροις καὶ τοῖς ἐμπόροις τῶν Ἀθήναζε καὶ τῶν Ἀθήνηθεν συμβολαίων, καὶ περὶ ὧν ἂν ὦσι συγγραφαί· ἂν δέ τις παρὰ ταῦτα δικάζηται, μὴ εἰσαγώγιμον εἶναι τὴν δίκην.</p></div> 

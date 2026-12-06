@@ -47,24 +47,12 @@
 			</sourceDesc>
 		</fileDesc>
 		<encodingDesc>
-			<refsDecl n="CTS">
-				<cRefPattern n="section"
-					matchPattern="(\w+)"
-					replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
-					<p>This pointer pattern extracts section</p>
-				</cRefPattern>
-			</refsDecl>
-			<refsDecl>
-				<refState unit="section"/>
-			</refsDecl>
 			<editorialDecl>
 				<quotation marks="none"/>
 			</editorialDecl>
-				<refsDecl xml:id="CTS">
-		  <citeStructure match="/TEI/text/body" use="@xml:base">
-		    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
-		  </citeStructure>
-		</refsDecl>
+				<refsDecl n="default" default="true">
+				  <citeStructure match="/TEI/text/body/div/div" use="@n" unit="section" />
+				</refsDecl>
 </encodingDesc>
 		<profileDesc>
 			<langUsage>
@@ -82,7 +70,7 @@
 	</teiHeader>
 
 	<text xml:lang="grc">
-		<body xml:base="urn:cts:greekLit:tlg0014.tlg061.perseus-grc2">
+		<body>
 			<div n="urn:cts:greekLit:tlg0014.tlg061.perseus-grc2" type="edition" xml:lang="grc">
 <div type="textpart" subtype="section" n="1"><p rend="indent">ἀλλʼ ἐπειδήπερ ἀκούειν βούλει τοῦ λόγου, δείξω σοι καὶ ἀναγνώσομαι. δεῖ δέ σε τὴν προαίρεσιν αὐτοῦ πρῶτον εἰδέναι. βούλεται μὲν γὰρ ὁ τὸν λόγον ποιῶν ἐπαινεῖν Ἐπικράτην, ὃν ᾤετο πολλῶν καὶ καλῶν κἀγαθῶν ὄντων νέων ἐν τῇ πόλει χαριέστατον εἶναι, καὶ πλέον τῇ συνέσει προέχειν ἢ τῷ κάλλει τῶν ἡλικιωτῶν. ὁρῶν δʼ ὡς ἔπος εἰπεῖν τὰ πλεῖστα τῶν ἐρωτικῶν συνταγμάτων αἰσχύνην μᾶλλον ἢ τιμὴν περιάπτοντα τούτοις περὶ ὧν ἐστι γεγραμμένα, τοῦθʼ ὅπως μὴ πείσεται πεφύλακται, καὶ ὅπερ καὶ πεπεῖσθαί φησιν τῇ γνώμῃ, τοῦτο καὶ γέγραφεν, ὡς δίκαιος ἐραστὴς οὔτʼ ἂν ποιήσειεν οὐδὲν αἰσχρὸν οὔτʼ ἀξιώσειεν. ὃ μὲν οὖν ὡσπερεὶ μάλιστʼ ἂν ἐρωτικὸν λάβοις τοῦ λόγου, </p> </div> 
 <div type="textpart" subtype="section" n="2"><p>περὶ τοῦτʼ ἔστιν· ὁ δʼ ἄλλος λόγος τὰ μὲν αὐτὸν ἐπαινεῖ τὸν νεανίσκον, τὰ δʼ αὐτῷ συμβουλεύει περὶ παιδείας τε καὶ προαιρέσεως τοῦ βίου. πάντα δὲ ταῦτα γέγραπται τὸν τρόπον ὅν τις ἂν εἰς βιβλίον καταθεῖτο. τοῖς μὲν γὰρ λεκτικοῖς τῶν λόγων ἁπλῶς καὶ ὁμοίως οἷς ἂν ἐκ τοῦ παραχρῆμά τις εἴποι πρέπει γεγράφθαι, τοῖς δʼ εἰς τὸν πλείω χρόνον τεθησομένοις ποιητικῶς καὶ περιττῶς ἁρμόττει συγκεῖσθαι· τοὺς μὲν γὰρ πιθανούς, τοὺς δʼ ἐπιδεικτικοὺς εἶναι προσήκει. ἵνʼ οὖν μὴ παρὰ τὸν λόγον σοι λέγω, μηδʼ ἃ γιγνώσκω περὶ τούτων αὐτὸς διεξίω, πρόσεχʼ ὡς αὐτοῦ τοῦ λόγου ἤδη ἀκουσόμενος, ἐπειδὴ καὶ αὐτὸς ἥκει, ὃν ἠβουλήθην ἀκούειν, Ἐπικράτης.</p></div> 

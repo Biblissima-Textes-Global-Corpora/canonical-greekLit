@@ -47,24 +47,12 @@
 			</sourceDesc>
 		</fileDesc>
 		<encodingDesc>
-			<refsDecl n="CTS">
-				<cRefPattern n="section"
-					matchPattern="(\w+)"
-					replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
-					<p>This pointer pattern extracts section</p>
-				</cRefPattern>
-			</refsDecl>
-			<refsDecl>
-				<refState unit="section"/>
-			</refsDecl>
 			<editorialDecl>
 				<quotation marks="none"/>
 			</editorialDecl>
-				<refsDecl xml:id="CTS">
-		  <citeStructure match="/TEI/text/body" use="@xml:base">
-		    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
-		  </citeStructure>
-		</refsDecl>
+				<refsDecl n="default" default="true">
+				  <citeStructure match="/TEI/text/body/div/div" use="@n" unit="section" />
+				</refsDecl>
 </encodingDesc>
 		<profileDesc>
 			<langUsage>
@@ -82,7 +70,7 @@
 	</teiHeader>
 	
 	<text xml:lang="grc">
-		<body xml:base="urn:cts:greekLit:tlg0014.tlg022.perseus-grc2">
+		<body>
 			<div n="urn:cts:greekLit:tlg0014.tlg022.perseus-grc2" type="edition" xml:lang="grc"> 
 			
 <div type="textpart" subtype="section" n="1"><p rend="indent">ὅπερ Εὐκτήμων, ὦ ἄνδρες δικασταί, παθὼν ὑπʼ Ἀνδροτίωνος κακῶς, ἅμα τῇ τε πόλει βοηθεῖν οἴεται δεῖν καὶ δίκην ὑπὲρ αὑτοῦ λαβεῖν, τοῦτο κἀγὼ πειράσομαι ποιεῖν, ἐὰν ἄρʼ οἷός τʼ ὦ. συμβέβηκε δέ, πολλὰ καὶ δεινὰ καὶ παρὰ πάντας τοὺς νόμους Εὐκτήμονος ὑβρισμένου, ἐλάττω ταῦτʼ εἶναι τῶν ἐμοὶ γεγενημένων διʼ Ἀνδροτίωνος πραγμάτων. οὗτος μέν γʼ εἰς χρήματα καὶ τὸ παρʼ ὑμῶν ἀδίκως ἐκπεσεῖν ἐπεβουλεύθη· ἐμὲ δʼ οὐδʼ ἂν ἐδέξατο τῶν ὄντων ἀνθρώπων οὐδὲ εἷς, εἰ τὰ κατασκευασθένθʼ ὑπὸ τούτου παρʼ ὑμῖν ἐπιστεύθη.</p></div> 

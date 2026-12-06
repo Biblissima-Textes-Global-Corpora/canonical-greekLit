@@ -60,19 +60,11 @@
 <p>optical character recognition</p>
 </correction>
 </editorialDecl>
-    <refsDecl n="CTS">
-        <cRefPattern n="section" matchPattern="(\w+)"
-            replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
-            <p>This pointer pattern extracts section.</p>
-        </cRefPattern>
-    </refsDecl>
 <!-- <refsDecl doctype="TEI.2">
 <state unit="section" n="chunk"/>
 </refsDecl>-->
-<refsDecl xml:id="CTS">
-  <citeStructure match="/TEI/text/body" use="@xml:base">
-    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
-  </citeStructure>
+<refsDecl n="default" default="true">
+  <citeStructure match="/TEI/text/body/div/div" use="@n" unit="section" />
 </refsDecl>
 </encodingDesc>
 <profileDesc>
@@ -86,11 +78,11 @@
 </teiHeader>
 
 <text xml:lang="grc">
-<body xml:base="urn:cts:greekLit:tlg0062.tlg061.perseus-grc3">
+<body>
 <div n="urn:cts:greekLit:tlg0062.tlg061.perseus-grc3" type="edition" xml:lang="grc">
 <pb n="v.6.p.228"/>
 <head>DΙΑΛΟΓΟΣ ΠΡΟΣ ΗΣΙΟΔΟΝ</head>
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg061.perseus-grc3" n="1">
+<div type="textpart" subtype="section" n="1">
 <sp><speaker>ΛΥΚΙΝΟΣ</speaker><p> Ἀλλὰ ποιητὴν μὲν ἄριστον εἶναί σε, ὦ Ἡσίοδε,
 καὶ τοῦτο παρὰ Μουσῶν λαβεῖν μετὰ τῆς δάφνης
 αὐτός τε δεικνύεις ἐν οἷς ποιεῖς—ἔνθεα γὰρ καὶ
@@ -115,7 +107,7 @@
 παρὰ Μουσῶν τούτου τυχόντες ὅμως προεθέσπιζον
 καὶ οὐκ ὤκνουν χρᾶν τοῖς δεομένοις.</p></sp></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg061.perseus-grc3" n="2"><sp><p>  Ὥστε ἀνάγκη σοι τῶν τριῶν τούτων αἰτῶν μιᾷ
+<div type="textpart" subtype="section" n="2"><sp><p>  Ὥστε ἀνάγκη σοι τῶν τριῶν τούτων αἰτῶν μιᾷ
 γε πάντως ἐνέχεσθαι· ἢ γὰρ ἐψεύσω, εἰ καὶ πικρὸν
 
 
@@ -135,7 +127,7 @@
 μελλόντων γνῶσιν—καὶ ταῦτα προτέραν αὐτὴν ἐν
  τῷ ἔπει ὑπεσχημέναι.</p></sp></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg061.perseus-grc3" n="3"><sp><p>Ταῦτα οὖν παρὰ τίνος
+<div type="textpart" subtype="section" n="3"><sp><p>Ταῦτα οὖν παρὰ τίνος
 ἄλλου, Ἡσίοδε, ἢ παρ' αὐτοῦ σοῦ μάθοι τις ἄν;
 πρέποι γὰρ ἄν, ὥσπερ οἱ θεοὶ “δωτῆρες ἐάων”
 εἰσίν, οὕτω δὲ καὶ ὑμῖν, τοῖς φίλοις καὶ μαθηταῖς
@@ -143,7 +135,7 @@
 ἴστε καὶ λύειν ἡμῖν τὰς ἀπορίας.</p></sp>
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg061.perseus-grc3" n="4">
+<div type="textpart" subtype="section" n="4">
 <sp><speaker>ΗΣΙΟΔΟΣ</speaker><p> Ἐνῆν μέν μοι, ὦ βέλτιστε, ῥᾳδίαν ἀπόκρισιν
 ἀποκρίνεσθαί σοι περὶ ἁπάντων, ὅτι μηδέν ἐστιν
 τῶν ἐρραψῳδημένων ὑπ' ἐμοῦ ἴδιον ἐμόν, ἀλλὰ
@@ -161,7 +153,7 @@
 ἀπολογίας.
 <note xml:lang="mul" n="6.232.1">ἀπολογιας γ: ἀστυλογίας β.</note></p></sp></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg061.perseus-grc3" n="5"><sp><p>
+<div type="textpart" subtype="section" n="5"><sp><p>
  οὐ γάρ, οἶμαι, χρὴ παρὰ τῶν ποιητῶν
 ἐς τὸ λεπτότατον ἀκριβολογουμένους ἀπαιτεῖν
 κατὰ συλλαβὴν ἑκάστην ἐντελῆ πάντως τὰ εἰρημένα,
@@ -180,7 +172,7 @@
 ἐμοῦ Ὁμήρου κατακνίζουσι λεπτὰ οὕτω κομιδῇ
  καὶ μάλιστα μικρὰ ἄττα διεξιόντες.</p></sp></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg061.perseus-grc3" n="6"><sp><p>εἰ δὲ καὶ
+<div type="textpart" subtype="section" n="6"><sp><p>εἰ δὲ καὶ
 χρὴ ὁμόσε χωρήσαντα τῇ αἰτίᾳ τὴν ὀρθοτάτην
 ἀπολογίαν ἀπολογήσασθαι, ἀνάγνωθι, ὦ οὗτος, τὰ
 Ἔργα μου καὶ τὰς Ἡμέρας. εἴσῃ γὰρ ὅσα ἐν τῷ
@@ -196,7 +188,7 @@
 
 <pb n="v.6.p.234"/></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg061.perseus-grc3" n="7">
+<div type="textpart" subtype="section" n="7">
 <sp><speaker>ΛΥΚΙΝΟΣ</speaker><p> Τοῦτο μὲν οὖν, ὦ θαυμαστὲ Ἡσίοδε, καὶ πάνυ
 ποιμενικὸν εἴρηταί σοι, καὶ ἐπαληθεύειν ἔοικας τὴν
 τῶν Μουσῶν ἐπίπνοιαν
@@ -223,7 +215,7 @@
 αὐτοῖς, καταπτήσεται τὰ ὄρνεα καὶ προκατεδεῖται
 τὴν ἅπασαν τοῦ θέρους ἐλπίδα.</p></sp></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg061.perseus-grc3" n="8"><sp><p>  Τὰ γὰρ τοιαῦτα παραινέσεις μὲν καὶ ὑποθήκας
+<div type="textpart" subtype="section" n="8"><sp><p>  Τὰ γὰρ τοιαῦτα παραινέσεις μὲν καὶ ὑποθήκας
 λέγων οὐκ ἄν τις ἁμαρτάνοι, μαντικῆς δὲ πάμπολυ
 ἀποδεῖν μοι δοκεῖ, ἧς τὸ ἔργον τὰ ἄδηλα καὶ
 οὐδαμῆ οὐδαμῶς φανερὰ προγιγνώσκειν—ὥσπερ
@@ -250,7 +242,7 @@
 ὡς τὸ εἰκός ἐπιγενήσεται· καὶ ἄλλα πολλὰ
 τοιαῦτα ὧν γελοῖον ἂν εἴη μεμνῆσθαι.</p></sp></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg061.perseus-grc3" n="9"><sp><p>  Ὥστε τὰς μὲν τοιαύτας ἀπολογίας καὶ μαντείας
+<div type="textpart" subtype="section" n="9"><sp><p>  Ὥστε τὰς μὲν τοιαύτας ἀπολογίας καὶ μαντείας
 ἄφες. ἐκεῖνο δὲ ὃ εἴρηκας ἐν ἀρχῇ, ἴσως παραδέχεσθαι
 ἄξιον, ὡς οὐδὲν ᾔδεισθα τῶν λεγομένων,
 ἀλλά τις ἔμπνοια δαιμόνιος ἐνεποίει σοι τὰ μέτρα,

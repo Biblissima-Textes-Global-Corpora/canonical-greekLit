@@ -60,21 +60,8 @@
 </correction>
 </editorialDecl><p>The following text is encoded in accordance with EpiDoc standards and with the CTS/CITE
 Architecture</p>
-<refsDecl n="CTS">
-<cRefPattern n="section" matchPattern="(\w+)"
-replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
-<p>This pointer pattern extracts section.</p>
-</cRefPattern>
-<!-- <state unit="chapter" delim="."/>
-<state unit="section"/>
-</refsDecl>
-<refsDecl doctype="TEI.2">
- -->
-</refsDecl>
-<refsDecl xml:id="CTS">
-  <citeStructure match="/TEI/text/body" use="@xml:base">
-    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
-  </citeStructure>
+<refsDecl n="default" default="true">
+  <citeStructure match="/TEI/text/body/div/div" use="@n" unit="section" />
 </refsDecl>
 </encodingDesc>
 <profileDesc>
@@ -91,10 +78,10 @@ replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"
 </revisionDesc>
 </teiHeader>
 <text xml:lang="grc">
-<body xml:base="urn:cts:greekLit:tlg0007.tlg083.perseus-grc4">
+<body>
 <pb xml:id="v.2.p.198"/>
 <div n="urn:cts:greekLit:tlg0007.tlg083.perseus-grc4" type="edition" xml:lang="grc">
-<div n="0" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg083.perseus-grc4" type="textpart">
+<div n="0" subtype="section" type="textpart">
 <p rend="indent">
 <milestone n="242e" unit="stephpage" xml:id="stephpage-242e"/>περὶ ἀρετῆς, ὦ Κλέα, γυναικῶν οὐ τὴν
 αὐτὴν τῷ Θουκυδίδῃ <note anchored="true" place="inline" resp="editor" xml:lang="lat">
@@ -150,7 +137,7 @@ replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"
 <milestone n="243e" unit="stephpage" xml:id="stephpage-243e"/> τῶν κοινῶν οὐ χεῖρόν ἐστι
 προϊστορῆσαι. </p>
 </div>
-<div n="1" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg083.perseus-grc4" type="textpart">
+<div n="1" subtype="section" type="textpart">
 <head>Τρωιάδες</head>
 <p rend="indent">τῶν ἀπʼ Ἰλίου περὶ τὴν ἅλωσιν ἐκφυγόντων οἱ πλεῖστοι χειμῶνι χρησάμενοι, καὶ διʼ
 ἀπειρίαν τοῦ πλοῦ καὶ ἄγνοιαν τῆς θαλάττης ἀπενεχθέντες εἰς τὴν Ἰταλίαν καὶ περὶ τὸν Θύμβριν ποταμὸν
@@ -169,7 +156,7 @@ replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"
 εὐμενῶς καὶ φιλανθρώπως προσδεχομένων, ἠγάπησαν τὸ πραχθὲν ὑπὸ τῶν γυναικῶν καὶ συγκατῴκησαν
 <milestone n="15" unit="tlnum"/> αὐτόθι τοῖς Λατίνοις.</p>
 </div>
-<div n="2" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg083.perseus-grc4" type="textpart">
+<div n="2" subtype="section" type="textpart">
 <head>Φωκίδες</head>
 <p rend="indent">τὸ δὲ τῶν Φωκίδων ἐνδόξου μὲν οὐ τετύχηκε <milestone n="244b" unit="stephpage" xml:id="stephpage-244b"/> συγγραφέως, οὐδενὸς δὲ τῶν γυναικείων ἔλαττον εἰς ἀρετήν ἐστι,
 μαρτυρούμενον ἱεροῖς τε μεγάλοις, ἃ δρῶσι Φωκεῖς ἔτι νῦν περὶ Ὑάμπολιν, καὶ δόγμασι <milestone n="20" unit="tlnum"/> παλαιοῖς, ὧν τὸ μὲν καθʼ ἕκαστον τῆς πράξεως ἐν τῷ Δαϊφάντου βίῳ γέγραπται, τὸ
@@ -194,7 +181,7 @@ Dinsius</note> ἀπαντήσαντας <milestone n="5" unit="tlnum"/> τοῖ
 <q>ἀπόνοιαν</q> οἱ Ἕλληνες ὠνόμασαν· ἑορτὴν δʼ ἐκ πασῶν μεγίστην <milestone n="244e" unit="stephpage" xml:id="stephpage-244e"/> τὰ Ἐλαφηβόλια μέχρι νῦν τῇ Ἀρτέμιδι τῆς νίκης ἐκείνης ἐν Ὑαμπόλιδι
 τελοῦσιν. </p>
 </div>
-<div n="3" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg083.perseus-grc4" type="textpart">
+<div n="3" subtype="section" type="textpart">
 <head>Χῖαι</head>
 <p rend="indent">Χῖοι Λευκωνίαν ἐπῴκισαν <note anchored="true" place="inline" resp="editor" xml:lang="lat">
 <foreign xml:lang="grc">ἐπώ̀κισαν</foreign> X: <foreign xml:lang="grc">ἐπῴκησαν</foreign>
@@ -227,7 +214,7 @@ Dinsius</note> ἀπαντήσαντας <milestone n="5" unit="tlnum"/> τοῖ
 πολεμίους, <milestone n="15" unit="tlnum"/> ἀπώσαντο τὸν Φίλιππον, οὐδενὸς δούλου τὸ παράπαν
 ἀποστάντος πρὸς αὐτόν. </p>
 </div>
-<div n="4" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg083.perseus-grc4" type="textpart">
+<div n="4" subtype="section" type="textpart">
 <head>Ἀργεῖαι</head>
 <p rend="indent">οὐδενὸς δʼ ἧττον ἔνδοξόν ἐστι τῶν κοινῇ διαπεπραγμένων γυναιξὶν ἔργων ὁ πρὸς
 Κλεομένη περὶ Ἄργους ἀγών, ὃν ἠγωνίσαντο, Τελεσίλλης τῆς ποιητρίας <milestone n="20" unit="tlnum"/>
@@ -259,7 +246,7 @@ Dinsius</note> ἀπαντήσαντας <milestone n="5" unit="tlnum"/> τοῖ
 κελεύοντα πώγωνα δεῖν ἐχούσας συναναπαύεσθαι τοῖς ἀνδράσι τὰς γεγαμημένας <pb xml:id="v.2.p.206"/>
 </p>
 </div>
-<div n="5" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg083.perseus-grc4" type="textpart">
+<div n="5" subtype="section" type="textpart">
 <head>Περσίδες</head>
 <p rend="indent">
 <milestone n="246a" unit="stephpage" xml:id="stephpage-246a"/>Πέρσας Ἀστυάγου βασιλέως καὶ Μήδων
@@ -274,7 +261,7 @@ Dinsius</note> ἀπαντήσαντας <milestone n="5" unit="tlnum"/> τοῖ
 ὄντα, περικάμψαι τὴν πόλιν ἀεὶ καὶ μὴ παρελθεῖν ἀλλʼ ἀποστερῆσαι τῆς δωρεᾶς τὰς γυναῖκας. Ἀλέξανδρος
 δὲ καὶ δὶς εἰσῆλθε καὶ ταῖς κυούσαις διπλοῦν ἔδωκε. </p>
 </div>
-<div n="6" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg083.perseus-grc4" type="textpart">
+<div n="6" subtype="section" type="textpart">
 <head>Κέλται</head>
 <p rend="indent">Κελτοῖς, πρὶν ὑπερβαλεῖν Ἄλπεις καὶ, κατοικῆσαι <milestone n="20" unit="tlnum"/>
 τῆς Ἰταλίας ἣν νῦν νέμονται χώραν, στάσις ἐμπεσοῦσα <milestone n="246c" unit="stephpage" xml:id="stephpage-246c"/> δεινὴ καὶ δυσκατάπαυστος εἰς πόλεμον ἐμφύλιον προῆλθεν. αἱ δὲ γυναῖκες ἐν
@@ -286,7 +273,7 @@ Dinsius</note> ἀπαντήσαντας <milestone n="5" unit="tlnum"/> τοῖ
 50</note>
 <milestone n="5" unit="tlnum"/> καὶ στρατηγοὺς εἶναι δικαστάς ἂν δὲ Καρχηδόνιοι <milestone n="246d" unit="stephpage" xml:id="stephpage-246d"/>Κελτοῖς ἐγκαλῶσι, τὰς Κελτῶν γυναῖκας. </p>
 </div>
-<div n="7" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg083.perseus-grc4" type="textpart">
+<div n="7" subtype="section" type="textpart">
 <head>Μήλιαι</head>
 <p rend="indent">Μήλιοι γῆς χρῄζοντες ἀμφιλαφοῦς Νυμφαῖον ἡγεμόνα τῆς ἀποικίας ἐποιήσαντο, νέον
 ἄνδρα καὶ κάλλει, διαφέροντα· τοῦ δὲ <note anchored="true" place="inline" resp="editor" xml:lang="lat">
@@ -312,7 +299,7 @@ Dinsius</note> ἀπαντήσαντας <milestone n="5" unit="tlnum"/> τοῖ
 σιωπὴν καὶ τὸ θάρσος, καὶ τὸ <milestone n="15" unit="tlnum"/> μηδεμίαν ἐν πολλαῖς μηδʼ ἄκουσαν ὑπὸ
 δειλίας κακὴν γενέσθαι. </p>
 </div>
-<div n="8" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg083.perseus-grc4" type="textpart">
+<div n="8" subtype="section" type="textpart">
 <head>Τυρρηνίδες</head>
 <p rend="indent">Τυρρηνῶν τοίνυν τῶν Λῆμνον καὶ Ἴμβρον κατασχόντων, ἁρπασάντων δὲ Βραυρωνόθεν τὰς
 Ἀθηναίων γυναῖκας, ἐγένοντο παῖδες, οὓς ἐξήλασαν <milestone n="20" unit="tlnum"/>Ἀθηναῖοι
@@ -349,7 +336,7 @@ Dinsius</note> καὶ πόλεως ἀποίκους Λακεδαιμονίων
 <foreign xml:lang="grc">αὑτοὺς</foreign>?</note> Ἀθηναίοις τε διὰ τὰς μητέρας κατὰ γένος προσήκειν
 καὶ Σπαρτιατῶν ἀποίκους <milestone n="15" unit="tlnum"/> εἶναι. </p>
 </div>
-<div n="9" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg083.perseus-grc4" type="textpart">
+<div n="9" subtype="section" type="textpart">
 <head>Λύκιαι</head>
 <p rend="indent">τὸ δʼ ἐν Λυκίᾳ γενέσθαι λεγόμενον μυθῶδες μέν ἐστιν, ἔχει δέ τινα φήμην ὁμοῦ <note anchored="true" place="inline" resp="editor" xml:lang="lat">
 <foreign xml:lang="grc">ὁμοῦ</foreign>] <foreign xml:lang="grc">ὅμως</foreign> M</note> μαρτυροῦσαν.
@@ -387,7 +374,7 @@ Dinsius</note> καὶ πόλεως ἀποίκους Λακεδαιμονίων
 διέφθαρτο παντάπασι, τῆς γῆς πικρᾶς γενομένης· μέχρι οὗ τὰς γυναῖκας αἰδεσθεὶς δεομένας <milestone n="10" unit="tlnum"/> εὔξατο τῷ Ποσειδῶνι τὴν ὀργὴν ἀφεῖναι. διὸ καὶ νόμος ἦν τοῖς Ξανθίοις μὴ
 πατρόθεν ἀλλʼ ἀπὸ μητέρων χρηματίζειν. </p>
 </div>
-<div n="10" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg083.perseus-grc4" type="textpart">
+<div n="10" subtype="section" type="textpart">
 <head>Σαλματίδες</head>
 <p rend="indent">
 <milestone n="248e" unit="stephpage" xml:id="stephpage-248e"/>Ἀννίβα δὲ τοῦ Βάρκα, πρὶν ἐπὶ Ῥωμαίους
@@ -417,7 +404,7 @@ Dinsius</note> καὶ πόλεως ἀποίκους Λακεδαιμονίων
 παραχρῆμα μὲν διέφυγον, ὕστερον δὲ πέμψαντες ἱκετηρίαν εἰς τὴν πόλιν ὑπʼ αὐτοῦ κατήχθησαν, ἀδείας
 καὶ φιλανθρωπίας τυχόντες. </p>
 </div>
-<div n="11" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg083.perseus-grc4" type="textpart">
+<div n="11" subtype="section" type="textpart">
 <milestone n="20" unit="tlnum"/>
 <head>Μιλήσιαι</head>
 <p rend="indent">τὰς Μιλησίων ποτὲ παρθένους δεινὸν πάθος καὶ ἀλλόκοτον κατέσχεν, ἐκ δή τινος αἰτίας
@@ -433,7 +420,7 @@ Dinsius</note> καὶ πόλεως ἀποίκους Λακεδαιμονίων
 δεινότατα τῶν ὄντων, θάνατον καὶ πόνον, ἀδεῶς ἐχούσας αἰσχροῦ φαντασίαν μὴ ὑπομεῖναι μηδʼ ἐνεγκεῖν
 αἰσχύνην μετὰ θάνατον ἐσομένην.</p>
 </div>
-<div n="12" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg083.perseus-grc4" type="textpart">
+<div n="12" subtype="section" type="textpart">
 <head>Κεῖαι</head>
 <note anchored="true" place="inline" resp="editor" xml:lang="lat">
 <foreign xml:lang="grc">κειαι. Κείων</foreign> Cobetus: <foreign xml:lang="grc">κίαι.
@@ -449,7 +436,7 @@ Dinsius</note> καὶ πόλεως ἀποίκους Λακεδαιμονίων
 κεφάλαιον δὲ τῆς εὐταξίας τῶν γυναικῶν, <milestone n="249e" unit="stephpage" xml:id="stephpage-249e" /> τὸ μήτε μοιχείαν μήτε φθορὰν ἀνέγγυον ἐτῶν ἑπτακοσίων μνημονεύεσθαι παρʼ αὐτοῖς γενομένην. <pb xml:id="v.2.p.215"/>
 </p>
 </div>
-<div n="13" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg083.perseus-grc4" type="textpart">
+<div n="13" subtype="section" type="textpart">
 <head>Φωκίδες</head>
 <p rend="indent">τῶν ἐν Φωκεῦσι τυράννων κατειληφότων Δελφοὺς καὶ τὸν ἱερὸν κληθέντα πόλεμον Θηβαίων
 πολεμούντων πρὸς αὐτούς, αἱ περὶ τὸν Διόνυσον γυναῖκες, ἃς Θυιάδας ὀνομάζουσιν, ἐκμανεῖσαι καὶ
@@ -461,7 +448,7 @@ Dinsius</note> καὶ πόλεως ἀποίκους Λακεδαιμονίων
 ἄλλας ἐγίγνοντο θεραπεύουσαι <milestone n="15" unit="tlnum"/> καὶ τροφὴν προσφέρουσαι· τέλος δὲ
 πείσασαι τοὺς ἄνδρας ἐπηκολούθησαν αὐταῖς ἄχρι τῶν ὅρων ἀσφαλῶς προπεμπομέναις. </p>
 </div>
-<div n="14" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg083.perseus-grc4" type="textpart">
+<div n="14" subtype="section" type="textpart">
 <head>Οὐαλερία καὶ Κλοιλία</head>
 <p rend="indent">
 <milestone n="250a" unit="stephpage" xml:id="stephpage-250a"/>Ταρκύνιον Σούπερβον, ἕβδομον ἀπὸ
@@ -506,7 +493,7 @@ Dinsius</note> καὶ πόλεως ἀποίκους Λακεδαιμονίων
 ἱερᾶς λεγομένης, ἣν οἱ μὲν <milestone n="25" unit="tlnum"/> τῆς Κλοιλίας οἱ δὲ τῆς Οὐαλερίας
 λέγουσιν εἶναι. </p>
 </div>
-<div n="15" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg083.perseus-grc4" type="textpart">
+<div n="15" subtype="section" type="textpart">
 <head>Μίκκα καὶ Μεγιστώ</head>
 <p rend="indent">Ἀριστότιμος Ἠλείοις ἐπαναστὰς τύραννος ἴσχυε μὲν διʼ Ἀντιγόνου τοῦ βασιλέως, ἐχρῆτο
 δὲ τῇ δυνάμει <pb xml:id="v.2.p.218"/>
@@ -651,7 +638,7 @@ idem</note> τῆς δὲ νεωτέρας δεομένης αὐτῇ παρε�
 ἀναγράψομεν, οὐδὲν οἰόμενοι τῆς κατὰ χρόνον τάξεως δεῖσθαι τὴν ὑποκειμένην ἱστορίαν. <pb xml:id="v.2.p.225"/>
 </p>
 </div>
-<div n="16" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg083.perseus-grc4" type="textpart">
+<div n="16" subtype="section" type="textpart">
 <head>Πιερία</head>
 <p rend="indent">τῶν εἰς Μίλητον ἀφικομένων Ἰώνων στασιάσαντες ἔνιοι πρὸς τοὺς Νείλεω παῖδας,
 ἀπεχώρησαν εἰς Μυοῦντα κἀκεῖ κατῴκουν, πολλὰ κακὰ πάσχοντες ὑπὸ τῶν Μιλησίων· ἐπολέμουν γὰρ αὐτοῖς
@@ -678,7 +665,7 @@ Cobetus</note> οὐ μὴν ἀκήρυκτος ἦν <note anchored="true" pla
 τοὺς ἄνδρας αὐτῶν, ὡς Φρύγιος ἠράσθη Πιερίας. <pb xml:id="v.2.p.226"/>
 </p>
 </div>
-<div n="17" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg083.perseus-grc4" type="textpart">
+<div n="17" subtype="section" type="textpart">
 <head>Πολυκρίτη</head>
 <p rend="indent">Ναξίοις καὶ Μιλησίοις συνέστη πόλεμος διὰ τὴν Ὑψικρέοντος τοῦ Μιλησίου γυναῖκα
 Νέαιραν. αὕτη γὰρ ἠράσθη Προμέδοντος Ναξίου καὶ συνέπλευσεν, ὃς ἦν μὲν ξένος τοῦ Ὑψικρέοντος,
@@ -720,7 +707,7 @@ Cobetus</note> οὐ μὴν ἀκήρυκτος ἦν <note anchored="true" pla
 </note> πρὸς τοὺς Μιλησίους διελύθησαν. <pb xml:id="v.2.p.228"/>
 </p>
 </div>
-<div n="18" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg083.perseus-grc4" type="textpart">
+<div n="18" subtype="section" type="textpart">
 <head>Λαμψάκη</head>
 <p rend="indent">
 <milestone n="255a" unit="stephpage" xml:id="stephpage-255a"/> ἐκ Φωκαίας τοῦ Κοδριδῶν γένους ἦσαν
@@ -755,7 +742,7 @@ Cobetus</note> τοὺς <milestone n="255d" unit="stephpage" xml:id="stephpage-
 παρῃτήσατο, παῖδας δὲ τῶν τεθνηκότων καὶ γυναῖκας ἠξίωσε <milestone n="255e" unit="stephpage" xml:id="stephpage-255e"/> κομίσασθαι· καὶ ταῦτα προθύμως οὐδὲν ἀδικήσαντες ἐξέπεμψαν, καὶ τῇ Λαμψάκῃ
 πρότερον ἡρωικὰς τιμὰς ἀποδιδόντες ὕστερον ὡς θεῷ θύειν ἐψηφίσαντο καὶ <milestone n="20" unit="tlnum"/> διατελοῦσιν οὕτω θύοντες. </p>
 </div>
-<div n="19" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg083.perseus-grc4" type="textpart">
+<div n="19" subtype="section" type="textpart">
 <head> Ἀρεταφίλα</head>
 <p rend="indent">Ἀρεταφίλα δʼ ἡ Κυρηναία παλαιὰ μὲν οὐ γέγονεν ἀλλʼ ἐν τοῖς Μιθριδατικοῖς καιροῖς,
 ἀρετὴν δὲ καὶ πρᾶξιν ἐνάμιλλον τῇ βουλῇ τῶν ἡρωίδων παρέσχεν. ἦν δὲ θυγάτηρ μὲν Αἰγλάτορος Φαιδίμου
@@ -841,7 +828,7 @@ Turnebus</note> καὶ Δάφνιν οἰκέτην παρορμήσας ἀπ�
 </note> τὸν <milestone n="15" unit="tlnum"/> λοιπὸν χρόνον ἐν ἱστοῖς ἡσυχίαν ἄγουσα μετὰ τῶν φίλων
 καὶ οἰκείων διετέλεσεν. </p>
 </div>
-<div n="20" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg083.perseus-grc4" type="textpart">
+<div n="20" subtype="section" type="textpart">
 <head>Κάμμα</head>
 <p rend="indent">ἦσαν ἐν Γαλατίᾳ δυνατώτατοι τῶν τετραρχῶν καί τι καὶ κατὰ γένος προσήκοντες
 ἀλλήλοις Σινάτος τε καὶ Σινόριξ. <note anchored="true" place="inline" resp="editor" xml:lang="lat">
@@ -880,7 +867,7 @@ Turnebus</note> καὶ Δάφνιν οἰκέτην παρορμήσας ἀπ�
 φορεῖον ἑσπέρας ἀπέθανεν. ἡ δὲ Κάμμα <milestone n="10" unit="tlnum"/> διενεγκοῦσα τὴν νύκτα καὶ
 πυθομένη τέλος ἔχειν ἐκεῖνον, εὐθύμως καὶ ἱλαρῶς κατέστρεψεν. </p>
 </div>
-<div n="21" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg083.perseus-grc4" type="textpart">
+<div n="21" subtype="section" type="textpart">
 <head>Στρατονίκη.</head>
 <p rend="indent">παρέσχε δʼ ἡ Γαλατία καὶ Στρατονίκην τὴν <milestone n="258d" unit="stephpage" xml:id="stephpage-258d"/>Δηιοτάρου καὶ Χιομάραν τὴν Ὀρτιάγοντος, ἀξίας μνήμης γυναῖκας· ἡ μὲν οὖν
 Στρατονίκη δεόμενον <milestone n="15" unit="tlnum"/> γνησίων παίδων ἐπὶ διαδοχῇ τῆς βασιλείας
@@ -891,7 +878,7 @@ Turnebus</note> καὶ Δάφνιν οἰκέτην παρορμήσας ἀπ�
 καὶ μεγαλοπρεπῶς. <pb xml:id="v.2.p.237"/>
 </p>
 </div>
-<div n="22" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg083.perseus-grc4" type="textpart">
+<div n="22" subtype="section" type="textpart">
 <head>Χιομάρα</head>
 <p rend="indent">Χιομάραν δὲ συνέβη τὴν Ὀρτιάγοντος αἰχμάλωτον <milestone n="258e" unit="stephpage" xml:id="stephpage-258e"/> γενέσθαι μετὰ τῶν ἄλλων γυναικῶν, ὅτε Ῥωμαῖοι καὶ Γναῖος ἐνίκησαν μάχῃ
 τοὺς ἐν Ἀσίᾳ Γαλάτας. ὁ δὲ λαβὼν αὐτὴν ταξίαρχος ἐχρήσατο τῇ <milestone n="5" unit="tlnum"/> τύχῃ
@@ -907,7 +894,7 @@ Turnebus</note> καὶ Δάφνιν οἰκέτην παρορμήσας ἀπ�
 ἡ πίστις,</q> <q>ναί</q> εἶπεν <q>ἀλλὰ κάλλιον ἕνα μόνον ζῆν ἐμοὶ συγγεγενημένον.</q> <milestone n="20" unit="tlnum"/> ταύτῃ μὲν ὁ Πολύβιός φησι διὰ λόγων ἐν Σάρδεσι γενόμενος θαυμάσαι τό τε φρόνημα καὶ
 τὴν σύνεσιν.</p>
 </div>
-<div n="23" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg083.perseus-grc4" type="textpart">
+<div n="23" subtype="section" type="textpart">
 <head>Γυναίων Περγαμηνῶν</head>
 <p rend="indent">
 <milestone n="259a" unit="stephpage" xml:id="stephpage-259a"/>ἐπεὶ δὲ Μιθριδάτης ἑξήκοντα Γαλατῶν
@@ -942,7 +929,7 @@ Turnebus</note> καὶ Δάφνιν οἰκέτην παρορμήσας ἀπ�
 παιδίσκης φανείσης· ἔτι δὲ μᾶλλον ὡς ἔοικε τὴν αἰτίαν γνοὺς ἐρωτικὴν οὖσαν ἐπεκλάσθη καὶ συνεχώρησεν
 ἀνελέσθαι καὶ θάψαι τὸν νεκρὸν ἐσθῆτα καὶ κόσμον ἐκ τῶν ἐκείνου λαβοῦσαν. </p>
 </div>
-<div n="24" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg083.perseus-grc4" type="textpart">
+<div n="24" subtype="section" type="textpart">
 <milestone n="10" unit="tlnum"/>
 <head>Τιμόκλεια</head>
 <p rend="indent">Θεαγένης ὁ Θηβαῖος, Ἐπαμεινώνδᾳ καὶ Πελοπίδᾳ καὶ τοῖς ἀρίστοις ἀνδράσι τὴν αὐτὴν
@@ -1002,7 +989,7 @@ Turnebus</note>
 τε καὶ πάντας, ὅσοι κατὰ γένος αὐτῇ προσήκοντες εὑρέθησαν. <pb xml:id="v.2.p.242"/>
 </p>
 </div>
-<div n="25" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg083.perseus-grc4" type="textpart">
+<div n="25" subtype="section" type="textpart">
 <head>Ἐρυξώ</head>
 <p rend="indent">Βάττου τοῦ ἐπικληθέντος Εὐδαίμονος υἱὸς Ἀρκεσίλαος <milestone n="260e" unit="stephpage" xml:id="stephpage-260e"/> ἦν οὐδὲν ὅμοιος τῷ πατρὶ τοὺς τρόπους· καὶ γὰρ ζῶντος
 ἔτι περὶ τὴν οἰκίαν περιθεὶς ἐπάλξεις ὑπὸ τοῦ πατρὸς ἐζημιώθη ταλάντῳ· καὶ τελευτήσαντος <milestone n="5" unit="tlnum"/> ἐκείνου, τοῦτο μὲν <note anchored="true" place="inline" resp="editor" xml:lang="lat">
@@ -1053,7 +1040,7 @@ Cobetus</note> πρὸς τὴν φιλοφροσύνην τῆς <milestone n="
 μετρίως ἀπεδέξατο τήν τε σωφροσύνην καὶ τὴν ἀνδρείαν τῆς γυναικός· δώροις δὲ τιμήσας καὶ θεραπείᾳ
 βασιλικῇ τόν τε Πολύαρχον καὶ τὰς γυναῖκας εἰς Κυρήνην ἀπέστειλεν. </p>
 </div>
-<div n="26" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg083.perseus-grc4" type="textpart">
+<div n="26" subtype="section" type="textpart">
 <head>Ξενοκρίτη.</head>
 <p rend="indent">
 <milestone n="261e" unit="stephpage" xml:id="stephpage-261e"/> οὐχ ἧττον δʼ ἄν τις ἀγάσαιτο τὴν
@@ -1113,7 +1100,7 @@ verbis: <foreign xml:lang="grc">ἐν τούτοις δὲ καὶ γυνή τι
 κεχαρισμένην ἢ πρέπουσαν ἐκείνῃ τιμὴν ἔσεσθαι. <pb xml:id="v.2.p.247"/>
 </p>
 </div>
-<div n="27" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg083.perseus-grc4" type="textpart">
+<div n="27" subtype="section" type="textpart">
 <head>Πύθεω γυνή</head>
 <p rend="indent">λέγεται δὲ καὶ τὴν Πύθεω τοῦ κατὰ Ξέρξην γυναῖκα σοφὴν γενέσθαι καὶ χρηστήν. αὐτὸς
 μὲν γὰρ ὁ Πύθης ὡς ἔοικε χρυσείοις ἐντυχὼν μετάλλοις καὶ ἀγαπήσας τὸν ἐξ αὐτῶν πλοῦτον οὐ μετρίως

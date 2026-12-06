@@ -55,12 +55,6 @@
 </fileDesc>
 
 <encodingDesc>
-	<refsDecl n="CTS">
-		<cRefPattern n="section" matchPattern="(\w+)"
-			replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">           
-			<p>This pointer pattern extracts section</p>
-		</cRefPattern>
-	</refsDecl>
 
 <!--<refsDecl doctype="TEI.2">
 <state unit="text"/>
@@ -70,10 +64,8 @@
 <state unit="text"/>
 <state unit="page"/>
 </refsDecl>-->
-<refsDecl xml:id="CTS">
-  <citeStructure match="/TEI/text/body" use="@xml:base">
-    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
-  </citeStructure>
+<refsDecl n="default" default="true">
+  <citeStructure match="/TEI/text/body/div/div" use="@n" unit="section" />
 </refsDecl>
 </encodingDesc>
 
@@ -99,7 +91,7 @@
 
 </teiHeader>
 	<text xml:lang="grc">
-		<body xml:base="urn:cts:greekLit:tlg0059.tlg020.perseus-grc2">
+		<body>
 			<div n="urn:cts:greekLit:tlg0059.tlg020.perseus-grc2" type="edition" xml:lang="grc"> 
 			<div type="textpart" subtype="section" resp="perseus" n="203">	
 		     <p><said who="#Σωκράτης"><milestone n="203" resp="Stephanus" unit="page"/><milestone unit="section" resp="Stephanus" n="203a"/>ἐπορευόμην μὲν ἐξ Ἀκαδημείας εὐθὺ Λυκείου τὴν ἔξω τείχους ὑπʼ αὐτὸ τὸ τεῖχος· ἐπειδὴ δʼ ἐγενόμην κατὰ τὴν πυλίδα ᾗ ἡ Πάνοπος κρήνη, ἐνταῦθα συνέτυχον Ἱπποθάλει τε τῷ Ἱερωνύμου καὶ Κτησίππῳ τῷ Παιανιεῖ καὶ ἄλλοις μετὰ τούτων νεανίσκοις ἁθρόοις συνεστῶσι. καί με προσιόντα ὁ Ἱπποθάλης ἰδών, <said who="#Ἱπποθάλης" direct="false">ὦ Σώκρατες,</said> ἔφη, <said who="#Ἱπποθάλης" direct="false">ποῖ δὴ πορεύῃ καὶ <milestone unit="section" resp="Stephanus" n="203b"/> πόθεν;</said>

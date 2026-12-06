@@ -54,22 +54,12 @@
       </fileDesc>
 
      <encodingDesc>
-        <refsDecl n="CTS">
-           <cRefPattern n="line" matchPattern="(\\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body//tei:l[@n=\'$1\'])">
-              <p>This pointer pattern extracts line</p>
-           </cRefPattern>
-        </refsDecl>
-        <refsDecl>
-           <refState unit="line"/>
-        </refsDecl>
         <!--<refsDecl>
 	<refState n="chunk" unit="card"/>
       </refsDecl>-->
-          <refsDecl xml:id="CTS">
-       <citeStructure match="/TEI/text/body" use="@xml:base" n="chunk">
-         <citeStructure unit="line" delim=":" match=".//l" use="@n"/>
-       </citeStructure>
-     </refsDecl>
+          <refsDecl n="default" default="true">
+<citeStructure unit="line" match="/TEI/text/body//l" use="@n"/>
+          </refsDecl>
 </encodingDesc>
 
       <profileDesc>
@@ -91,7 +81,7 @@
 
   </teiHeader>
   <text xml:lang="grc">
-      <body xml:base="urn:cts:greekLit:tlg0013.tlg001.perseus-grc2">
+      <body>
          <div n="urn:cts:greekLit:tlg0013.tlg001.perseus-grc2" type="edition" xml:lang="grc">
          <head>Εἲς Διώνυσον</head>
             <l n="1">

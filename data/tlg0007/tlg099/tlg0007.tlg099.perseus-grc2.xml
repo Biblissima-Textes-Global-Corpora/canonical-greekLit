@@ -60,16 +60,8 @@
 </correction>
 </editorialDecl><p>The following text is encoded in accordance with EpiDoc standards and with the CTS/CITE
 Architecture</p>
-<refsDecl n="CTS">
-<cRefPattern n="section" matchPattern="(\w+)"
-replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
-<p>This pointer pattern extracts section.</p>
-</cRefPattern>
-</refsDecl>
-<refsDecl xml:id="CTS">
-  <citeStructure match="/TEI/text/body" use="@xml:base">
-    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
-  </citeStructure>
+<refsDecl n="default" default="true">
+  <citeStructure match="/TEI/text/body/div/div" use="@n" unit="section" />
 </refsDecl>
 </encodingDesc>
 <profileDesc>
@@ -86,10 +78,10 @@ replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"
 </revisionDesc>
 </teiHeader>
 <text xml:lang="grc">
-<body xml:base="urn:cts:greekLit:tlg0007.tlg099.perseus-grc2">
+<body>
 <div n="urn:cts:greekLit:tlg0007.tlg099.perseus-grc2" type="edition" xml:lang="grc">
     <pb xml:id="v.3.p.291"/>
-<div n="1" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg099.perseus-grc2" type="textpart">
+<div n="1" subtype="section" type="textpart">
 <p rend="indent">
 <gap reason="lost"/>
 <milestone n="498a" unit="stephpage" xml:id="stephpage-498a"/> ὑπομένει<note anchored="true"
@@ -137,7 +129,7 @@ resp="editor" xml:lang="lat">
 n="498d" unit="stephpage" xml:id="stephpage-498d"/>
 </p>
 </div>
-<div n="2" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg099.perseus-grc2" type="textpart">
+<div n="2" subtype="section" type="textpart">
 <p rend="indent">παντοίως;<note anchored="true" place="inline" resp="editor" xml:lang="lat">
 <foreign xml:lang="grc">παντοίως</foreign> W: <foreign xml:lang="grc">πάντως</foreign>
 </note> ἡ κακία διατίθησι πάντας ἀνθρώπους, <milestone n="10" unit="tlnum"/> αὐτοτελής τις οὖσα τῆς
@@ -160,7 +152,7 @@ unit="tlnum"/> τριχῶν λαβέσθαι ἢ τὸν μηρὸν κροῦ�
 βιαιοτέρα. <pb xml:id="v.3.p.293"/>
 </p>
 </div>
-<div n="3" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg099.perseus-grc2" type="textpart">
+<div n="3" subtype="section" type="textpart">
 <p rend="indent">αἱ πόλεις δήπουθεν, ὅταν ἔκδοσιν ναῶν ἢ κολοσσῶν προγράφωσιν, ἀκροῶνται τῶν
 τεχνιτῶν ἁμιλλωμένων περὶ τῆς ἐργολαβίας καὶ λόγους<note anchored="true" place="inline"
 resp="editor" xml:lang="lat">
@@ -212,7 +204,7 @@ resp="editor" xml:lang="lat">
 Βακτριανῶν δʼ ὄρνιθες νεκροὺς <pb xml:id="v.3.p.295"/> ἐσθίουσι κατὰ νόμους, ὅταν μακαρίου τέλους
 τυγχάνωσιν.</q> </p>
 </div>
-<div n="4" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg099.perseus-grc2" type="textpart">
+<div n="4" subtype="section" type="textpart">
 <p rend="indent">τίνας οὖν ταῦτα κακοδαίμονας ποιεῖ; τοὺς ἀνάνδρους καὶ ἀλογίστους, τοὺς ἀτρίπτους
 <note anchored="true" place="inline" resp="editor" xml:lang="lat">
 <foreign xml:lang="grc">ἀτρίπτους</foreign> W: <foreign xml:lang="grc">ἀθρέπτους</foreign>
@@ -237,7 +229,7 @@ place="unspecified" resp="editor" xml:lang="lat">
 ἑαυτῷ</foreign>
 </note> ὅκως τὰ προσπίπτοντα ἔξωθεν ὀδυρτὰ ποιήσῃ. </p>
 </div>
-<div n="5" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg099.perseus-grc2" type="textpart">
+<div n="5" subtype="section" type="textpart">
 <p rend="indent">ἆρʼ οὖν ἡ κακία τοιοῦτον ὥστε τῆς τύχης δεῖσθαι πρὸς κακοδαιμονίας ἀπεργασίαν;
 πόθεν; οὐ τραχὺ καὶ δυσχείμερον ἐπαίρεται πέλαγος, οὐ λῃστῶν <milestone n="25" unit="tlnum"/>
 ἐνοδίοις διαζώννυσιν ἐνέδραις ἐρήμους ὑπωρείας, οὐ νέφη χαλαζοβόλα πεδίοις περιρρήγνυσι <pb

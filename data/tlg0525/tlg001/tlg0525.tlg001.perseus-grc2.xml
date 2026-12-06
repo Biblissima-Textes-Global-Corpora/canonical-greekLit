@@ -52,32 +52,12 @@
 </sourceDesc>
 </fileDesc>
 <encodingDesc>
-    <refsDecl n="CTS">
-        <cRefPattern matchPattern="(\w+).(\w+).(\w+)"
-            replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
-            <p>This pointer pattern extracts book and chapter and section</p>
-        </cRefPattern>
-        <cRefPattern matchPattern="(\w+).(\w+)"
-            replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
-            <p>This pointer pattern extracts book and chapter</p>
-        </cRefPattern>
-        <cRefPattern matchPattern="(\w+)"
-            replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
-            <p>This pointer pattern extracts book</p>
-        </cRefPattern></refsDecl>
     
-<refsDecl>
-<refState unit="book"/>
-    <refState unit="chapter"/>
-    <refState unit="section"/>
-</refsDecl>
     
-<refsDecl xml:id="CTS">
-  <citeStructure match="/TEI/text/body" use="@xml:base">
-    <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
-      <citeStructure unit="chapter" delim="." match="div[@subtype='chapter']" use="@n">
-        <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
-      </citeStructure>
+<refsDecl n="default" default="true">
+  <citeStructure match="/TEI/text/body/div/div" use="@n" unit="book">
+    <citeStructure match="./div" use="@n" unit="chapter" delim=".">
+      <citeStructure match="./div" use="@n" unit="section" delim="." />
     </citeStructure>
   </citeStructure>
 </refsDecl>
@@ -99,7 +79,7 @@
 </teiHeader>
     
 <text xml:lang="grc">
-<body xml:base="urn:cts:greekLit:tlg0525.tlg001.perseus-grc2">
+<body>
     <div n="urn:cts:greekLit:tlg0525.tlg001.perseus-grc2" type="edition" xml:lang="grc">
 <div type="textpart" subtype="book" n="1">
 <head>Ἀττικά</head>

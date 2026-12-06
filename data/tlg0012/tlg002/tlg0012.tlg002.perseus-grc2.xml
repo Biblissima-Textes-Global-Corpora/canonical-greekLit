@@ -58,40 +58,16 @@
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
-         <refsDecl n="CTS">
-            <cRefPattern n="line" matchPattern="(\w+).(\w+)"
-               replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']//tei:l[@n='$2'])">
-               <p>This pointer pattern extracts Book and Line</p>
-            </cRefPattern>
-            <cRefPattern n="book" matchPattern="(\w+)"
-               replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
-               <p>This pointer pattern extracts Book</p>
-            </cRefPattern>
+         <refsDecl n="default" default="true">
+           <citeStructure match="/TEI/text/body/div/div" use="@n" unit="book">
+             <citeStructure match=".//l" use="@n" unit="line" delim="." />
+           </citeStructure>
          </refsDecl>
-         <refsDecl>
-            <refState delim="." unit="book" />
-            <refState unit="card" />
-         </refsDecl>
-         <refsDecl>
-            <refState unit="book" delim="." />
-            <refState unit="line" />
-         </refsDecl>
-         <refsDecl xml:id="CTS">
-            <citeStructure match="/TEI/text/body" use="@xml:base">
-               <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
-                  <citeStructure unit="card" delim="." match="milestone[@unit='card']" use="@n"
-                     n="chunk" />
-               </citeStructure>
-            </citeStructure>
-         </refsDecl>
-
-         <refsDecl xml:id="CTS-card">
-            <citeStructure match="/TEI/text/body" use="@xml:base">
-               <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
-                  <citeStructure unit="card" delim=":" match="milestone[@unit='card']"
+         <refsDecl n="book">
+<citeStructure unit="book" match="/TEI/text/body/div/div[@subtype='book']" use="@n">
+                  <citeStructure unit="card" delim=":" match="dap:self-closing(milestone[@unit='card'])"
                      use="@n" n="chunk" />
                </citeStructure>
-            </citeStructure>
          </refsDecl>
       </encodingDesc>
       <profileDesc>
@@ -111,7 +87,7 @@
       </revisionDesc>
    </teiHeader>
    <text xml:lang="grc">
-      <body xml:base="urn:cts:greekLit:tlg0012.tlg002.perseus-grc2">
+      <body>
          <div n="urn:cts:greekLit:tlg0012.tlg002.perseus-grc2" type="edition" xml:lang="grc">
             <div n="1" type="textpart" subtype="book">
                <milestone n="1" unit="card" ed="p" />

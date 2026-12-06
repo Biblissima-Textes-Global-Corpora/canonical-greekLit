@@ -60,19 +60,11 @@
 <p>optical character recognition</p>
 </correction>
 </editorialDecl>
-    <refsDecl n="CTS">
-        <cRefPattern n="section" matchPattern="(\w+)"
-            replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
-            <p>This pointer pattern extracts section.</p>
-        </cRefPattern>
-    </refsDecl>
 <!-- <refsDecl doctype="TEI.2">
 <state unit="section" n="chunk"/>
 </refsDecl>-->
-<refsDecl xml:id="CTS">
-  <citeStructure match="/TEI/text/body" use="@xml:base">
-    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
-  </citeStructure>
+<refsDecl n="default" default="true">
+  <citeStructure match="/TEI/text/body/div/div" use="@n" unit="section" />
 </refsDecl>
 </encodingDesc>
 <profileDesc>
@@ -86,13 +78,13 @@
 </teiHeader>
 
 <text xml:lang="grc">
-<body xml:base="urn:cts:greekLit:tlg0062.tlg058.perseus-grc3">
+<body>
 <div n="urn:cts:greekLit:tlg0062.tlg058.perseus-grc3" type="edition" xml:lang="grc">
 <pb n="v.6.p.172"/>
 <head>ΥΠΕΡ ΤΟΥ ΕΝ ΤΗ ΠΡΟΣΑΓΟΡΕΥΣΕΙ
 ΠΤΑΙΣΜΑΤΟΣ</head>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg058.perseus-grc3" n="1"><p> Χαλεπὸν μὲν ἄνθρωπον ὄντα δαίμονός τινος ἐπήρειαν
+<div type="textpart" subtype="section" n="1"><p> Χαλεπὸν μὲν ἄνθρωπον ὄντα δαίμονός τινος ἐπήρειαν
 διαφυγεῖν, πολὺ δὲ χαλεπώτερον ἀπολογίαν
 εὑρεῖν παραλόγου καὶ δαιμονίου πταίσματος, ἅπερ
 ἀμφότερα νῦν ἐμοὶ συμβέβηκεν, ὃς ἀφικόμενος
@@ -116,7 +108,7 @@
 εἰς οὕτως εὔφημον εὐχὴν ὀλισθούσης.
 </p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg058.perseus-grc3" n="2"><p> Ἀρχόμενος μὲν οὖν τῆς γραφῆς πάνυ ἀπόρῳ
+<div type="textpart" subtype="section" n="2"><p> Ἀρχόμενος μὲν οὖν τῆς γραφῆς πάνυ ἀπόρῳ
 ἐντεύξεσθαι ᾤμην τῷ προβλήματι, προϊόντι δὲ
 
 <pb n="v.6.p.174"/>
@@ -151,7 +143,7 @@
 <pb n="v.6.p.176"/>
 </p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg058.perseus-grc3" n="3"><p> Πρῶτος δ’ αὐτὸ Φιλιππίδης ὁ ἡμεροδρομήσας
+<div type="textpart" subtype="section" n="3"><p> Πρῶτος δ’ αὐτὸ Φιλιππίδης ὁ ἡμεροδρομήσας
 λέγεται ἀπὸ Μαραθῶνος ἀγγέλλων τὴν νίκην
 εἰπεῖν πρὸς τοὺς ἄρχοντας καθημένους καὶ πεφροντικότας
 ὑπὲρ τοῦ τέλους τῆς μάχης, Χαίρετε,
@@ -167,7 +159,7 @@
 διέμεινεν ἀπ' αὐτῶν ἀρξάμενος τῶν πραγμάτων.
 </p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg058.perseus-grc3" n="4"><p> Ἀλλ' ὁ θαυμαστὸς Πλάτων, ἀνὴρ ἀξιόπιστος
+<div type="textpart" subtype="section" n="4"><p> Ἀλλ' ὁ θαυμαστὸς Πλάτων, ἀνὴρ ἀξιόπιστος
 νομοθέτης τῶν τοιούτων, τὸ μὲν χαίρειν κελεύειν
 καὶ πάνυ ἀποδοκιμάζει ὡς μοχθηρὸν ὂν καὶ οὐδὲν
 σπουδαῖον ἐμφαῖνον, τὸ δ’ εὖ πράττειν ἀντ' αὐτοῦ
@@ -179,7 +171,7 @@
 δεξιοῖς πρέπον.
 </p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg058.perseus-grc3" n="5"><p> Ὁ μέν γε θεσπέσιος Πυθαγόρας, εἰ καὶ μηδὲν
+<div type="textpart" subtype="section" n="5"><p> Ὁ μέν γε θεσπέσιος Πυθαγόρας, εἰ καὶ μηδὲν
 αὐτὸς ἴδιον ἡμῖν καταλιπεῖν τῶν αὐτοῦ ἠξίωσεν,
 ὅσον Ὀκέλλῳ
 <note xml:lang="mul" n="6.176.2">Ὀκέλλῳ two late MSS. and Aldinus: ὀκέλῳ Ω: ὀκέκλῳ other MSS. (ὁκέκλῳ Γ).</note>
@@ -213,7 +205,7 @@
 ἐστι.
 </p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg058.perseus-grc3" n="6"><p> Καὶ τί σοι τοὺς παλαιοὺς λέγω, ὅπου καὶ
+<div type="textpart" subtype="section" n="6"><p> Καὶ τί σοι τοὺς παλαιοὺς λέγω, ὅπου καὶ
 Ἐπίκουρος ἀνὴρ πάνυ χαίρων τῷ χαίρειν καὶ τὴν
 ἡδονὴν πρὸ ἁπάντων αἱρούμενος ἐν ταῖς σπουδαιοτέραις
 ἐπιστολαῖς (εἰσὶ δὲ αὗται ὀλίγαι) καὶ
@@ -247,7 +239,7 @@
 αὐτῆς τὸ ὑγιαίνειν προτακτέον τῶν ἄλλων ἀγαθῶν.
 </p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg058.perseus-grc3" n="7"><p> Μυρία δὲ καὶ ἄλλα ἔκ τε ποιητῶν καὶ συγγραφέων
+<div type="textpart" subtype="section" n="7"><p> Μυρία δὲ καὶ ἄλλα ἔκ τε ποιητῶν καὶ συγγραφέων
 καὶ φιλοσόφων καταδεῖξαί σοι ἔχων, προτιμώντων
 τὸ ὑγιαίνειν, τοῦτο μὲν παραιτήσομαι,
 ὡς μὴ εἰς ἀπειροκαλίαν τινὰ μειρακιώδη ἐκπέσῃ
@@ -257,7 +249,7 @@
 προσγράψαι καλῶς ἔχειν ὑπέλαβον.
 </p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg058.perseus-grc3" n="8"><p> Ὅτε Ἀλέξανδρος τὴν ἐν Ἰσσῷ μάχην ἀγωνιεῖσθαι
+<div type="textpart" subtype="section" n="8"><p> Ὅτε Ἀλέξανδρος τὴν ἐν Ἰσσῷ μάχην ἀγωνιεῖσθαι
 ἔμελλεν, ὡς Εὐμένης ὁ Καρδιανὸς
 <note xml:lang="mul" n="6.180.2">Καρδιανὸς Solanus: Σαρδιανὸς MSS.</note>
  ἐν τῇ
@@ -277,7 +269,7 @@
 μάχης ἤδη μοι ὑπέσχηται.
 </p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg058.perseus-grc3" n="9"><p> Ἀντίοχος δὲ ὁ σωτὴρ ὅτε τοῖς Γαλάταις συνάπτειν
+<div type="textpart" subtype="section" n="9"><p> Ἀντίοχος δὲ ὁ σωτὴρ ὅτε τοῖς Γαλάταις συνάπτειν
 ἔμελλεν, ἔδοξεν ὄναρ ἐπιστάντα οἱ τὸν
 Ἀλέξανδρον κελεύειν σύνθημα πρὸ τῆς μάχης
 παραδοῦναι τῇ στρατιᾷ τὸ ὑγιαίνειν, καὶ ὑπὸ
@@ -287,7 +279,7 @@
 νίκην ἐνίκησεν.
 </p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg058.perseus-grc3" n="10"><p> Καὶ Πτολεμαῖος δὲ ὁ Λάγου Σελεύκῳ ἐπιστέλλων
+<div type="textpart" subtype="section" n="10"><p> Καὶ Πτολεμαῖος δὲ ὁ Λάγου Σελεύκῳ ἐπιστέλλων
 σαφῶς ἀνέστρεψε τὴν τάξιν ἐν ἀρχῇ μὲν τῆς
 ἐπιστολῆς ὑγιαίνειν αὐτὸν προσειπών, ἐπὶ τέλει
 δὲ ἀντὶ τοῦ ἐρρῶσθαι ὑπογράψας τὸ χαίρειν, ὡς
@@ -295,7 +287,7 @@
 φησιν.
 </p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg058.perseus-grc3" n="11"><p> Ἄξιον δὲ καὶ Πύρρου τοῦ Ἠπειρώτου μνησθῆναι,
+<div type="textpart" subtype="section" n="11"><p> Ἄξιον δὲ καὶ Πύρρου τοῦ Ἠπειρώτου μνησθῆναι,
 ἀνδρὸς μετὰ Ἀλέξανδρον τὰ δεύτερα ἐν
 στρατηγίαις ἐνεγκαμένου καὶ μυρίας τροπὰς τῆς
 τύχης ἐνεγκόντος. οὗτος τοίνυν ἀεὶ θεοῖς εὐχόμενος
@@ -308,7 +300,7 @@
 ἁπάντων ἀγαθῶν, ἔστ' ἂν τοῦ ὑγιαίνειν μόνον ἀπῇ.
 </p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg058.perseus-grc3" n="12"><p> Ναί, φησίν τις, ἀλλὰ νῦν ἑκάστου καιρὸς ἴδιος
+<div type="textpart" subtype="section" n="12"><p> Ναί, φησίν τις, ἀλλὰ νῦν ἑκάστου καιρὸς ἴδιος
 ὑφ' ἡμῶν ἀποδέδεικται,
 <note xml:lang="mul" n="6.182.2">ἀποδέδεικται τάχα ἂν εἰπῃ τις. σὺ δὲ . . . Ν.</note>
  σὺ δὲ τοῦτον ἐναλλάξας,
@@ -334,7 +326,7 @@
 καὶ οὐ συνεύχεται μόνον ἀλλὰ καὶ παραγγέλλει.
  τί δ’;</p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg058.perseus-grc3" n="13"><p>οὐχὶ καὶ ἐν τῷ τῶν ἐντολῶν βιβλίῳ, ὃ ἀεὶ
+<div type="textpart" subtype="section" n="13"><p>οὐχὶ καὶ ἐν τῷ τῶν ἐντολῶν βιβλίῳ, ὃ ἀεὶ
 παρὰ βασιλέως λαμβάνετε, τοῦτο πρῶτον ὑμῖν ἐστι
 παράγγελμα, τῆς ὑγιείας τῆς ὑμετέρας αὐτῶν
 ἐπιμελεῖσθαι; καὶ μάλ' εἰκότως· οὐδὲν γὰρ ἂν
@@ -345,13 +337,13 @@
 ἀμείβεσθε.
 </p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg058.perseus-grc3" n="14"><p> Καὶ ταῦτα πάντα εἶπον οὐχ ὡς ἐκ προνοίας
+<div type="textpart" subtype="section" n="14"><p> Καὶ ταῦτα πάντα εἶπον οὐχ ὡς ἐκ προνοίας
 ἀφελὼν μὲν τὸ χαίρειν, ἐπιτηδεύσας δὲ ἀντ'
 αὐτοῦ εἰπεῖν τὸ ὑγιαίνειν, ἀλλ’ ὡς τοῦτο μὲν
 ἄκων παθών—ἢ γελοῖος γ' ἂν ἦν ξενίζων καὶ τοὺς
  καιροὺς τῶν προσαγορεύσεων ἐναλλάττων.</p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg058.perseus-grc3" n="15"><p>χάριν
+<div type="textpart" subtype="section" n="15"><p>χάριν
 δὲ ὁμολογῶ τοῖς θεοῖς, ὅτι μοι τὸ σφάλμα εἰς
 ἄλλο μακρῷ αἰσιώτερον περιετράπη καὶ εἰς τὸ
 ἄμεινον παρώλισθον, καὶ τάχα τῆς Ὑγιείας ἢ
@@ -364,7 +356,7 @@
 ἐν τῷ μακρῷ βίῳ ταραχθεὶς ὅμοιον;
 </p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg058.perseus-grc3" n="16"><p> Εἰ δὲ δεῖ καὶ ἀνθρωπίνην τινὰ ὑπὲρ τοῦ γεγονότος
+<div type="textpart" subtype="section" n="16"><p> Εἰ δὲ δεῖ καὶ ἀνθρωπίνην τινὰ ὑπὲρ τοῦ γεγονότος
 ἀπολογίαν εἰπεῖν, οὐδὲν ξένον, εἰ πάνυ ἐσπουδακὼς
 ἐπὶ τοῖς ἀρίστοις ὑπὸ σοῦ γνωρίζεσθαι ἐκ τῆς
 ἄγαν ἐπιθυμίας εἰς τοὐναντίον διαταραχθεὶς ἐνέπεσον.
@@ -375,7 +367,7 @@
 μὲν προωθοῦντες, οἱ δὲ ἐν τῇ τάξει τῆς προσαγορεύσεως
  μὴ μένοντες.</p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg058.perseus-grc3" n="17"><p>σὺ δ’ εὖ οἶδ’ ὅτι κἂν οἱ
+<div type="textpart" subtype="section" n="17"><p>σὺ δ’ εὖ οἶδ’ ὅτι κἂν οἱ
 ἄλλοι εἰς ἄνοιαν ἢ ἀπαιδευσίαν ἢ παραφροσύνην
 ἀναφέρωσιν τὸ πρᾶγμα, αἰδοῦς αὐτὸ σύμβολον καὶ
 ἀφελείας ἐποιήσω καὶ ψυχῆς μηδὲν ἀγοραῖον καὶ
@@ -386,7 +378,7 @@
 τρέπεσθαι.
 </p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg058.perseus-grc3" n="18"><p> Ἐπὶ γοῦν τοῦ πρώτου Σεβαστοῦ καὶ τοιόνδε
+<div type="textpart" subtype="section" n="18"><p> Ἐπὶ γοῦν τοῦ πρώτου Σεβαστοῦ καὶ τοιόνδε
 τι λέγεται γενέσθαι· ὁ μὲν ἔτυχε δίκην τινὰ
 δικάσας ὀρθῶς καὶ ἀπολύσας ἐγκλήματος τοῦ
 μεγίστου ἀδίκως συκοφαντούμενον ἄνθρωπον, ὁ
@@ -405,7 +397,7 @@
 εὔφημος καὶ αὐτή.
 </p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg058.perseus-grc3" n="19"><p> Ἔοικα δ’ ἐνταῦθα ἤδη γενόμενος εἰκότως ἄλλο
+<div type="textpart" subtype="section" n="19"><p> Ἔοικα δ’ ἐνταῦθα ἤδη γενόμενος εἰκότως ἄλλο
 τι φοβήσεσθαι, μή τισι δόξω ἐξεπίτηδες ἡμαρτηκέναι,
 ὡς τὴν ἀπολογίαν ταύτην συγγράψαιμι.
 καὶ εἴη γε, ὦ φίλτατε Ἀσκληπιέ, τοιοῦτον

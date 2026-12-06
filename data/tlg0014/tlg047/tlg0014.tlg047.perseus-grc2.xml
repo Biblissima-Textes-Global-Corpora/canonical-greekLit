@@ -47,24 +47,12 @@
 			</sourceDesc>
 		</fileDesc>
 		<encodingDesc>
-			<refsDecl n="CTS">
-				<cRefPattern n="section"
-					matchPattern="(\w+)"
-					replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
-					<p>This pointer pattern extracts section</p>
-				</cRefPattern>
-			</refsDecl>
-			<refsDecl>
-				<refState unit="section"/>
-			</refsDecl>
 			<editorialDecl>
 				<quotation marks="none"/>
 			</editorialDecl>
-				<refsDecl xml:id="CTS">
-		  <citeStructure match="/TEI/text/body" use="@xml:base">
-		    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
-		  </citeStructure>
-		</refsDecl>
+				<refsDecl n="default" default="true">
+				  <citeStructure match="/TEI/text/body/div/div" use="@n" unit="section" />
+				</refsDecl>
 </encodingDesc>
 		<profileDesc>
 			<langUsage>
@@ -81,7 +69,7 @@
 	</teiHeader>
 	
 	<text xml:lang="grc">
-		<body xml:base="urn:cts:greekLit:tlg0014.tlg047.perseus-grc2">
+		<body>
 			<div n="urn:cts:greekLit:tlg0014.tlg047.perseus-grc2" type="edition" xml:lang="grc"> 
 <div type="textpart" subtype="section" n="1"><p rend="indent">καλῶς μοι δοκοῦσιν οἱ νόμοι ἔχειν, ὦ ἄνδρες δικασταί, οἱ ὑπόλοιπον ἀγῶνα ἀποδόντες ταῖς δίκαις <add>τὸν</add> τῶν ψευδομαρτυρίων, ἵνα, εἴ τις μάρτυρας τὰ ψευδῆ μαρτυροῦντας παρασχόμενος ἢ προκλήσεις μὴ γενομένας ἢ μαρτυρίας παρὰ τὸν νόμον μαρτυρηθείσας ἐξηπάτησεν τοὺς δικαστάς, μηδὲν αὐτῷ πλέον γένηται, ἀλλʼ ἐπισκηψάμενος ταῖς μαρτυρίαις ὁ ἀδικηθεὶς καὶ εἰσελθὼν ὡς ὑμᾶς καὶ ἐπιδείξας περὶ τοῦ πράγματος τοὺς μάρτυρας τὰ ψευδῆ μεμαρτυρηκότας, παρά τε τούτων δίκην λάβῃ καὶ τὸν προβαλόμενον ὑπόδικον ἔχῃ τῶν κακοτεχνιῶν.</p></div> 
 <div type="textpart" subtype="section" n="2"><p>καὶ διὰ τοῦτο τῷ μὲν διώκοντι ἐλάττω ἐποίησαν τὰ ἐπιτίμια, ἐὰν ἡττηθῇ, ἵνα μὴ διὰ τὸ πλῆθος ἀποτρέπωνται διώκειν τοὺς μάρτυρας τῶν ψευδομαρτυρίων οἱ ἀδικούμενοι, τῷ δὲ φεύγοντι μεγάλας ἐπέθηκαν τιμωρίας, ἐὰν ἁλῶσιν καὶ δόξωσιν ὑμῖν τὰ ψευδῆ μεμαρτυρηκέναι.</p></div> 

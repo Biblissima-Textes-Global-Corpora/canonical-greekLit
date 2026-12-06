@@ -55,29 +55,10 @@
   <refState unit="type"/>
   <refState unit="number"/>
  </refsDecl>-->
-  <refsDecl n="CTS">
-    <cRefPattern n="number"
-                 matchPattern="(\w+).(\w+).(\w+)"
-                 replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
-        <p>This pointer pattern extracts book and type and number.</p>
-    </cRefPattern>
-    <cRefPattern n="type"
-                 matchPattern="(\\w+).(\\w+)"
-                 replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
-        <p>This pointer pattern extracts book and type.</p>
-    </cRefPattern>
-    <cRefPattern n="book"
-                 matchPattern="(\\w+)"
-                 replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
-        <p>This pointer pattern extracts book.</p>
-    </cRefPattern>
-</refsDecl>
-<refsDecl xml:id="CTS">
-  <citeStructure match="/TEI/text/body" use="@xml:base">
-    <citeStructure unit="book" delim=":" match="div[@type='edition']/div[@subtype='book']" use="@n">
-      <citeStructure unit="type" delim="." match="div[@subtype='type']" use="@n">
-        <citeStructure unit="number" delim="." match="div[@subtype='number']" use="@n"/>
-      </citeStructure>
+<refsDecl n="default" default="true">
+  <citeStructure match="/TEI/text/body/div/div" use="@n" unit="book">
+    <citeStructure match="./div" use="@n" unit="type" delim=".">
+      <citeStructure match="./div" use="@n" unit="number" delim="." />
     </citeStructure>
   </citeStructure>
 </refsDecl>
@@ -113,7 +94,7 @@
 </teiHeader>
     
 <text xml:lang="grc">
-<body xml:base="urn:cts:greekLit:tlg1799.tlg001.perseus-grc2">
+<body>
 <div n="urn:cts:greekLit:tlg1799.tlg001.perseus-grc2" type="edition" xml:lang="grc">
 <div type="textpart" subtype="book" n="1">
 <div type="textpart" subtype="type" n="def">

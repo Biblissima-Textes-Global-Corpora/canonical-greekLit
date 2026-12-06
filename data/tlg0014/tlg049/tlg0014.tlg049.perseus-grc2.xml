@@ -47,24 +47,12 @@
 			</sourceDesc>
 		</fileDesc>
 		<encodingDesc>
-			<refsDecl n="CTS">
-				<cRefPattern n="section"
-					matchPattern="(\w+)"
-					replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
-					<p>This pointer pattern extracts section</p>
-				</cRefPattern>
-			</refsDecl>
-			<refsDecl>
-				<refState unit="section"/>
-			</refsDecl>
 			<editorialDecl>
 				<quotation marks="none"/>
 			</editorialDecl>
-				<refsDecl xml:id="CTS">
-		  <citeStructure match="/TEI/text/body" use="@xml:base">
-		    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
-		  </citeStructure>
-		</refsDecl>
+				<refsDecl n="default" default="true">
+				  <citeStructure match="/TEI/text/body/div/div" use="@n" unit="section" />
+				</refsDecl>
 </encodingDesc>
 		<profileDesc>
 			<langUsage>
@@ -81,7 +69,7 @@
 	</teiHeader>
 	
 	<text xml:lang="grc">
-		<body xml:base="urn:cts:greekLit:tlg0014.tlg049.perseus-grc2">
+		<body>
 			<div n="urn:cts:greekLit:tlg0014.tlg049.perseus-grc2" type="edition" xml:lang="grc">
 			<div type="textpart" subtype="section" n="1"><p rend="indent">μηδενὶ ὑμῶν ἄπιστον γενέσθω, ὦ ἄνδρες δικασταί, εἰ Τιμόθεος ὀφείλων ἀργύριον τῷ πατρὶ τῷ ἐμῷ φεύγει νῦν ὑπʼ ἐμοῦ ταύτην τὴν δίκην. ἀλλʼ ἐπειδὰν ὑμᾶς ἀναμνήσω τόν τε καιρὸν ἐν ᾧ τὸ συμβόλαιον ἐγένετο, καὶ τὰ συμβάντα τούτῳ ἐν ἐκείνῳ τῷ χρόνῳ, καὶ εἰς ὅσην ἀπορίαν κατέστη οὗτος, τότε ἡγήσεσθε τὸν μὲν πατέρα τὸν ἐμὸν βέλτιστον γενέσθαι περὶ Τιμόθεον, τοῦτον δὲ οὐ μόνον ἀχάριστον εἶναι, ἀλλὰ καὶ ἀδικώτατον πάντων ἀνθρώπων, </p></div> 
 <div type="textpart" subtype="section" n="2"><p>ὅς γε τυχὼν παρὰ τοῦ πατρὸς τοῦ ἐμοῦ ὅσων ἐδεήθη καὶ λαβὼν ἀργύριον ἀπὸ τῆς τραπέζης, ἐν πολλῇ ἀπορίᾳ ὢν κἀν κινδύνοις τοῖς μεγίστοις καθεστηκὼς περὶ τῆς ψυχῆς, οὐ μόνον οὐκ ἀπέδωκε χάριν, ἀλλὰ καὶ τὸ δοθὲν ἀποστερεῖ με. καίτοι σφαλέντος μὲν τούτου ἀπώλλυτο καὶ τῷ πατρὶ τῷ ἐμῷ τὸ συμβόλαιον· οὔτε γὰρ ἐπʼ ἐνεχύρῳ οὔτε μετὰ μαρτύρων ἔδωκεν· σωθέντος δὲ ἐπὶ τούτῳ ἐγίγνετο, ὁπότε βούλοιτο εὐπορήσας ἡμῖν ἀποδοῦναι.</p></div> 

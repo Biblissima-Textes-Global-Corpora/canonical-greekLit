@@ -60,19 +60,11 @@
 <p>optical character recognition</p>
 </correction>
 </editorialDecl>
-    <refsDecl n="CTS">
-        <cRefPattern n="section" matchPattern="(\w+)"
-            replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
-            <p>This pointer pattern extracts section.</p>
-        </cRefPattern>
-    </refsDecl>
 <!-- <refsDecl doctype="TEI.2">
 <state unit="section" n="chunk"/>
 </refsDecl>-->
-<refsDecl xml:id="CTS">
-  <citeStructure match="/TEI/text/body" use="@xml:base">
-    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
-  </citeStructure>
+<refsDecl n="default" default="true">
+  <citeStructure match="/TEI/text/body/div/div" use="@n" unit="section" />
 </refsDecl>
 </encodingDesc>
 <profileDesc>
@@ -86,11 +78,11 @@
 </teiHeader>
 
 <text xml:lang="grc">
-<body xml:base="urn:cts:greekLit:tlg0062.tlg055.perseus-grc3">
+<body>
 <div n="urn:cts:greekLit:tlg0062.tlg055.perseus-grc3" type="edition" xml:lang="grc">
 <pb n="v.6.p.88"/>
 <head>ΤΑ ΠΡΟΣ ΚΡΟΝΟΝ</head>
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg055.perseus-grc3" n="1">
+<div type="textpart" subtype="section" n="1">
 <sp><speaker>ΙΕΡΕΥΣ</speaker><p> Ὦ Κρόνε, σὺ γὰρ ἔοικας ἄρχειν τό γε νῦν εἶναι
 καὶ σοὶ τέθυται καὶ κεκαλλιέρηται παρ’ ἡμῶν, τί
 ἂν μάλιστα ἐπὶ τῶν ἱερῶν αἰτήσας λάβοιμι παρὰ
@@ -114,7 +106,7 @@
 
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg055.perseus-grc3" n="2">
+<div type="textpart" subtype="section" n="2">
 <sp><speaker>ΚΡΟΝΟΣ</speaker><p> Ὁρᾷς; οὐ κατ’ ἐμὲ τοῦτο ᾔτησας. οὐ γὰρ
 ἐμὸν διανέμειν τὰ τοιαῦτα. ὥστε μὴ ἄχθου, εἰ
 ἀτυχήσειας αὐτῶν, ἀλλ’ αἴτει παρὰ τοῦ Διός,
@@ -140,7 +132,7 @@
 μεγάλα δὲ ἐκεῖνα, τὸν πλοῦτον καὶ τὸ χρυσίον, ὁ
 Ζεὺς διαδίδωσιν οἷς ἂν ἐθέλῃ.</p></sp></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg055.perseus-grc3" n="3">
+<div type="textpart" subtype="section" n="3">
 <sp><speaker>ΙΕΡΕΥΣ</speaker><p> Ἀλλ’ οὐδ’ ἐκεῖνος, ὦ Κρόνε, ῥᾳδίως καὶ
 προχείρως. ἐγὼ γ’ οὖν ἤδη ἀπηγόρευκα αἰτῶν
 μεγάλῃ τῇ φωνῇ, ὁ δ’ οὐκ ἐπαΐει τὸ παράπαν,
@@ -153,7 +145,7 @@
 ἢ ἀνδρογύνοις τοῖς πλείστοις αὐτῶν. πλὴν τά γε
 σοὶ δυνατὰ ἐθέλω εἰδέναι τίνα ταῦτά ἐστιν.</p></sp></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg055.perseus-grc3" n="4">
+<div type="textpart" subtype="section" n="4">
 <sp><speaker>ΚΡΟΝΟΣ</speaker><p> Οὐ μικρὰ ὅλως οὐδὲ παντάπασιν εὐκαταφρόνητα
 ὡς πρὸς τὴν δύναμιν ἐξετάζεσθαι τῆς συμπάσης
 ἀρχῆς—εἰ μή σοί γε μικρὸν δοκεῖ τὸ νικᾶν κυβεύοντα
@@ -191,7 +183,7 @@
 ὡς ἐμοῦ πρὸς οὐδὲν δεδιξομένου σε τῇ αἰγίδι καὶ
 τῷ κεραυνῷ.</p></sp></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg055.perseus-grc3" n="5">
+<div type="textpart" subtype="section" n="5">
 <sp><speaker>ΙΕΡΕΥΣ</speaker><p> Ἀλλ’, ὦ Τιτάνων ἄριστε, τῶν μὲν τοιούτων οὐ
 δέομαι, σὺ δὲ ἀλλ’ ἐκεῖνό μοι ἀπόκριναι, ὃ μάλιστα
 ἐπόθουν εἰδέναι, καί μοι ἢν εἴπῃς αὐτό, ἱκανὴν
@@ -223,7 +215,7 @@
 καὶ οἱ ἄλλοι ἅπαντες ἄνθρωποι σχεδὸν ταῦτα
 πεπιστεύκασι περὶ σοῦ.</p></sp></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg055.perseus-grc3" n="6">
+<div type="textpart" subtype="section" n="6">
 <sp><speaker>ΚΡΟΝΟΣ</speaker><p> Οἴει γὰρ τὸν ποιμένα ἐκεῖνον, τὸν ἀλαζόνα,
 ὑγιές τι περὶ ἐμοῦ εἰδέναι; σκόπει δὲ οὕτως.
 
@@ -247,7 +239,7 @@
 
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg055.perseus-grc3" n="7">
+<div type="textpart" subtype="section" n="7">
 <sp><speaker>ΙΕΡΕΥΣ</speaker><p> Τί παθὼν δέ, ὦ Κρόνε, ἀφῆκας τὴν ἀρχήν;</p></sp>
 <sp><speaker>ΚΡΟΝΟΣ</speaker><p>Ἐγώ σοι φράσω. τὸ μὲν ὅλον, γέρων ἤδη καὶ
 ποδαγρὸς ὑπὸ τοῦ χρόνου ὤν. διὸ καὶ πεπεδῆσθαί
@@ -283,7 +275,7 @@
 καὶ ἰσοτιμία πᾶσι καὶ δούλοις καὶ ἐλευθέροις.
 οὐδεὶς γὰρ ἐπ’ ἐμοῦ δοῦλος ἦν.</p></sp></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg055.perseus-grc3" n="8">
+<div type="textpart" subtype="section" n="8">
 <sp><speaker>ΙΕΡΕΥΣ</speaker><p> Ἐγὼ δέ, ὦ Κρόνε, καὶ τοῦτο εἴκαζον τὸ
 <note xml:lang="mul" n="6.98.1">τὸ add Jacobitz.</note>
  εἰς
@@ -325,7 +317,7 @@
 συντρίβουσιν ἀναιτίους ὄντας αὐτοῖς ὧν ἑκόντες
  ποιοῦσιν.</p></sp></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg055.perseus-grc3" n="9"><sp><p>ἀτὰρ εἰπέ μοι καὶ τόδε· τί δή ποτε
+<div type="textpart" subtype="section" n="9"><sp><p>ἀτὰρ εἰπέ μοι καὶ τόδε· τί δή ποτε
 ἁβρὸς οὕτω θεὸς ὢν καὶ γέρων ἐπιλεξάμενος τὸ
 ἀτερπέστατον, ὁπότε ἡ χιὼν ἐπέχει τὰ πάντα καὶ
 ὁ βορρᾶς πολὺς καὶ οὐδὲν ὅ τι οὐ πέπηγεν ὑπὸ τοῦ
@@ -356,7 +348,7 @@
 ὅσοι γ’ ἐπακοῦσαι τῶν σῶν λόγων ἄξιοι.</p></sp>
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg055.perseus-grc3" n="10">
+<div type="textpart" subtype="section" n="10">
     <head>ΚΡΟΝΟΣΟΛΩΝ</head>
 
     <p> Τάδε λέγει Κρονοσόλων ἱερεὺς καὶ προφήτης
@@ -384,7 +376,7 @@
 ὑμῖν ἄξια.
 </p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg055.perseus-grc3" n="11"><p> Ἰδὼν γάρ με σκυθρωπόν, ἐπὶ συννοίας βαδίζοντα,
+<div type="textpart" subtype="section" n="11"><p> Ἰδὼν γάρ με σκυθρωπόν, ἐπὶ συννοίας βαδίζοντα,
 ὥσπερ εἰκὸς ἦν θεόν, ἔγνω αὐτίκα τὴν αἰτίαν
 τῆς λύπης τίς ἐστί μοι, καὶ ὡς τὴν πενίαν
 δυσχεραίνοιμι οὐ κατὰ τὴν ὥραν μονοχίτων·
@@ -417,7 +409,7 @@
 δὲ ὑμῖν τῶν ἀγαθῶν. Ἀλλ’ οὐκ οἶδα, ἔφην.
  Ἐγώ, ἦ δ’ ὅς, διδάξομαί σε· κᾆτα ἀρξάμενος ἐδίδασκεν.</p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg055.perseus-grc3" n="12"><p>
+<div type="textpart" subtype="section" n="12"><p>
 εἶτα ἐπειδὴ πάντα ἠπιστάμήν, Καὶ εἰπὲ
 αὐτοῖς, ἔφη, ὅτι ἢν μὴ τοῦτο ποιῶσι, μὴ
 <note xml:lang="mul" n="6.106.1">μὴ add. Solanus.</note>
@@ -432,7 +424,7 @@
 
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg055.perseus-grc3" n="13">
+<div type="textpart" subtype="section" n="13">
     <p>1. ΝΟΜΟΙ ΠΡΩΤΟΙ</p>
     <p> Μηδένα μηδὲν μήτε ἀγοραῖον μήτε ἴδιον πράττειν
 ἐντὸς τῆς ἑορτῆς ἢ ὅσα ἐς παιδιὰν καὶ τρυφὴν
@@ -454,7 +446,7 @@
 
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg055.perseus-grc3" n="14">
+<div type="textpart" subtype="section" n="14">
     <p>2. ΝΟΜΟΙ ΔΕΥΤΕΡΟΙ</p>
     <p> Πρὸ πολλοῦ τῆς ἑορτῆς οἱ πλούσιοι γραφόντων
 μὲν ἐς πινάκιον ἑκάστου τῶν φίλων τοὔνομα,
@@ -473,7 +465,7 @@
 <p>Εἶτα περὶ δείλην ὀψίαν ἀναγινωσκέσθω μὲν
  σφίσι τὸ φιλικὸν ἐκεῖνο πινάκιον.</p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg055.perseus-grc3" n="15"><p>κατανείμαντες
+<div type="textpart" subtype="section" n="15"><p>κατανείμαντες
 δὲ αὐτοὶ κατ’ ἀξίαν ἑκάστῳ πρὶν ἥλιον δῦναι
 πεμπόντων τοῖς φίλοις. οἱ δὲ ἀποκομίζοντες μὴ
 πλείους τριῶν ἢ τεττάρων, οἱ πιστότατοι τῶν
@@ -503,7 +495,7 @@
 μάλιστα δέονται.
 </p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg055.perseus-grc3" n="16"><p> Ἀπέστω δὲ καὶ τῶν λαμβανόντων μεμψιμοιρία,
+<div type="textpart" subtype="section" n="16"><p> Ἀπέστω δὲ καὶ τῶν λαμβανόντων μεμψιμοιρία,
 καὶ τὸ πεμφθὲν ὁποῖον ἂν ᾖ, μέγα δοκείτω. οἴνου
 ἀμφορεὺς ἢ λαγὼς ἢ ὄρνις παχεῖα Κρονίων δῶρον
 μὴ δοκείτω, μηδὲ τὰς Κρονικὰς δωρεὰς εἰς γέλωτα
@@ -529,7 +521,7 @@
 
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg055.perseus-grc3" n="17">
+<div type="textpart" subtype="section" n="17">
     <p>3. ΝΟΜΟΙ ΣΥΜΠΟΤΙΚΟΙ</p>
     <p> Λούεσθαι μὲν ὁπόταν τὸ στοιχεῖον ἑξάπουν ᾖ,
 τὰ δὲ πρὸ τοῦ λουτροῦ κάρυα καὶ πεσσοὶ ἔστωσαν.</p>
@@ -549,7 +541,7 @@
 πᾶσιν.
 </p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg055.perseus-grc3" n="18"><p> Ὁ οἰνοχόος ὀξὺ δεδορκέτω ἐκ περιωπῆς ἐς
+<div type="textpart" subtype="section" n="18"><p> Ὁ οἰνοχόος ὀξὺ δεδορκέτω ἐκ περιωπῆς ἐς
 ἕκαστον, καὶ ἔλαττον ἐς τὸν δεσπότην, καὶ ἐπ’
 ὀξύτερον ἀκουέτω, καὶ κύλικες παντοῖαι. καὶ
 ἐξέστω παρέχειν, ἤν τις ἐθέλῃ, φιλοτησίαν.
@@ -580,7 +572,7 @@
 μὴ γένοιτο—καθαιρεθῇ, ἀποτρόπαιον οἷα πείσονται.</p>
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg055.perseus-grc3" n="19">
+<div type="textpart" subtype="section" n="19">
     <head>ΕΠΙΣΤΟΛΑΙ ΚΡΟΝΙΚΑΙ</head>
 <head>1. ΕΓΩ ΚΡΟΝΩΙ ΧΑΙΡΕΙΝ</head>
 <p> Ἐγεγράφειν μὲν ἤδη σοι καὶ πρότερον δηλῶν ἐν
@@ -613,7 +605,7 @@
 τις καὶ ἡμᾶς ἐνεσκεύασε παραπλησίως ἐκείνοις.
 </p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg055.perseus-grc3" n="20"><p> Καίτοι ἀκούω τῶν ποιητῶν λεγόντων ὡς τὸ
+<div type="textpart" subtype="section" n="20"><p> Καίτοι ἀκούω τῶν ποιητῶν λεγόντων ὡς τὸ
 παλαιὸν οὐ τοιαῦτα ἦν τοῖς ἀνθρώποις τὰ πράγματα
 σοῦ ἔτι μοναρχοῦντος, ἀλλ’ ἡ μὲν γῆ ἄσπορος
 καὶ ἀνήροτος ἔφυεν αὐτοῖς τὰ ἀγαθά, δεῖπνον
@@ -639,7 +631,7 @@
 μετέδοσαν ἡμῖν ποτε αὐτῶν, ἀλλ’ οὐδὲ προσβλέπειν
  τοὺς πολλοὺς ἀξιοῦσι.</p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg055.perseus-grc3" n="21"><p>ταῦτα ἡμᾶς μάλιστα ἀποπνίγει,
+<div type="textpart" subtype="section" n="21"><p>ταῦτα ἡμᾶς μάλιστα ἀποπνίγει,
 ὦ Κρόνε, καὶ ἀφόρητον ἡγούμεθα τὸ πρᾶγμα,
 τὸν μὲν ἐφ’ ἁλουργίδων κατακείμενον τοσούτοις
 ἀγαθοῖς ἐντρυφᾶν ἐρυγγάνοντα καὶ ὑπὸ τῶν συνόντων
@@ -660,7 +652,7 @@
 πολλῷ κατασαπῆναι.
 </p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg055.perseus-grc3" n="22"><p> Καὶ μὴν καὶ δειπνίζειν ἕκαστον ἄρτι μὲν
+<div type="textpart" subtype="section" n="22"><p> Καὶ μὴν καὶ δειπνίζειν ἕκαστον ἄρτι μὲν
 τέσσαρας, ἄρτι δὲ πέντε τῶν πενήτων παραλαμβάνοντας,
 μὴ μέντοι ἐς τὸν νῦν τρόπον τῶν δείπνων,
 ἀλλ’ ἐς τὸ δημοτικώτερον, ὡς ἐπ’ ἴσης μετέχειν
@@ -686,7 +678,7 @@
 δὲ ὑπὸ τοῦ γλεύκους διαρρήγνυσθαι τὴν γαστέρα;
 </p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg055.perseus-grc3" n="23"><p> Ἤν ταῦτα ἐπανορθώσῃς καὶ μετακοσμήσῃς, ὦ
+<div type="textpart" subtype="section" n="23"><p> Ἤν ταῦτα ἐπανορθώσῃς καὶ μετακοσμήσῃς, ὦ
 Κρόνε, βίον μὲν τὸν βίον, ἑορτὴν δὲ τὴν ἑορτὴν
 ἔσῃ πεποιηκώς, εἰ δὲ μή, ἐκεῖνοι μὲν ἑορταζόντων,
 ἡμεῖς δὲ καθεδούμεθα εὐχόμενοι, ἐπειδὰν λουσάμενοι
@@ -712,7 +704,7 @@
 <pb n="v.6.p.122"/>
 </p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg055.perseus-grc3" n="24"><p> Ὃ δὲ δὴ μάλιστα ἂν αὐτοὺς ἀνιάσειε, τὸ μὲν
+<div type="textpart" subtype="section" n="24"><p> Ὃ δὲ δὴ μάλιστα ἂν αὐτοὺς ἀνιάσειε, τὸ μὲν
 χρυσίον μύρμηκάς τινας οἵους τοὺς Ἰνδικοὺς ἀνορύττοντας
 ἐκ τῶν θησαυρῶν ἐκφέρειν νύκτωρ ἐς
 τὸ δημόσιον· τὴν ἐσθῆτα δὲ ὀλιγωρίᾳ τῶν
@@ -734,7 +726,7 @@
 
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg055.perseus-grc3" n="25">
+<div type="textpart" subtype="section" n="25">
     <p>2. ΚΡΟΝΟΣ ΕΜΟΙ ΤΩΙ ΤΙΜΙΩΤΑΤΩΙ ΧΑΙΡΕΙΝ</p>
     <p> Τί ταῦτα ληρεῖς, ὦ οὗτος, ἐμοὶ περὶ τῶν παρόντων
 ἐπιστέλλων καὶ ἀναδασμὸν τῶν ἀγαθῶν ποιεῖν
@@ -760,7 +752,7 @@
 καὶ ἄξια αὐτοὺς ποιεῖν, ὡς φατέ, εἰ μή τι εὔλογον
  ἐκεῖνοι πρὸς ταῦτα λέγειν ἔχωσιν.</p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg055.perseus-grc3" n="26"><p>τὸ δὲ ὅλον,
+<div type="textpart" subtype="section" n="26"><p>τὸ δὲ ὅλον,
 ἴστε οἱ πένητες ὑμεῖς ἐξηπατημένοι καὶ οὐκ ὀρθῶς
 δοξάζοντες περὶ τῶν πλουσίων, οἵ γε πανευδαίμονας
 αὐτοὺς οἴεσθε εἶναι καὶ μόνους ἡδύν τινα βιοῦν
@@ -779,7 +771,7 @@
 ἃς ἔχουσιν, πάνυ ἂν ὑμῖν φευκτέον ὁ πλοῦτος
  ἔδοξεν.</p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg055.perseus-grc3" n="27"><p>ἐπεί τοι οἴει με αὐτὸν οὕτως ἄν ποτε κορυβαντιᾶσαι,
+<div type="textpart" subtype="section" n="27"><p>ἐπεί τοι οἴει με αὐτὸν οὕτως ἄν ποτε κορυβαντιᾶσαι,
 ὡς εἰ καλὸν ἦν τὸ πλουτεῖν καὶ
 βασιλεύειν, ἀφέντα ἂν αὐτὰ καὶ παραχωρήσαντα
 ἄλλοις καθῆσθαι ἰδιωτεύοντα καὶ ἀνέχεσθαι ὑπ’
@@ -790,7 +782,7 @@
 <pb n="v.6.p.126"/>
 </p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg055.perseus-grc3" n="28"><p> Καὶ γὰρ ἃ νῦν ἐποτνιῶ πρός με, ὡς τοὺς μὲν
+<div type="textpart" subtype="section" n="28"><p> Καὶ γὰρ ἃ νῦν ἐποτνιῶ πρός με, ὡς τοὺς μὲν
 ὑῶν καὶ πλακούντων ἐμφορουμένους
 <note xml:lang="mul" n="6.126.1">After ἐμφορουμένους Aldinus has ὑμᾶς δὲ κάρδαμον ἢ θύμον ἢ κρόμμυον ἐπιτρώγοντας ἐν τῇ ἑορτῇ.</note>
  ἐν τῇ ἑορτῇ,
@@ -827,7 +819,7 @@
 οὐδὲ σὺ τῶν λαγωῶν καὶ ὑῶν.
 </p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg055.perseus-grc3" n="29"><p> Ἐῶ λέγειν ὅσα ἄλλα λυπεῖ αὐτούς—υἱὸς ἀκόλαστος
+<div type="textpart" subtype="section" n="29"><p> Ἐῶ λέγειν ὅσα ἄλλα λυπεῖ αὐτούς—υἱὸς ἀκόλαστος
 ἢ γυνὴ τοῦ οἰκέτου ἐρῶσα ἢ ἐρώμενος πρὸς
 ἀνάγκην μᾶλλον ἢ πρὸς ἡδονὴν συνών. καὶ ὅλως
 
@@ -848,7 +840,7 @@
 καὶ τὰ ἐκπώματα, ὧν οὐδὲν ὄφελος, εἰ ἀμάρτυρος
  ἡ κτῆσις εἴη.</p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg055.perseus-grc3" n="30"><p>τά γέ τοι πλεῖστα εὕροιτε ἂν
+<div type="textpart" subtype="section" n="30"><p>τά γέ τοι πλεῖστα εὕροιτε ἂν
 αὐτοὺς ὑμῶν ἕνεκα κτωμένους, οὐχ ὅπως αὐτοὶ
 χρήσωνται, ἀλλ’ ὅπως ὑμεῖς θαυμάζοιτε.</p>
 <p>Ταῦτα ὑμᾶς παραμυθοῦμαι εἰδὼς τὸν βίον
@@ -861,7 +853,7 @@
 
 </div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg055.perseus-grc3" n="31">
+<div type="textpart" subtype="section" n="31">
     <p>3. ΚΡΟΝΟΣ ΤΟΙΣ ΠΛΟΥΣΙΟΙΣ ΧΑΙΡΕΙΝ</p>
     <p> Οἱ πένητες ἔναγχος ἐπεστάλκασί μοι αἰτιώμενοι
 ὑμᾶς μὴ μεταδιδόναι σφίσιν ὧν ἔχετε, καὶ τὸ μὲν
@@ -893,7 +885,7 @@
 ἃ καλῶς ποιοῦντες ἔχετε.
 </p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg055.perseus-grc3" n="32"><p> Νὴ Δία καὶ τῶν δείπνων πέρι, ὡς συνδειπνοῖεν
+<div type="textpart" subtype="section" n="32"><p> Νὴ Δία καὶ τῶν δείπνων πέρι, ὡς συνδειπνοῖεν
 ὑμῖν—καὶ τοῦτο προσθεῖναι ἠξίουν τῇ ἐπιστολῇ,
 ὡς νῦν γε μόνους ὑμᾶς τρυφᾶν ἐπικλεισαμένους
 τὰς θύρας, εἰ δέ ποτε κἀκείνων τινὰς ἑστιᾶν διὰ
@@ -923,7 +915,7 @@
 ἅπαντες ἔχοιεν.
 </p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg055.perseus-grc3" n="33"><p> Ὁρᾶτε οὖν ὅπως μηκέτι ὑμᾶς αἰτιάσωνται, ἀλλὰ
+<div type="textpart" subtype="section" n="33"><p> Ὁρᾶτε οὖν ὅπως μηκέτι ὑμᾶς αἰτιάσωνται, ἀλλὰ
 τιμήσωσι καὶ φιλήσωσι τῶν ὀλίγων τούτων
 μεταλαμβάνοντες· ὧν ὑμῖν μὲν ἡ δαπάνη ἀνεπαίσθητος,
 ἐκείνοις δὲ ἐν καιρῷ τῆς χρείας ἡ
@@ -948,7 +940,7 @@
 νῦν ἔχετε, ἀμάρτυρος μὲν ἡ εὐδαιμονία, ἐπίφθονος
  δὲ ὁ πλοῦτος, ἀηδὴς δὲ ὁ βίος.</p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg055.perseus-grc3" n="34"><p>οὐδὲ γὰρ οὐδὲ
+<div type="textpart" subtype="section" n="34"><p>οὐδὲ γὰρ οὐδὲ
 ὁμοίως ἡδύ, οἶμαι, μόνον ἐμπίπλασθαι, ὥσπερ
 τοὺς λέοντάς φασι καὶ τοὺς μονιοὺς τῶν λύκων,
 
@@ -967,7 +959,7 @@
 καλῶς εἶχεν.
 </p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg055.perseus-grc3" n="35">
+<div type="textpart" subtype="section" n="35">
 <p> Ἐπεὶ ἐρήσομαι ὑμᾶς, εἰ μύοντες οἱ πένητες
 βαδίζοιεν—ὑποθώμεθα γὰρ οὕτως—οὐκ ἂν ὑμᾶς
 ἠνίασεν οὐκ ἔχοντας οἷς ἐπιδείξαισθε τὰς ἁλουργεῖς
@@ -993,17 +985,17 @@
  πενίαν αὐτοῖς ἀπ’ ὀλίγου τελέσματος
 φίλους οὐ μεμπτοὺς ἕξοντες.
 </p></div>
-    <div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg055.perseus-grc3" n="36">
+    <div type="textpart" subtype="section" n="36">
         <p>4. ΟΙ ΠΛΟΥΣΙΟΙ ΤΩΙ ΚΡΟΝΩΙ ΧΑΙΡΕΙΝ</p>
         <p>Πρὸς γὰρ σὲ οἴει μόνον ὑπὸ τῶν πενήτων ταῦτα γεγράφθαι, ὦ Κρόνε, οὐχὶ δὲ καὶ ὁ Ζεὺς ἤδη ἐκκεκώφηται πρὸς αὐτῶν ἀναβοώντων καὶ αὐτὰ δὴ ταῦτα τὸν ἀναδασμὸν ἀξιούντων γενέσθαι καὶ αἰτιωμένων τήν τε εἱμαρμένην ὡς ἄνισον τὴν νομὴν πεποιημένην καὶ ἡμᾶς ὅτι μηδενὸς αὐτοῖς μεταδιδόναι ἀξιοῦμεν;  ἀλλ’ οἶδεν ἐκεῖνος, ἅτε Ζεὺς ὤν, παρ’ οἷστισιν ἡ αἰτία, καὶ διὰ τοῦτο παρακούει αὐτῶν τὰ πολλά. σοὶ δὲ ὅμως ἀπολογησόμεθα, ἐπείπερ ἄρχεις γε νῦν ἡμῶν.</p>
         <p>Ἡμεῖς μὲν γὰρ ἅπαντα πρὸ ὀφθαλμῶν λαβόντες ἃ γέγραφας, ὡς καλὸν ἐπικουρεῖν ἀπὸ πολλῶν τοῖς δεομένοις καὶ ὡς ἥδιον συνεῖναι καὶ συνευωχεῖσθαι τοῖς πένησιν, ἀεὶ διετελοῦμεν οὕτω ποιοῦντες ἰσοδίαιτοι καθεστῶτες, ὡς ἂν μηδὲ τὸν συνδαίτην αὐτὸν αἰτιάσασθαί τι.</p>
     </div>
     
-    <div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg055.perseus-grc3" n="37">
+    <div type="textpart" subtype="section" n="37">
         <p>οἱ δὲ ὀλίγων ἐν ἀρχῇ δεῖσθαι φάσκοντες, ἐπειδήπερ ἅπαξ αὐτοῖς ἀνεπετάσαμεν τὰς θύρας, οὐκ ἀνίεσαν ἄλλα ἐπ’ ἄλλοις αἰτοῦντες· εἰ δὲ μὴ πάντα εὐθὺς μηδὲ πρὸς ἔπος λαμβάνοιεν, ὀργὴ καὶ μῖσος καὶ πρόχειροι αἱ βλασφημίαι. κἂν εἴ τι ἐπιψεύδοιντο ἡμῖν, ἀλλ’ οἵ γε ἀκούοντες ἐπίστευον ἂν ὡς ἀκριβῶς εἰδόσιν ἐκ τοῦ συγγεγονέναι. ὥστε δυοῖν θάτερον, ἢ μὴ διδόντα ἐχθρὸν εἶναι πάντως ἔδει ἢ πάντα προϊέμενον αὐτίκα μάλα πένεσθαι καὶ τῶν αἰτούντων καὶ αὐτὸν εἶναι. </p>
     </div>
-    <div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg055.perseus-grc3" n="38"><p>καὶ τὰ μὲν ἄλλα μέτρια· ἐν δὲ τοῖς δείπνοις αὐτοῖς ἀμελήσαντες τοῦ ἐμπίπλασθαι καὶ γαστρίζεσθαι καὶ αὐτοί, ἐπειδὰν πλεῖον τοῦ <pb n="v.6.p.136"/> ἱκανοῦ ἐμπίωσιν, ἢ παιδὸς ὡραίου μεταξὺ ἀναδόντος τὸ ἔκπωμα ἔνυξαν τὴν χεῖρα ἢ παλλακῇ ἢ γαμετῇ γυναικὶ ἐπεχείρησαν. εἶτα κατεμέσαντες τοῦ συμποσίου ἐς τὴν ὑστεραίαν λοιδοροῦνται ἡμῖν κατελθόντες, ὡς ἐδίψησαν καὶ ὡς λιμῷ συνῆσαν διηγούμενοι. καὶ εἴ σοι ταῦτα καταψεύδεσθαι αὐτῶν δοκοῦμεν, τὸν ὑμέτερον παράσιτον ἀναμνήσθητι τὸν ᾿Ιξίονα, ὃς ἀξιωθεὶς κοινῆς τραπέζης, ἀξίωμα ἔχων ἴσον ὑμῖν, τῇ Ἥρᾳ μεθυσθεὶς ἐπεχείρει ὁ γενναῖος.</p></div>
-    <div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg055.perseus-grc3" n="39">
+    <div type="textpart" subtype="section" n="38"><p>καὶ τὰ μὲν ἄλλα μέτρια· ἐν δὲ τοῖς δείπνοις αὐτοῖς ἀμελήσαντες τοῦ ἐμπίπλασθαι καὶ γαστρίζεσθαι καὶ αὐτοί, ἐπειδὰν πλεῖον τοῦ <pb n="v.6.p.136"/> ἱκανοῦ ἐμπίωσιν, ἢ παιδὸς ὡραίου μεταξὺ ἀναδόντος τὸ ἔκπωμα ἔνυξαν τὴν χεῖρα ἢ παλλακῇ ἢ γαμετῇ γυναικὶ ἐπεχείρησαν. εἶτα κατεμέσαντες τοῦ συμποσίου ἐς τὴν ὑστεραίαν λοιδοροῦνται ἡμῖν κατελθόντες, ὡς ἐδίψησαν καὶ ὡς λιμῷ συνῆσαν διηγούμενοι. καὶ εἴ σοι ταῦτα καταψεύδεσθαι αὐτῶν δοκοῦμεν, τὸν ὑμέτερον παράσιτον ἀναμνήσθητι τὸν ᾿Ιξίονα, ὃς ἀξιωθεὶς κοινῆς τραπέζης, ἀξίωμα ἔχων ἴσον ὑμῖν, τῇ Ἥρᾳ μεθυσθεὶς ἐπεχείρει ὁ γενναῖος.</p></div>
+    <div type="textpart" subtype="section" n="39">
         <p>Ταῦτ’ ἐστὶ καὶ τὰ τοιαῦτα, ὑφ’ ὧν ἡμεῖς ἐβουλευσάμεθα πρὸς τὸ λοιπὸν ἀσφαλείας τῆς ἡμετέρας ἕνεκεν μηκέτι ἐπιβατὸν αὐτοῖς ποιεῖν τὴν οἰκίαν. εἰ δὲ ἐπὶ σοῦ συνθοῖντο μετρίων δεήσεσθαι, ὥσπερ νῦν φασι, μηδὲν δὲ ὑβριστικὸν ἐν τοῖς συμποσίοις ἐργάσεσθαι, κοινωνούντων ἡμῖν καὶ συνδειπνούντων τύχῃ τῇ ἀγαθῇ. καὶ τῶν ἱματίων, ὡς σὺ κελεύεις, πέμψομεν καὶ τοῦ χρυσίου ὁπόσον οἷόν τε καὶ προσδαπανήσομεν, καὶ ὅλως οὐδὲν ἐλλείψομεν. καὶ αὐτοὶ δὲ ἀφέμενοι τοῦ κατὰ τέχνην ὁμιλεῖν ἡμῖν φίλοι ἀντὶ κολάκων καὶ παρασίτων ἔστωσαν. ὡς ἡμᾶς γε οὐδὲν ἂν αἰτιάσαιο κἀκείνων τὰ δέοντα ποιεῖν ἐθελόντων.</p>
     </div>
 </div></body></text></TEI>

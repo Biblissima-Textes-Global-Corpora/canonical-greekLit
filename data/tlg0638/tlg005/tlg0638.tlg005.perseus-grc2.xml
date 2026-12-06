@@ -50,27 +50,11 @@
         </fileDesc>
         
 <encodingDesc>
-    <refsDecl n="CTS">
-      <!--  <cRefPattern n="section" matchPattern="(\w+).(\w+).(\w+)"
-            replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
-            <p>This pointer pattern extracts book and chapter and section.</p>
-        </cRefPattern>
-        <cRefPattern n="chapter" matchPattern="(\w+).(\w+)"
-            replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
-            <p>This pointer pattern extracts book and chapter.</p>
-        </cRefPattern>-->
-        <cRefPattern n="work" matchPattern="(\w+)"
-            replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
-            <p>This pointer pattern extracts work.</p>
-        </cRefPattern>
-    </refsDecl>
 <!--<refsDecl doctype="TEI.2">
 <state unit="olpage"/>
 </refsDecl>-->
-<refsDecl xml:id="CTS">
-  <citeStructure match="/TEI/text/body" use="@xml:base">
-    <citeStructure unit="work" delim=":" match="div[@type='edition']/div[@subtype='work']" use="@n"/>
-  </citeStructure>
+<refsDecl n="default" default="true">
+  <citeStructure match="/TEI/text/body/div/div" use="@n" unit="work" />
 </refsDecl>
 </encodingDesc>
 <profileDesc>
@@ -85,9 +69,9 @@
 </teiHeader>
     
 <text xml:lang="grc">
-<body xml:base="urn:cts:greekLit:tlg0638.tlg005.perseus-grc2">
+<body>
     <div n="urn:cts:greekLit:tlg0638.tlg005.perseus-grc2" type="edition" xml:lang="grc">
-     <div type="textpart" subtype="work" xml:base="urn:cts:greekLit:tlg0638.tlg005.perseus-grc2" n="work">
+     <div type="textpart" subtype="work" n="work">
 <sp>
 <speaker>Μενεκράτης</speaker>
 <p>ἡ ὀρυχὴ τοῦ Ἰσθμοῦ καὶ σοί, Μουσώνιε, <milestone unit="Olearius_page" resp="Olearius" n="636"/> διὰ χειρός, ὥς φασι, γεγονυῖα τῷ τυράννῳ νοῦν εἶχεν Ἕλληνα. </p>

@@ -47,24 +47,12 @@
 			</sourceDesc>
 		</fileDesc>
 		<encodingDesc>
-			<refsDecl n="CTS">
-				<cRefPattern n="section"
-					matchPattern="(\w+)"
-					replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
-					<p>This pointer pattern extracts section</p>
-				</cRefPattern>
-			</refsDecl>
-			<refsDecl>
-				<refState unit="section"/>
-			</refsDecl>
 			<editorialDecl>
 				<quotation marks="none"/>
 			</editorialDecl>
-				<refsDecl xml:id="CTS">
-		  <citeStructure match="/TEI/text/body" use="@xml:base">
-		    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
-		  </citeStructure>
-		</refsDecl>
+				<refsDecl n="default" default="true">
+				  <citeStructure match="/TEI/text/body/div/div" use="@n" unit="section" />
+				</refsDecl>
 </encodingDesc>
 		<profileDesc>
 			<langUsage>
@@ -82,7 +70,7 @@
 	</teiHeader>
 	
 	<text xml:lang="grc">
-		<body xml:base="urn:cts:greekLit:tlg0014.tlg029.perseus-grc2">
+		<body>
 			<div n="urn:cts:greekLit:tlg0014.tlg029.perseus-grc2" type="edition" xml:lang="grc">
 <div type="textpart" subtype="section" n="1"><p rend="indent">εἰ μὴ πρότερόν μοι δίκης γενομένης πρὸς Ἄφοβον, ὦ ἄνδρες δικασταί, συνῄδειν πολλῷ τούτων μείζω καὶ δεινότερʼ αὐτοῦ ψευσαμένου ῥᾳδίως ἐξελέγξας διὰ τὴν περιφάνειαν τῶν ἀδικημάτων, θαυμασίως ἂν ὡς ηὐλαβούμην μὴ καὶ νῦν οὐ δυνηθῶ δεῖξαι, πῇ παρακρούεταί ποθʼ ἕκασθʼ ὑμᾶς αὐτῶν. νῦν δὲ σὺν θεοῖς εἰπεῖν, ἄνπερ ἴσοι καὶ κοινοὶ γένησθʼ ἡμῶν ἀκροαταί, πολλὰς ἐλπίδας ἔχω μηδὲν ἧττον ὑμᾶς τὴν ἀναίδειαν τὴν τούτου γνώσεσθαι τῶν πρότερον δικασάντων. καὶ ταῦτʼ εἰ μὲν ἐδεῖτο λόγου τινὸς ἢ ποικιλίας, ἔγωγε κατώκνουν ἂν τὴν ἐμαυτοῦ καταμεμφόμενος ἡλικίαν· νῦν δʼ ἁπλῶς δεῖ διδάξαι καὶ διηγήσασθαι τὰ τούτῳ πεπραγμένα περὶ ἡμῶν· ἐκ δὲ τούτων οἶμαι πᾶσιν ὑμῖν εὔγνωστον ἔσεσθαι, πότερός ποθʼ ἡμῶν ἐσθʼ ὁ πονηρός.</p></div> 
 				<div type="textpart" subtype="section" n="2"><p rend="indent">οἶδα μὲν οὖν ὅτι τὴν δίκην οὗτος εἴληχε ταύτην, οὐχὶ τῷ τὰ ψευδῆ τινʼ αὑτοῦ καταμεμαρτυρηκέναι ἐξελέγξειν πιστεύων, ἀλλʼ ἡγούμενος διὰ τὸ μέγεθος τοῦ τιμήματος τῆς δίκης, ἣν ὦφλεν, ἐμοὶ μὲν ἂν γενέσθαι τινὰ φθόνον, αὑτῷ δʼ ἔλεον. καὶ διὰ ταῦτα περὶ τῆς γεγενημένης δίκης νῦν ἀπολογεῖται, περὶ ἧς τότʼ οὐδὲν ἔσχε δίκαιον εἰπεῖν. ἐγὼ δʼ, ὦ ἄνδρες δικασταί, εἰ μὲν ἐπεπράγμην τοῦτον τὴν δίκην ἢ μηδὲν ἤθελον μέτριον συγχωρεῖν, ἠδίκουν μὲν οὐδʼ ἂν οὕτως, τὰ παρʼ ὑμῖν γνωσθέντα πραττόμενος αὐτόν, ὅμως δʼ ἂν εἶχέν τις εἰπεῖν, ὡς λίαν ὠμῶς καὶ πικρῶς ὄντα συγγενῆ τοῦτον ἐκ τῆς οὐσίας ἁπάσης ἐκβέβληκα.</p></div> 

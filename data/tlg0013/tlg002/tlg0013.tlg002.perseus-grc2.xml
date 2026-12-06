@@ -58,31 +58,18 @@
       </fileDesc>
 
       <encodingDesc>
-         <refsDecl n="CTS">
-            <cRefPattern n="line"
-                         matchPattern="(\\w+)"
-                         replacementPattern="#xpath(/tei:TEI/tei:text/tei:body//tei:l[@n=\'$1\'])">
-                <p>This pointer pattern extracts line</p>
-            </cRefPattern>
-        </refsDecl>
-         <refsDecl>
-            <refState unit="line"/>
-         </refsDecl>
          <!--  <refsDecl>
 	<state n="chunk" unit="card"/>
       </refsDecl> -->
-        <refsDecl xml:id="CTS">
-      <citeStructure match="/TEI/text/body" use="@xml:base">
-        <citeStructure use="@n" match=".//milestone[@unit='card']" delim=":" unit="card" n="chunk"/>
-        <citeStructure unit="line" delim=":" match=".//l" use="@n"/>
-      </citeStructure>
-    </refsDecl>
-
-        <refsDecl xml:id="CTS-card">
-            <citeStructure match="/TEI/text/body" use="@xml:base">
-                <citeStructure unit="card" delim=":" match="div//milestone[@unit='card']"
+        <refsDecl n="default" default="true">
+<citeStructure unit="line" match="/TEI/text/body//l" use="@n"/>
+        </refsDecl>
+        <refsDecl n="card">
+<citeStructure use="@n" match="/TEI/text/body//dap:self-closing(milestone[@unit='card'])" unit="card" n="chunk"/>
+        </refsDecl>
+        <refsDecl n="card">
+<citeStructure unit="card" match="/TEI/text/body/div//dap:self-closing(milestone[@unit='card'])"
                     use="@n" n="chunk" />
-            </citeStructure>
         </refsDecl>
 </encodingDesc>
 
@@ -106,7 +93,7 @@
 
   </teiHeader>
   <text xml:lang="grc">
-      <body xml:base="urn:cts:greekLit:tlg0013.tlg002.perseus-grc2">
+      <body>
          <div n="urn:cts:greekLit:tlg0013.tlg002.perseus-grc2" type="edition" xml:lang="grc">
          <head>Εἲς Δημήτραν</head>
          <milestone unit="card" n="1" ed="P"/>

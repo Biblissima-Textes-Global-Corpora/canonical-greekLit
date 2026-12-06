@@ -49,25 +49,13 @@
 		</fileDesc>
 		
 		<encodingDesc>
-			<refsDecl n="CTS">
-				<cRefPattern n="section"
-					matchPattern="(\w+)"
-					replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
-					<p>This pointer pattern extracts section</p>
-				</cRefPattern>
-			</refsDecl>
 			
-			<refsDecl>
-				<refState unit="section"/>
-			</refsDecl>
 			<editorialDecl>
 				<quotation marks="none"/>
 			</editorialDecl>
-				<refsDecl xml:id="CTS">
-		  <citeStructure match="/TEI/text/body" use="@xml:base">
-		    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
-		  </citeStructure>
-		</refsDecl>
+				<refsDecl n="default" default="true">
+				  <citeStructure match="/TEI/text/body/div/div" use="@n" unit="section" />
+				</refsDecl>
 </encodingDesc>
 		<profileDesc>
 			<langUsage>
@@ -85,7 +73,7 @@
 	</teiHeader>
 	
 	<text xml:lang="grc">
-		<body xml:base="urn:cts:greekLit:tlg0014.tlg012.perseus-grc2">
+		<body>
 			<div n="urn:cts:greekLit:tlg0014.tlg012.perseus-grc2" type="edition" xml:lang="grc">
 				<div type="textpart" subtype="section" n="1"><p rend="indent">Φίλιππος Ἀθηναίων τῇ βουλῇ καὶ τῷ δήμῳ χαίρειν. ἐπειδὴ πολλάκις μου πρέσβεις
 					ἀποστείλαντος, ἵνʼ ἐμμείνωμεν τοῖς ὅρκοις καὶ ταῖς ὁμολογίαις, οὐδεμίαν

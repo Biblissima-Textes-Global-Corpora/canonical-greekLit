@@ -47,31 +47,14 @@
       </sourceDesc>
 </fileDesc>
             <encodingDesc>
-                  <refsDecl n="CTS">
-                        <cRefPattern n="Section"
-                              matchPattern="(\w+).(\w+)"
-                              replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
-                              <p>This pointer pattern extracts Exordium and Section</p> 
-                        </cRefPattern>
-                        <cRefPattern n="Exordium"
-                              matchPattern="(\w+)"
-                              replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
-                              <p>This pointer pattern extracts Exordium</p>
-                        </cRefPattern>
-                  </refsDecl>
-                  <refsDecl>
-                        <refState unit="section"/>
-                  </refsDecl>
                   <editorialDecl>
                         <quotation marks="none"/>
                   </editorialDecl>
-                        <refsDecl xml:id="CTS">
-              <citeStructure match="/TEI/text/body" use="@xml:base">
-                <citeStructure match="div/div[@subtype='exordium']" use="@n" unit="exordium" delim=":">
-                  <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
-                </citeStructure>
-              </citeStructure>
-            </refsDecl>
+                        <refsDecl n="default" default="true">
+                          <citeStructure match="/TEI/text/body/div/div" use="@n" unit="Exordium">
+                            <citeStructure match="./div" use="@n" unit="Section" delim="." />
+                          </citeStructure>
+                        </refsDecl>
 </encodingDesc>
             <profileDesc>
                   <langUsage>
@@ -96,7 +79,7 @@
       </teiHeader>
       
       <text xml:lang="grc">
-            <body xml:base="urn:cts:greekLit:tlg0014.tlg062.perseus-grc2">
+            <body>
              <div n="urn:cts:greekLit:tlg0014.tlg062.perseus-grc2" type="edition" xml:lang="grc">
                    <head>Προοίμια δημηγορικά</head>
 

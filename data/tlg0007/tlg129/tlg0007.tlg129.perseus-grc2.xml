@@ -64,20 +64,13 @@
 </correction>
 </editorialDecl><p>The following text is encoded in accordance with EpiDoc standards and with the CTS/CITE
 Architecture</p>
-<refsDecl n="CTS">
-
-    <cRefPattern n="section" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"> 
-        <p>This pointer pattern extracts section.</p></cRefPattern>
-</refsDecl>
 <!-- <state unit="chapter" delim="."/>
 <state unit="section"/>
 </refsDecl>
 <refsDecl doctype="TEI.2">
  -->
-<refsDecl xml:id="CTS">
-  <citeStructure match="/TEI/text/body" use="@xml:base">
-    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
-  </citeStructure>
+<refsDecl n="default" default="true">
+  <citeStructure match="/TEI/text/body/div/div" use="@n" unit="section" />
 </refsDecl>
 </encodingDesc>
 <profileDesc>
@@ -115,10 +108,10 @@ Architecture</p>
 </revisionDesc>
 </teiHeader>
 <text xml:lang="grc">
-<body xml:base="urn:cts:greekLit:tlg0007.tlg129.perseus-grc2">
+<body>
 <pb xml:id="v.6.p.11"/>
 <div n="urn:cts:greekLit:tlg0007.tlg129.perseus-grc2" type="edition" xml:lang="grc">
-<div n="1" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg129.perseus-grc2" type="textpart">
+<div n="1" subtype="section" type="textpart">
 <p rend="indent">
 <milestone n="959a" unit="stephpage" xml:id="stephpage-959a"/>
 <milestone n="959b" unit="stephpage" xml:id="stephpage-959b"/>
@@ -149,7 +142,7 @@ unit="tlnum"/> καὶ βίαν ἀντιταττομένης καὶ ἐπαι�
 </quote></said>
 </p>
 </div>
-<div n="2" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg129.perseus-grc2" type="textpart">
+<div n="2" subtype="section" type="textpart">
 <p rend="indent">
 <said who="#Ἀυτόβουλος"><label>ΑΥΤΟΒΟΥΛΟΣ.</label>. καὶ μὴν ἐκεῖθεν, ὦ φίλε Σώκλαρε, φασὶν ἥκειν ἐπʼ
 ἀνθρώπους τὴν ἀπάθειαν καὶ τὴν ἀγριότητα γευσαμένην φόνου καὶ <milestone n="20" unit="tlnum"/>
@@ -186,7 +179,7 @@ n="10" unit="tlnum"/>Σοφοκλέους, οὐχ ὡς γαλαῖ καὶ α�
 n="20" unit="tlnum"/></said>
 </p>
 </div>
-<div n="3" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg129.perseus-grc2" type="textpart">
+<div n="3" subtype="section" type="textpart">
 <p rend="indent">
 <said who="#Ἀυτόβουλος"><label>ΑΥΤ.</label> Τίς δέ, ὦ φίλε Σώκλαρε, τοῦτʼ ἠξίωσεν, ὄντος ἐν τοῖς
 πράγμασι τοῦ λογικοῦ, μὴ εἶναι τὸ ἄλογον; πολὺ γάρ ἐστι καὶ ἄφθονον ἐν πᾶσι τοῖς ψυχῆς ἀμοιροῦσι καὶ
@@ -255,7 +248,7 @@ unit="stephpage" xml:id="stephpage-961e"/> θηρία. κηλοῦνται μὲ
 λεγόμενα παρὰ <milestone n="20" unit="tlnum"/> τὴν ἐνάργειαν, ὡς ἐγὼ πείθομαι. </said>
 </p>
 </div>
-<div n="4" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg129.perseus-grc2" type="textpart">
+<div n="4" subtype="section" type="textpart">
 <p rend="indent">
 <said who="#Σώκλαρος"><label>ΣΩΚΛ.</label>. κἀμὲ τοίνυν, ὦ Αὐτόβουλε, ταῦτὰ γε τίθει πειθόμενον τῷ
 δὲ τοῖς ἀνθρωπίνοις ἤθεσι <milestone n="962a" unit="stephpage" xml:id="stephpage-962a"/> καὶ βίοις
@@ -308,7 +301,7 @@ unit="tlnum"/> τὰ ᾠὰ καὶ τοὺς νεοττούς. ὄνοις δ�
 unit="tlnum"/></said>
 </p>
 </div>
-<div n="5" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg129.perseus-grc2" type="textpart">
+<div n="5" subtype="section" type="textpart">
 <p rend="indent">
 <said who="#Σώκλαρος"><label>ΣΩΚΛ.</label> ἀλλὰ θαυμαστὸν ὅσον ἄνθρωπος εὐμαθείᾳ καὶ ἀγχινοίᾳ καὶ
 τοῖς περὶ δικαιοσύνην καὶ κοινωνίαν διαφέρει τῶν ζῴων.</said>
@@ -319,7 +312,7 @@ unit="tlnum"/></said>
 τὴν ἀλήθειαν. </said>
 </p>
 </div>
-<div n="6" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg129.perseus-grc2" type="textpart">
+<div n="6" subtype="section" type="textpart">
 <p rend="indent">
 <said who="#Σώκλαρος"><label>ΣΩΚΛ.</label>. ὀρθῶς μοι δοκεῖς ὑπονοεῖν· οἱ γὰρ ἀπὸ τῆς Στοᾶς καὶ τοῦ
 Περιπάτου μάλιστα πρὸς τοὐναντίον ἐντείνονται τῷ λόγῳ, τῆς δικαιοσύνης ἑτέραν γένεσιν οὐκ ἐχούσης,
@@ -347,7 +340,7 @@ xml:id="stephpage-964c"/> οὔτʼ εὐρεῖαν ἄλλην οὔτε λι�
 unit="tlnum"/> ὁδὸν ἀπολελοίπασι.</said>
 </p>
 </div>
-<div n="7" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg129.perseus-grc2" type="textpart">
+<div n="7" subtype="section" type="textpart">
 <p rend="indent">
 <said who="#Ἀυτόβουλος"><label>ΑΥΤ.</label>. ταῦτα μέν, ὦ φίλε <q>τἀπὸ καρδίας</q> τῶν ἀνδρῶν ἐξείρηκας
 οὐ μὴν δοτέον, ὥσπερ δυστοκούσαις γυναιξί, περιάψασθαι τοῖς φιλοσόφοις ὠκυτόκιον, ἵνα ῥᾳδίως καὶ
@@ -391,7 +384,7 @@ xml:id="stephpage-965b"/> τὰ παιδάρια παίζοντα τῶν βατ
 ὠμότητος. <pb xml:id="v.6.p.28"/></said>
 </p>
 </div>
-<div n="8" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg129.perseus-grc2" type="textpart">
+<div n="8" subtype="section" type="textpart">
 <p rend="indent">
 <said who="#Σώκλαρος"><label>ΣΩΚΛ.</label>. ἐπίσχες, ὦ Αὐτόβουλε, καὶ παραβαλοῦ τὸ θυρίον τῆς
 κατηγορίας· ἐγγὺς γὰρ οἵδε προσιόντες πολλοὶ καὶ θηρατικοὶ πάντες, οὓς οὔτε μεταθεῖναι ῥᾴδιον οὔτε
@@ -428,7 +421,7 @@ unit="tlnum"/> ὡς μηδετέροις προσθήσων ἑαυτόν· ἢ
 unit="tlnum"/> λέγειν ἡμῖν δʼ ἀκούειν.</said>
 </p>
 </div>
-<div n="9" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg129.perseus-grc2" type="textpart">
+<div n="9" subtype="section" type="textpart">
 <p rend="indent">
 <said who="#Ἀριστότιμος"><label>ΑΡΙΣΤΟΤΙΜΟΣ.</label> ἡ μὲν ἀγορὰ τοῖς δικαζομένοις <gap
 reason="lost"/> τὰ δὲ τὸν γόνον ἀναλίσκει περὶ τὰς ἀποκυήσεις ἐπιτρέχοντα τοῖς θήλεσι· κεστρέως δὲ
@@ -452,7 +445,7 @@ unit="tlnum"/> ἀνθρώπῳ σῦν μὲν καὶ ἔλαφον καὶ ν
 αἰσχρὸν καὶ ἄζηλον <milestone n="20" unit="tlnum"/> καὶ ἀνελεύθερον τὴν ἄγραν πεποίηκε.</said>
 </p>
 </div>
-<div n="10" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg129.perseus-grc2" type="textpart">
+<div n="10" subtype="section" type="textpart">
 <p rend="indent">
 <said who="#Ἀριστότιμος" rend="merge"><label>ΑΡΙΣΤΟΤΙΜΟΣ.</label>καθόλου δέ, ἐπεὶ δἰ ὧν οἱ φιλόσοφοι
 δεικνύουσι τὸ μετέχειν λόγου τὰ ζῷα, προθέσεις εἰσὶ καὶ παρασκευαὶ καὶ μνῆμαι καὶ πάθη καὶ τέκνων
@@ -517,7 +510,7 @@ n="967d" unit="stephpage" xml:id="stephpage-967d"/> ἐνοχλούμενος �
 ἐδώδιμον. <milestone n="10" unit="tlnum"/></said>
 </p>
 </div>
-<div n="11" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg129.perseus-grc2" type="textpart">
+<div n="11" subtype="section" type="textpart">
 <p rend="indent">
 <said who="#Ἀριστότιμος" rend="merge"><label>ΑΡΙΣΤΟΤΙΜΟΣ.</label> τὰς δὲ μυρμήκων οἰκονομίας καὶ
 παρασκευὰς ἐκφράσαι μὲν ἀκριβῶς ἀμήχανον, ὑπερβῆναι δὲ παντελῶς ὀλίγωρον· οὐδὲν γὰρ οὕτω μικρὸν ἡ
@@ -553,7 +546,7 @@ n="25" unit="tlnum"/>
 </said>
 </p>
 </div>
-<div n="12" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg129.perseus-grc2" type="textpart">
+<div n="12" subtype="section" type="textpart">
 <p rend="indent">
 <said who="#Ἀριστότιμος" rend="merge"><label>ΑΡΙΣΤΟΤΙΜΟΣ.</label> οἶμαι δὲ μὴ ἄκαιρος ὑμῖν φανεῖσθαι
 τοῖς μύρμηξιν ἐπεισάγων τοὺς ἐλέφαντας, ἵνα τοῦ νοῦ τὴν φύσιν ἔν τε τοῖς μικροτάτοις ἅμα καὶ
@@ -584,7 +577,7 @@ n="968f" unit="stephpage" xml:id="stephpage-968f"/> οἱ δʼ, ἑστῶτες
 περιουσίαν τῆς; ἀσφαλείας οὖσαν. </said>
 </p>
 </div>
-<div n="13" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg129.perseus-grc2" type="textpart">
+<div n="13" subtype="section" type="textpart">
 <p rend="indent">ἐνταῦθα τοῦ λόγου γεγονὼς οὐ δοκῶ μοι παρήσειν διʼ ὁμοιότητα τὸ τῆς ἀλώπεκος. οἱ
 μὲν οὖν μυθολόγοι τῷ Δευκαλίωνί φασι περιστερὰν ἐκ <milestone n="25" unit="tlnum"/> τῆς λάρνακος
 ἀφιεμένην δήλωμα γενέσθαι χειμῶνος μὲν εἴσω πάλιν ἐνδυομένην, εὐδίας δʼ ἀποπτᾶσαν οἱ δὲ Θρᾷκες ἔτι
@@ -628,7 +621,7 @@ unit="tlnum"/> φεύγοντα τὸν ἱερόσυλον ἐπεδίωκε· 
 /> διὸ θαυμάσας αὐτοῦ τὴν φιλοτιμίαν ὁ δῆμος ἐκέλευσε δημοσίᾳ τρέφεσθαι, καθάπερ ἀθλητῇ σίτησιν ὑπὸ
 γήρως; ἀπειρηκότι ψηφισάμενος. </p>
 </div>
-<div n="14" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg129.perseus-grc2" type="textpart">
+<div n="14" subtype="section" type="textpart">
 <p rend="indent">διὸ τοὺς λέγοντας, ὡς ἡμῖν οὐδὲν πρὸς τὰ <milestone n="5" unit="tlnum"/> ζῷα
 δίκαιόν ἐστι, ῥητέον εὖ λέγειν ἄχρι τῶν ἐνάλων καὶ βυθίων ἄμικτα γὰρ ἐκεῖνα κομιδῇ πρὸς χάριν καὶ
 ἄστοργα καὶ πάσης ἄμοιρα γλυκυθυμίας καὶ καλῶς Ὅμηρος εἶπε <q>γλαυκὴ δὲ σ᾽ ἔτικτε θάλασσα</q> πρὸς τὸν
@@ -650,7 +643,7 @@ unit="tlnum"/> φεύγοντα τὸν ἱερόσυλον ἐπεδίωκε· 
 xml:id="stephpage-970e"/> ἐναντίος ἐπιτρέχων ἐχρεμέτιζε μέγα καὶ ἐνήλλετο καὶ κατεπάτει τοὺς μὴ
 πρόσω ἵεσθαι μηδʼ ἀποφεύγειν φθάσαντας. </p>
 </div>
-<div n="15" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg129.perseus-grc2" type="textpart">
+<div n="15" subtype="section" type="textpart">
 <p rend="indent">οὐκ ἀγνοῶ δʼ ὅτι τὸ τῶν παραδειγμάτων <milestone n="10" unit="tlnum"/> ὑμῖν
 φανεῖταί τι ποικίλον· οὐκ ἔστι δὲ ῥᾳδίως τῶν εὐφυῶν ζῴων πρᾶξιν εὑρεῖν μιᾶς ἔμφασιν ἀρετῆς ἔχουσαν·
 ἀλλʼ ἐμφαίνεται καὶ τῷ φιλοστόργῳ τὸ φιλότιμον αὐτῶν καὶ τῷ γενναίῳ τὸ θυμόσοφον, ἣ τε πανουργία καὶ
@@ -673,7 +666,7 @@ xml:id="stephpage-971a"/> διακονίεσθαι, καὶ φανερὸν ε�
 οὐχ ἅπτονται τὸ παράπαν, ἀλλʼ ἵστανται <milestone n="10" unit="tlnum"/> τὰς οὐρὰς κινοῦντες, ὡς οὐ
 κρεῶν χάριν ἀλλὰ νίκης καὶ φιλονεικίας ἀγωνιζόμενοι. </p>
 </div>
-<div n="16" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg129.perseus-grc2" type="textpart">
+<div n="16" subtype="section" type="textpart">
 <p rend="indent">πανουργίας δὲ πολλῶν παραδειγμάτων ὄντων, ἀφεὶς ἀλώπεκας καὶ λύκους καὶ τὰ γεράνων
 <milestone n="971b" unit="stephpage" xml:id="stephpage-971b"/> σοφίσματα καὶ κολοιῶν, ἔστι γὰρ δῆλα,
 μάρτυρι <milestone n="15" unit="tlnum"/> χρήσομαι Θαλῇ τῷ παλαιοτάτῳ τῶν σοφῶν, ὃν οὐχ ἥκιστα
@@ -721,7 +714,7 @@ xml:id="stephpage-972a"/> χαμᾶζε καὶ περικυλινδηθείς, 
 ἐν Κυζίκῳ <pb xml:id="v.6.p.46"/> κατα <milestone n="972b" unit="stephpage" xml:id="stephpage-972b"
 /> μαθὼν, δόξαν ἔσχεν ὡς ἀφʼ αὑτοῦ τὸν μέλλοντα πνεῖν ἄνεμον προαγορεύων. </p>
 </div>
-<div n="17" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg129.perseus-grc2" type="textpart">
+<div n="17" subtype="section" type="textpart">
 <p rend="indent">τό γε μὴν κοινωνικὸν μετὰ τοῦ συνετοῦ τοὺς ἐλέφαντας ἀποδείκνυσθαί φησιν ὁ Ἰόβας.
 ὀρύγματα <milestone n="5" unit="tlnum"/> γὰρ αὐτοῖς οἱ θηρεύοντες ὑπεργασάμενοι λεπτοῖς φρυγάνοις
 καὶ φορυτῷ κούφῳ κατερέφουσιν ὅταν οὖν τις εἰσολίσθῃ, πολλῶν ὁμοῦ πορευομένων, οἱ λοιποὶ φοροῦντες
@@ -740,7 +733,7 @@ n="972d" unit="stephpage" xml:id="stephpage-972d"/> θηρεύουσι κἂν �
 xml:id="v.6.p.47"/> μόσχου μυκήματι τὸ βρύχημα ποιοῦντες ὅμοιον· οἱ δʼ εὐθὺς αἰσθάνονται καὶ
 παραγενόμενοι κοινῇ τὴν ἄγραν ἀναλίσκουσιν, </p>
 </div>
-<div n="18" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg129.perseus-grc2" type="textpart">
+<div n="18" subtype="section" type="textpart">
 <p rend="indent">ἔρωτες δὲ πολλῶν οἱ μὲν ἄγριοι καὶ περιμανεῖς <milestone n="5" unit="tlnum"/>
 γεγόνασιν, οἱ δʼ ἔχοντες οὐκ ἀπάνθρωπον ὡραϊσμὸν οὐδʼ ἀναφρόδιτον ὁμιλίαν. οἷος ἦν ὁ τοῦ ἐλέφαντος
 ἐν Ἀλεξανδρείᾳ τοῦ ἀντερῶντος Ἀριστοφάνει τῷ γραμματικῷ· τῆς γὰρ αὐτῆς ἤρων στεφανοπώλιδος, καὶ οὐχ
@@ -760,7 +753,7 @@ n="25" unit="tlnum"/> δʼ ἀπολήγοντι τῆς οὐρᾶς ἐμασ�
 πολλῶν οἶμαι διηγημάτων τοιούτων διακορεῖς ὑμᾶς εἶναι· διὸ ταῦτα μὲν <milestone n="5" unit="tlnum"/>
 ἀφίημι. </p>
 </div>
-<div n="19" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg129.perseus-grc2" type="textpart">
+<div n="19" subtype="section" type="textpart">
 <p rend="indent">Ψᾶρες δὲ καὶ κόρακες καὶ ψιττακοὶ μανθάνοντες διαλέγεσθαι καὶ τὸ τῆς φωνῆς πνεῦμα
 τοῖς διδάσκουσιν εὔπλαστον οὕτω καὶ μιμηλὸν ἐξαριθμεῖν <milestone n="973a" unit="stephpage"
 xml:id="stephpage-973a"/> καὶ ῥυθμίζειν παρέχοντες ἐμοὶ δοκοῦσι, προδικεῖν <milestone n="10"
@@ -808,7 +801,7 @@ xml:id="stephpage-973f"/> πράγμασι προσφόρους, καὶ φαρ�
 καὶ φιλοφρονούμενος, ὥστε πάντας ἀνθρώπους καὶ Καίσαρα παρῆν γὰρ ὁ γέρων Οὐεσπασιανὸς ἐν τῷ
 Μαρκέλλου θεάτρῳ συμπαθεῖς γενέσθαι. </p>
 </div>
-<div n="20" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg129.perseus-grc2" type="textpart">
+<div n="20" subtype="section" type="textpart">
 <p rend="indent">γελοῖοι δʼ ἴσως ἐσμὲν ἐπὶ τῷ μανθάνειν τὰ <pb xml:id="v.6.p.51"/> ζῷα σεμνύνοντες,
 ὧν ὁ Δημόκριτος ἀποφαίνει μαθητὰς ἐν τοῖς μεγίστοις γεγονότας ἡμᾶς ἀράχνης ἐν ὑφαντικῇ καὶ ἀκεστικῇ,
 χελιδόνος ἐν οἰκοδομίᾳ καὶ τῶν λιγυρῶν, κύκνου καὶ ἀηδόνος, ἐν <milestone n="5" unit="tlnum"/>
@@ -836,7 +829,7 @@ unit="tlnum"/> οἰομένην σύντροφον ἔχειν ἤδη καὶ 
 δίκταμνον. <milestone n="15" unit="tlnum"/>
 </p>
 </div>
-<div n="21" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg129.perseus-grc2" type="textpart">
+<div n="21" subtype="section" type="textpart">
 <p rend="indent">ἧττον δὲ ταῦτα θαυμαστά, καίπερ ὄντα θαυμάσια, ποιοῦσιν αἱ νόησιν ἀριθμοῦ καὶ
 δύναμιν τοῦ ἀριθμεῖν ἔχουσαι φύσεις, ὥσπερ ἔχουσιν αἱ <milestone n="974e" unit="stephpage"
 xml:id="stephpage-974e"/> περὶ Σοῦσα βόες· εἰσὶ γὰρ αὐτόθι τὸν βασιλικὸν παράδεισον ἄρδουσαι
@@ -853,7 +846,7 @@ xml:id="v.6.p.53"/> Αἰγυπτίων καταγελῶσι μυθολογού
 xml:id="stephpage-975a"/>
 </p>
 </div>
-<div n="22" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg129.perseus-grc2" type="textpart">
+<div n="22" subtype="section" type="textpart">
 <p rend="indent">
 <said who="#Ἀριστότιμος" rend="merge"><label>ΑΡΙΣΤΟΤΙΜΟΣ.</label> ἵνα δὲ κορυφὴν ὁ λόγος ἐπιθεὶς
 ἑαυτῷ <milestone n="10" unit="tlnum"/> παύσηται, φέρε κινήσαντες τὴν ἀφʼ ἱερᾶς βραχέα περὶ θειότητος
@@ -874,7 +867,7 @@ xml:id="stephpage-975b"/> δὲ φορὰ καθάπερ πνεύματα τα�
 μορίῳ, σπαίρουσι μᾶλλον ἢ ζῶσιν ἔοικεν. <milestone n="10" unit="tlnum"/></said>
 </p>
 </div>
-<div n="23" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg129.perseus-grc2" type="textpart">
+<div n="23" subtype="section" type="textpart">
 <p rend="indent">
 <said who="#Ἡρακλέων"><label>ΗΡΑΚΛΕΩΝ.</label> ἄναγε τὰς ὀφρῦς, ὦ φίλε Φαίδιμε, καὶ διέγειρε σεαυτὸν
 ἡμῖν τοῖς ἐνάλοις καὶ νησιώταις οὐ παιδιὰ τὸ χρῆμα τοῦ λόγου γέγονεν, ἀλλʼ ἐρρωμένος ἀγὼν καὶ
@@ -923,7 +916,7 @@ xml:id="stephpage-976c"/> δεομένοις τοῖς ἱερεῦσι δόξα
 n="25" unit="tlnum"/> ἑλίξεις καὶ φυγὰς καὶ διώξεις αὐτῶν ἐπισκοποῦντας. </said>
 </p>
 </div>
-<div n="24" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg129.perseus-grc2" type="textpart">
+<div n="24" subtype="section" type="textpart">
 <p rend="indent">
 <said rend="merge" who="#Φαίδιμος"><label resp="perseus">ΦΑΙΔΙΜΟΣ.</label>ἀλλὰ ταῦτα μὲν ἔστω τοῦ μὴ παντάπασιν
 ἐκφύλου μηδʼ ἀσυμπαθοῦς πρὸς ἡμᾶς ἱκανὰ <pb xml:id="v.6.p.57"/> δείγματα· τῆς δʼ ἀκράτου καὶ φυσικῆς
@@ -970,7 +963,7 @@ xml:id="stephpage-977b"/> ὑποπτεύων ἐν κύκλῳ περινήχε
 στρέφειν, ὥστε τῶν ἐντὸς ἐκτὸς γενομένων ἀποπίπτειν τὸ ἄγκιστρον. </said>
 </p>
 </div>
-<div n="25" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg129.perseus-grc2" type="textpart">
+<div n="25" subtype="section" type="textpart">
 <p rend="indent">
 <said rend="merge" who="#Φαίδιμος"><label resp="perseus">ΦΑΙΔΙΜΟΣ.</label> ταῦτα μὲν οὖν γνῶσιν ἐμφαίνει καὶ χρῆσιν
 ἐπὶ καιρῷ τοῦ συμφέροντος εὐμήχανον καὶ περιττήν <milestone n="15" unit="tlnum"/> ἄλλα δʼ
@@ -992,7 +985,7 @@ unit="tlnum"/> τῶν ἐλεφάντων ἱστορία, φίλε, τῶν ε
 ἔσται τάχα λόγος. </said>
 </p>
 </div>
-<div n="26" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg129.perseus-grc2" type="textpart">
+<div n="26" subtype="section" type="textpart">
 <p rend="indent">
 <said rend="merge" who="#Φαίδιμος"><label resp="perseus">ΦΑΙΔΙΜΟΣ.</label> οἱ δʼ ἁλιεῖς συνορῶντες ὥσπερ ἀλεξήμασι
 <milestone n="15" unit="tlnum"/> παλαισμάτων τὰ πλεῖστα διακρουόμενα τὰς ἀπʼ ἀγκίστρου βολὰς ἐπὶ
@@ -1021,7 +1014,7 @@ unit="tlnum"/> πρῶτον οὐδὲν ἔπαθε δεινὸν ἀλλὰ �
 xml:id="v.6.p.62"/></said>
 </p>
 </div>
-<div n="27" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg129.perseus-grc2" type="textpart">
+<div n="27" subtype="section" type="textpart">
 <p rend="indent">
 <said rend="merge" who="#Φαίδιμος"><label resp="perseus">ΦΑΙΔΙΜΟΣ.</label>τῆς δʼ ἐπιχειρητικῆς καὶ θηρευτικῆς
 δεινότητος αὐτῶν ἐν πολλοῖς σοφίσματα κατιδεῖν ἔστιν. ὁ μὲν γὰρ ἀστήρ, ὧν ἂν ἅψηται, πάντα
@@ -1068,7 +1061,7 @@ unit="tlnum"/> γὰρ ψιλότης οὐ βοηθεῖ πρὸς τὴν τρ
 καὶ συνέσεως. </said>
 </p>
 </div>
-<div n="28" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg129.perseus-grc2" type="textpart">
+<div n="28" subtype="section" type="textpart">
 <p rend="indent">
 <said rend="merge" who="#Φαίδιμος"><label resp="perseus">ΦΑΙΔΙΜΟΣ.</label> ἀλλὰ μὴν ἐχίνου γέ τινα χερσαίου
 διηγήσατο πρόγνωσιν Ἀριστοτέλης πνευμάτων, ὃς ἐθαύμαζε <milestone n="979b" unit="stephpage"
@@ -1087,7 +1080,7 @@ xml:id="stephpage-979b"/> καὶ γεράνων τὴν ἐν τριγώνῳ �
 ἅτε δὴ μὴ πρὸς οὐρὰν τὰς ἐπιπτυχὰς ἐχούσης. </said>
 </p>
 </div>
-<div n="29" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg129.perseus-grc2" type="textpart">
+<div n="29" subtype="section" type="textpart">
 <p rend="indent">
 <said rend="merge" who="#Φαίδιμος"><label resp="perseus">ΦΑΙΔΙΜΟΣ.</label> ὁ δὲ θύννος οὕτως ἰσημερίας αἰσθάνεται
 καὶ τροπῆς, ὥστε καὶ τὸν ἄνθρωπον διδάσκειν, <milestone n="10" unit="tlnum"/>
@@ -1122,7 +1115,7 @@ n="15" unit="tlnum"/> καὶ συναγελάζεσθαι μετʼ ἀλλήλ�
 πρός τε τὸ πλάτος ἐστὶ καὶ τὸ μῆκος. </said>
 </p>
 </div>
-<div n="30" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg129.perseus-grc2" type="textpart">
+<div n="30" subtype="section" type="textpart">
 <p rend="indent">
 <said rend="merge" who="#Φαίδιμος"><label resp="perseus">ΦΑΙΔΙΜΟΣ.</label> ἀμίαις δὲ καὶ τοὔνομα παρέσχηκεν ὁ
 συναγελασμός, <milestone n="25" unit="tlnum"/> οἶμαι δὲ καὶ ταῖς πηλαμύσι. τῶν δʼ <pb
@@ -1149,7 +1142,7 @@ n="980d" unit="stephpage" xml:id="stephpage-980d"/> ποιοῦσιν, ἐν ᾧ
 οἷον ἐν περιόδῳ κυκλουμένην ἑστίασιν ἀλλήλαις παρέχουσιν, ἑτέραν ἑτέρας ἔξωθεν ἐπινεμομένης. </said>
 </p>
 </div>
-<div n="31" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg129.perseus-grc2" type="textpart">
+<div n="31" subtype="section" type="textpart">
 <p rend="indent">
 <said rend="merge" who="#Φαίδιμος"><label resp="perseus">ΦΑΙΔΙΜΟΣ.</label> καὶ τί ἄν τις ἐν τούτοις τὴν κοινωνίαν
 θαυμάσειεν, ὅπου τὸ πάντων ἀμικτότατον καὶ τὸ <milestone n="10" unit="tlnum"/> θηριωδέστατον ὧν
@@ -1185,7 +1178,7 @@ unit="tlnum"/> γενέσθαι. ἆρʼ οὖν ἄξιόν ἐστι ταύτ�
 <milestone n="981c" unit="stephpage" xml:id="stephpage-981c"/></said>
 </p>
 </div>
-<div n="32" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg129.perseus-grc2" type="textpart">
+<div n="32" subtype="section" type="textpart">
 <p rend="indent">
 <said rend="merge" who="#Φαίδιμος"><label resp="perseus">ΦΑΙΔΙΜΟΣ.</label> ἔτι δὲ μᾶλλον κατοψόμεθα τὴν διαφοράν,
 ἐπὶ τὰ πρεσβύτατα καὶ μέγιστα τῶν κοινωνικῶν ἔργων καὶ καθηκόντων τὰ περὶ τὰς γενέσεις καὶ τεκνώσεις
@@ -1214,7 +1207,7 @@ unit="tlnum"/> καὶ ἱερωμένον. Ἐρατοσθένης,· δὲ τ�
 ἰχθύς.</said>
 </p>
 </div>
-<div n="33" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg129.perseus-grc2" type="textpart">
+<div n="33" subtype="section" type="textpart">
 <p rend="indent">
 <said rend="merge" who="#Φαίδιμος"><label resp="perseus">ΦΑΙΔΙΜΟΣ.</label> ἀλλʼ ἥ γε πρόνοια κοινὴ τοῖς τίκτουσι
 τῶν γεννωμένων οἱ δʼ ἄρρενες οὐ τὸν αὑτῶν κατεσθίουσι γόνον, ἀλλὰ καὶ προσδιατρίβουσι τοῖς κυήμασιν
@@ -1241,7 +1234,7 @@ n="15" unit="tlnum"/> τῆς θινὸς αὐτοῖς καὶ μαλακώτ�
 προθύμως. <milestone n="25" unit="tlnum"/></said>
 </p>
 </div>
-<div n="34" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg129.perseus-grc2" type="textpart">
+<div n="34" subtype="section" type="textpart">
 <p rend="indent">
 <said rend="merge" who="#Φαίδιμος"><label resp="perseus">ΦΑΙΔΙΜΟΣ.</label> τῶν δὲ κροκοδείλων τὰ μὲν ἄλλα
 παραπλήσια, τῆς δὲ χώρας; ὁ στοχασμὸς ἐπίνοιαν ἀνθρώπῳ τῆς αἰτίας οὐ δίδωσιν οὐδὲ συλλογισμὸν <pb
@@ -1266,7 +1259,7 @@ xml:id="v.6.p.74"/> γῆς μίγνυσθαι γενομένου δὲ σκότ
 προσδεχόμενοι καὶ τοῦτο σημεῖον ἐν τοῖς βεβαιοτάτοις ἐστίν. <milestone n="5" unit="tlnum"/></said>
 </p>
 </div>
-<div n="35" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg129.perseus-grc2" type="textpart">
+<div n="35" subtype="section" type="textpart">
 <p rend="indent">
 <said rend="merge" who="#Φαίδιμος"><label resp="perseus">ΦΑΙΔΙΜΟΣ.</label> ἀλλʼ οἷον, ὦ φίλε Πόσειδον, ὀλίγου πάθος
 ὡς ἄτοπον πέπονθα καὶ καταγέλαστον, εἴ με διατρίβοντα περὶ φώκας καὶ βατράχους τὸ σοφώτατον καὶ
@@ -1324,7 +1317,7 @@ unit="tlnum"/> διὸ ταύτην ὡς φιλάνθρωπα καὶ σωτή�
 <milestone n="984a" unit="stephpage" xml:id="stephpage-984a"/>
 </p>
 </div>
-<div n="36" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg129.perseus-grc2" type="textpart">
+<div n="36" subtype="section" type="textpart">
 <p rend="indent">
 <said rend="merge" who="#Φαίδιμος"><label resp="perseus">ΦΑΙΔΙΜΟΣ.</label> καὶ μὴν Ἀρτέμιδός γε Δικτύννης Δελφινίου
 τʼ Ἀπόλλωνος ἱερὰ καὶ βωμοὶ παρὰ πολλοῖς εἰσιν Ἑλλήνων ὃν δʼ αὐτὸς ἑαυτῷ τόπον ἐξαίρετον ὁ
@@ -1390,7 +1383,7 @@ unit="tlnum"/>Στησίχορος,· ἱστόρηκεν· ἐξ ἧς δʼ α�
 ἔλαθον πορρωτέρω τοῦ πιθανοῦ συνεξοκείλας εἰς τὸν Ὀδυσσέα καὶ Κοίρανον, ἐπιτίθημι <milestone n="15" unit="tlnum"/> δίκην ἐμαυτῷ· παύομαι γὰρ ἤδη λέγων.</said>
 </p>
 </div>
-<div n="37" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg129.perseus-grc2" type="textpart">
+<div n="37" subtype="section" type="textpart">
 <p rend="indent">
 <said who="#Ἀριστότιμος"><label>ΑΡΙΣΤ.</label> Ἔξεστιν οὖν ὑμῖν, ὦ ἄνδρες δικασταί, τὴν ψῆφον
 φέρειν.</said>

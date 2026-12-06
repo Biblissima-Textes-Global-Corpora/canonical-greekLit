@@ -56,19 +56,11 @@
         
         <encodingDesc>
             
-            <refsDecl n="CTS">
-                <cRefPattern n="section"  replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" matchPattern="(\w+)">
-                    
-<p>This pointer pattern extracts section</p>
-                </cRefPattern>
-            </refsDecl>
             
             
-                <refsDecl xml:id="CTS">
-          <citeStructure match="/TEI/text/body" use="@xml:base">
-            <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
-          </citeStructure>
-        </refsDecl>
+                <refsDecl n="default" default="true">
+                  <citeStructure match="/TEI/text/body/div/div" use="@n" unit="section" />
+                </refsDecl>
 </encodingDesc>
         
         <profileDesc>
@@ -90,7 +82,7 @@
         
     </teiHeader>
     <text xml:lang="grc">
-        <body xml:base="urn:cts:greekLit:tlg0059.tlg001.perseus-grc1">
+        <body>
             <div n="urn:cts:greekLit:tlg0059.tlg001.perseus-grc1" xml:lang="grc" type="edition">
 
                 <head>Εὐθύφρων</head>

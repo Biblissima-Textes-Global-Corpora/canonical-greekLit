@@ -48,18 +48,9 @@
 
     <encodingDesc>
      <editorialDecl> <correction status="medium" method="silent"><p>optical character recognition</p></correction> </editorialDecl>
-      <refsDecl n="CTS">
-        <cRefPattern n="section" matchPattern="(\w+)(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
-          <p>This pointer pattern extracts section.</p>
-        </cRefPattern>
-        <cRefPattern n="chapter" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
-          <p>This pointer pattern extracts chapter.</p>
-        </cRefPattern>
-      </refsDecl><refsDecl xml:id="CTS">
-  <citeStructure match="/TEI/text/body" use="@xml:base">
-    <citeStructure unit="chapter" delim=":" match="div/div[@subtype='chapter']" use="@n">
-      <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
-    </citeStructure>
+<refsDecl n="default" default="true">
+  <citeStructure match="/TEI/text/body/div/div" use="@n" unit="chapter">
+    <citeStructure match="./div" use="@n" unit="section" delim="." />
   </citeStructure>
 </refsDecl>
 </encodingDesc>
@@ -91,7 +82,7 @@
   </teiHeader>
   
   <text xml:lang="grc">
-    <body xml:base="urn:cts:greekLit:tlg0551.tlg014.perseus-grc2">
+    <body>
       <div n="urn:cts:greekLit:tlg0551.tlg014.perseus-grc2" type="edition" xml:lang="grc">
         <head>Μιθριδάτειος</head>
       <div n="1" type="textpart" subtype="chapter">

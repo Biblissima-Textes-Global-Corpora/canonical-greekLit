@@ -57,29 +57,10 @@
     </correction>
   </editorialDecl>
   
-  <refsDecl n="CTS">
-    <cRefPattern matchPattern="(\w+).(\w+)"
-      replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])" n="chapter">
-      <p>This pointer pattern extracts book and chapter.</p>
-    </cRefPattern>
-    <cRefPattern matchPattern="(\w+)"
-      replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" n="book">
-      <p>This pointer pattern extracts book</p>
-    </cRefPattern>
-  </refsDecl>
   
-<refsDecl>
-<refState delim="." unit="book"/>
-<refState delim="." n="chunk" unit="chapter"/>
-</refsDecl>
- <refsDecl>
- <refState delim="." unit="Camerarius_2ed_page"/>        
-</refsDecl>
-<refsDecl xml:id="CTS">
-  <citeStructure match="/TEI/text/body" use="@xml:base">
-    <citeStructure unit="book" delim=":" match="div/div[@subtype='book']" use="@n">
-      <citeStructure unit="chapter" delim="." match="div[@subtype='chapter']" use="@n"/>
-    </citeStructure>
+<refsDecl n="default" default="true">
+  <citeStructure match="/TEI/text/body/div/div" use="@n" unit="book">
+    <citeStructure match="./div" use="@n" unit="chapter" delim="." />
   </citeStructure>
 </refsDecl>
 </encodingDesc>
@@ -98,12 +79,12 @@
   </teiHeader>
 
   <text xml:lang="grc">
-    <body xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2">
+    <body>
   <div n="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2" type="edition" xml:lang="grc">
 <pb xml:id="p.2"/>
 <head rend="align(center)">Κλαυδίου Πτολεμαίου μαθηματικῆς τετραβίβλου συντάξεως</head>
-<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2" n="1">
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:1" n="1">
+<div type="textpart" subtype="book" n="1">
+<div type="textpart" subtype="chapter" n="1">
 <head rend="align(center)">προοίμιον</head>
 <p>
 <milestone n="1" unit="Camerarius_2ed_page"/>Τῶν τὸ δἰ ἀστρονομίας προγνωστικὸν τέλος
@@ -144,7 +125,7 @@
 ἐπισκέψασθαι· καὶ πρῶτον τοῦ δυνατοῦ.
 </p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:1" n="2">
+<div type="textpart" subtype="chapter" n="2">
 <p>Ὅτι καταληπτικὴ ἡ δἰ ἀστρονομίας
 γνῶσις, καὶ μέχρι τίνος
 Ὅτι μὲν τοίνυν διαδίδοται καὶ διικνεῖταί τις
@@ -332,7 +313,7 @@
 <pb xml:id="p.20"/>
 </p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:1" n="3">
+<div type="textpart" subtype="chapter" n="3">
 <p>Ὅτι καὶ ὠφέλιμος
 Τίνα μὲν οὖν τρόπον δυνατὸν γίνεται τὸ δἰ
 ἀστρονομίας προγνωστικόν, καὶ ὅτι μέχρι μόνον
@@ -527,7 +508,7 @@
 ἀστέρων δυνάμεσι ἡλίου τε καὶ σελήνης
 </p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:1" n="4">
+<div type="textpart" subtype="chapter" n="4">
 <p>Περὶ τῆς τῶν πλανωμένων
 ἀστέρων δυνάμεως
 Ὁ ἥλιος κατείληπται τὸ ποιητικὸν ἔχων τῆς
@@ -580,7 +561,7 @@
 αὐτὸν τὸν ἥλιον ὀξυκινησίας.
 </p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:1" n="5">
+<div type="textpart" subtype="chapter" n="5">
 <p>Περὶ ἀγαθοποιῶν καὶ κακοποιῶν
 Τούτων οὕτως ἐχόντων, ἐπειδὴ τῶν τεττάρων
 χυμάτων δύο μέν ἐστι τὰ γόνιμα καὶ ποιητικά, τό
@@ -601,7 +582,7 @@
 <pb xml:id="p.40"/>
 </p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:1" n="6">
+<div type="textpart" subtype="chapter" n="6">
 <p>Περὶ ἀρρενικῶν καὶ θηλυκῶν ἀστέρων
 Πάλιν ἐπειδὴ τὰ πρῶτα γένη τῶν φύσεών ἐστι
 δύο, τό τε ἀρρενικὸν καὶ τὸ θῆλυ, τῶν δὲ προκειμένων
@@ -627,7 +608,7 @@
 <pb xml:id="p.42"/>
 </p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:1" n="7">
+<div type="textpart" subtype="chapter" n="7">
 <p>Περὶ ἡμερινῶν καὶ νυκτερινῶν
 Ὁμοίως δὲ ἐπειδὴ τῶν ποιούντων τὸν χρόνον τὰ
 ἐκφανέστατα διαστήματα δύο ταῦτα τυγχάνει τό τε
@@ -654,7 +635,7 @@
 <pb xml:id="p.44"/>
 </p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:1" n="8">
+<div type="textpart" subtype="chapter" n="8">
 <p>Περὶ τῆς δυνάμεως τῶν πρὸς
 τὸν ἥλιον σχηματισμῶν
 Ἤδη μέντοι καὶ παρὰ τοὺς πρὸς τὸν ἥλιον συσχηματισμοὺς
@@ -682,7 +663,7 @@
 <pb xml:id="p.46"/>
 </p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:1" n="9">
+<div type="textpart" subtype="chapter" n="9">
 <p>Περὶ τῆς τῶν ἀπλανῶν
 ἀστέρων δυνάμεως
 Ἑξῆς δὲ ὄντος καὶ τὰς τῶν ἀπλανῶν φύσεις κατὰ
@@ -857,7 +838,7 @@
 τοιαύτης ἔτυχον ὑπὸ τῶν παλαιοτέρων παρατηρήσεως.
 </p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:1" n="10">
+<div type="textpart" subtype="chapter" n="10">
 <p>Περὶ τῆς τῶν ὡρῶν καὶ <num n="4">δ</num> γωνιῶν
 δυνάμεως
 Καὶ τῶν ὡρῶν δὲ τῶν τοῦ ἔτους <num n="4">δ</num> οὐσῶν, ἔαρος
@@ -931,7 +912,7 @@
 συγκιρναμένῃ ποιότητι.
 <milestone n="31" unit="Camerarius_2ed_page"/></p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:1" n="11">
+<div type="textpart" subtype="chapter" n="11">
 <p>Περὶ τροπικῶν καὶ ἰσημερινῶν
 καὶ στερεῶν καὶ δισώμων ζῳδιων
 Τούτων δὲ οὕτω προεκτεθέντων ἀκόλουθον ἂν εἴη
@@ -981,7 +962,7 @@
 τὰς ἀρχὰς τῆς τῶν δύο καταστημάτων φυσικῆς ἰδιοτροπίας.
 </p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:1" n="12">
+<div type="textpart" subtype="chapter" n="12">
 <p>Περὶ ἀρρενικῶν καὶ θηλυκῶν ζῳδίων
 Πάλιν δὲ ὡσαύτως ἓξ μὲν τῶν δωδεκατημορίων
 ἀπένειμαν τῇ φύσει τῇ ἀρρενικῇ καὶ ἡμερινῇ, τὰ δὲ
@@ -1024,7 +1005,7 @@
 <pb xml:id="p.72"/>
 </p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:1" n="13">
+<div type="textpart" subtype="chapter" n="13">
 <p>Περὶ τῶν συσχηματιζομένων
 δωδεκατημορίων
 Οἰκειοῦται δὲ ἀλλήλοις τῶν μερῶν τοῦ ζωδιακοῦ
@@ -1061,7 +1042,7 @@
 τὴν σύστασιν λαμβάνουσιν.
 </p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:1" n="14">
+<div type="textpart" subtype="chapter" n="14">
 <p>Περὶ προσταττόντων καὶ ἀκουόντων
 Ὡσαύτως δὲ προστάττοντα καὶ ἀκούοντα λέγεται
 τμήματα τὰ κατʼ ἴσην διάστασιν ἀπὸ τοῦ
@@ -1076,7 +1057,7 @@
 τοῦτο δὲ ἐλάττω.
 <milestone n="36" unit="Camerarius_2ed_page"/></p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:1" n="15">
+<div type="textpart" subtype="chapter" n="15">
 <p>Περὶ βλεπόντων καὶ ἰσοδυναμούντων
 Πάλιν δὲ ἰσοδυναμεῖν φασιν ἀλλήλοις μέρη τὰ τοῦ
 αὐτοῦ καὶ ὁποτέρου τῶν τροπικῶν σημείων τὸ ἴσον
@@ -1089,7 +1070,7 @@
 τοῦ ὁρίζοντος ἀνατέλλει καὶ εἰς τὰ αὐτὰ καταδύνει.
 </p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:1" n="16">
+<div type="textpart" subtype="chapter" n="16">
 <p>Περὶ ἀσυνδέτων
 Ἀσύνδετα δὲ καὶ ἀπηλλοτριωμένα καλεῖται τμήματα
 ὅσα μηδένα λόγον ἁπλῶς ἔχει πρὸς ἄλληλα
@@ -1108,7 +1089,7 @@
 εἰς ἴσα τὴν τῆς περιμέτρου διαίρεσιν ποιουμένων.
 </p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:1" n="17">
+<div type="textpart" subtype="chapter" n="17">
 <p>Περὶ οἴκων ἑκάστου ἀστέρος
 Συνοικειοῦνται δὲ καὶ οἱ πλάνητες τοῖς τοῦ
 ζωδιακοῦ μέρεσι κατά τε τοὺς καλουμένους οἴκους
@@ -1165,7 +1146,7 @@
 καὶ τὸ τῆς Παρθένου.
 <milestone n="39" unit="Camerarius_2ed_page"/></p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:1" n="18">
+<div type="textpart" subtype="chapter" n="18">
 <p>Περὶ τριγώνων
 Ἡ δὲ πρὸς τὰ τρίγωνα συνοικείωσις τοιαύτη τις
 οὖσα τυγχάνει. ἐπειδὴ γὰρ τὸ τρίγωνον καὶ
@@ -1241,7 +1222,7 @@
 <pb xml:id="p.88"/>
 </p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:1" n="19">
+<div type="textpart" subtype="chapter" n="19">
 <p>Περὶ ὑψωμάτων
 Τὰ δὲ καλούμενα τῶν πλανωμένων ὑψώματα
 λόγον ἔχει τοιόνδε ἐπειδὴ γὰρ ὁ ἥλιος ἐν μὲν τῷ
@@ -1287,7 +1268,7 @@
 καὶ αὐτὸς ὥσπερ ὑψοῦται, κατὰ δὲ τοὺς Ἰχθῦς ταπεινοῦται.
 <milestone n="43" unit="Camerarius_2ed_page"/></p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:1" n="20">
+<div type="textpart" subtype="chapter" n="20">
 <p>Περὶ ὁρίων διαθέσεως
 Περὶ δὲ τῶν ὁρίων δισσοὶ μάλιστα φέρονται
 τρόποι, καὶ ὁ μέν ἐστιν Αἰγυπτιακός, ὁ πρὸς τὰς
@@ -1355,7 +1336,7 @@
 <pb xml:id="p.98"/>
 </p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:1" n="21">
+<div type="textpart" subtype="chapter" n="21">
 <p>Κατὰ Χαλδαίους
 Ὁ δὲ Χαλδαϊκὸς τρόπος ἁπλῆν μέν τινα ἔχει καὶ
 μᾶλλον πιθανήν, οὐχ οὕτω δὲ αὐταρκῆ πρός τε
@@ -1461,7 +1442,7 @@
 <pb xml:id="p.108"/>
 </p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:1" n="22">
+<div type="textpart" subtype="chapter" n="22">
 <p>Περὶ τόπων καὶ μοιρῶν
 Διεῖλον δέ τινες καὶ εἰς ἔτι τούτων λεπτομερέστερα
 τμήματα τῆς οἰκοδεσποτίας, τόπους καὶ
@@ -1490,7 +1471,7 @@
 δυνάμεις αὐτοῖς ἐμπεριποιησάντων τοῦ ζωδιακοῦ διαστημάτων.
 </p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:1" n="23">
+<div type="textpart" subtype="chapter" n="23">
 <p>Περὶ προσώπων καὶ λαμπηνῶν
 καὶ τῶν τοιούτων
 Αἱ μὲν οὖν συνοικειώσεις τῶν ἀστέρων καὶ τῶν
@@ -1521,7 +1502,7 @@
 τῆς κατὰ τὸ ἀνόμοιον τῶν περιεχόντων ζῳδίων κράσεως.
 <milestone n="52" unit="Camerarius_2ed_page"/></p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:1" n="24">
+<div type="textpart" subtype="chapter" n="24">
 <p>Περὶ συναφειῶν καὶ ἀπορροιῶν
 καὶ τῶν ἄλλων δυνάμεων
 Καὶ καθʼ ὅλου δὲ συνάπτειν μὲν λέγονται τοῖς
@@ -1559,8 +1540,8 @@
 τῷ ἀνατέλλοντι τόπῳ· μὴ οὕτω δὲ
 ἔχοντες ἀδύναμοι παντελῶς τυγχάνουσιν.</p></div></div>
 
-<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2" n="2">
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:2" n="1">
+<div type="textpart" subtype="book" n="2">
+<div type="textpart" subtype="chapter" n="1">
 <head rend="align(center)"><add>προοίμιον</add></head>
 <p>
 Τὰ μὲν δὴ κυριώτερα τῶν πινακικῶς προεκτεθειμένων
@@ -1616,7 +1597,7 @@
 ἀστέρων τε καὶ δωδεκατημορίων φυσικῆς περιστάσεως.
 </p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:2" n="2">
+<div type="textpart" subtype="chapter" n="2">
 <p>Περὶ τῶν καθʼ ὅλα κλίματα ἰδιωμάτων
 Τῶν τοίνυν ἐθνικῶν ἰδιωμάτων τὰ μὲν καθ̓
 ὅλους παραλλήλους καὶ γωνίας ὅλας διαιρεῖσθαι
@@ -1703,7 +1684,7 @@
 <pb xml:id="p.128"/>
 </p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:2" n="3">
+<div type="textpart" subtype="chapter" n="3">
 <p>Περὶ τῆς τῶν χωρῶν πρὸς τὰ τρίγωνα
 καὶ τοὺς ἀστέρας συνοικειώσεως
 Τεττάρων δὴ τριγωνικῶν σχημάτων ἐν τῷ
@@ -2135,7 +2116,7 @@
 ἀρχόντων ἢ βασιλευόντων γενέσεσιν ἐκπίπτει τὸ μεσουράνημα.
 </p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:2" n="4">
+<div type="textpart" subtype="chapter" n="4">
 <p>Ἔφοδος εἰς τὰς κατὰ μέρος προτελέσεις
 Τούτων οὕτως προεπεσκεμμένων ἀκόλουθον ἂν
 εἴη λοιπὸν τὰς τῶν προτελέσεων ἐφόδους κεφαλαιώδως
@@ -2160,7 +2141,7 @@
 τοῦ ἀποτελεσθησομένου ποιότητα θεωρήσομεν.
 </p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:2" n="5">
+<div type="textpart" subtype="chapter" n="5">
 <p>Περὶ τῆς τῶν διατιθεμένων
 χωρῶν ἐπισκέψεως
 Περὶ μὲν οὖν τοῦ πρώτου καὶ τοπικοῦ τὴν διάληψιν
@@ -2182,7 +2163,7 @@
 οὖσα ἡ ἔκλειψις ἐφαίνετο.
 </p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:2" n="6">
+<div type="textpart" subtype="chapter" n="6">
 <p>Περὶ τοῦ χρόνου τῶν ἀποτελουμένων
 Τὸ δὲ δεύτερον καὶ χρονικὸν κεφάλαιον, καθʼ ὃ
 τοὺς καιροὺς τῶν ἐπισημασιῶν καὶ τῆς παρατάσεως
@@ -2228,7 +2209,7 @@
 ἄνεσιν τῶν ἀποτελουμένων ποιοῦσιν.
 </p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:2" n="7">
+<div type="textpart" subtype="chapter" n="7">
 <p>Περὶ τοῦ γένους τῶν διατιθεμένων
 Τρίτου δʼ ὄντος κεφαλαίου τοῦ γενικοῦ, καθʼ ὃ δεῖ
 διαλαβεῖν περὶ ποῖα τῶν γενῶν ἀποβήσεται τὸ
@@ -2339,7 +2320,7 @@
 σεληνιακὰς ἐπὶ τὸ πλεῖον
 </p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:2" n="8">
+<div type="textpart" subtype="chapter" n="8">
 <p>Περὶ τῆς αὐτοῦ τοῦ ἀποτελέσματος ποιότητος
 Τέταρτον δʼ ἐστὶ κεφάλαιον τὸ περὶ αὐτῆς τῆς
 τοῦ ἀποτελέσματος ποιότητος, τουτέστι, πότερον
@@ -2533,7 +2514,7 @@
 πρὸς ὁπότερον τῶν φωτῶν.
 </p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:2" n="9">
+<div type="textpart" subtype="chapter" n="9">
 <p>Περὶ χρωμάτων τῶν ἐκλείψεων
 καὶ κομητῶν καὶ τῶν τοιούτων
 Τηρητέον δὲ πρὸς τὰς καθʼ ὅλου περιστάσεις καὶ
@@ -2573,7 +2554,7 @@
 φαινόμεναι τάχιον ἐπισημαίνουσιν, ἑσπέριοι δὲ βράδιον.
 </p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:2" n="10">
+<div type="textpart" subtype="chapter" n="10">
 <p>Περὶ τῆς τοῦ ἔτους νουμηνίας
 Δεδειγμένης δὲ τῆς ἐφόδου τῆς περὶ τὰς καθ̓
 ὅλου περιστάσεις χωρῶν τε καὶ πόλεων, λοιπὸν ἂν
@@ -2649,7 +2630,7 @@
 φύσεως εἰπεῖν.
 </p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:2" n="11">
+<div type="textpart" subtype="chapter" n="11">
 <p>Περὶ τῆς μερικῆς πρὸς τὰ καταστήματα
 φύσεως τῶν ζῳδίων
 Τὸ μὲν οὖν τοῦ Κριοῦ δωδεκατημόριον καθʼ ὅλου
@@ -2725,7 +2706,7 @@
 <pb xml:id="p.206"/>
 </p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:2" n="12">
+<div type="textpart" subtype="chapter" n="12">
 <p>Περὶ τῆς ἐπὶ μέρους τῶν
 καταστημάτων ἐπισκέψεως
 Τούτων δὲ οὕτως προεκτεθειμένων αἱ κατὰ μέρος
@@ -2807,7 +2788,7 @@
 ἀστέρες καὶ ταῖς ἐπὶ μέρους τύχωσι συσχηματιζόμενοι.
 <milestone n="100" unit="Camerarius_2ed_page"/></p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:2" n="13">
+<div type="textpart" subtype="chapter" n="13">
 <p>Περὶ τῆς τῶν μετεώρων σημειώσεως
 Χρήσιμοι δʼ ἂν εἶεν πρὸς τὰς τῶν κατὰ μέρος
 ἐπισημασιῶν προγνώσεις καὶ αἱ τῶν γινομένων
@@ -2898,8 +2879,8 @@
 προγνώσεως τὰς πραγματείας ἐν τοῖς ἑξῆς κατὰ
 τὴν προσήκουσαν ἀκολουθίαν ἐφοδεύσομεν.</p></div></div>
 <pb xml:id="p.220"/>
-<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2" n="3">
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:3" n="1">
+<div type="textpart" subtype="book" n="3">
+<div type="textpart" subtype="chapter" n="1">
 <head rend="align(center)">προοίμιον</head>
 <p>
 Ἐφωδευμένης ἡμῖν ἐν τοῖς ἔμπροσθεν τῆς περὶ
@@ -3022,7 +3003,7 @@
 ὑποπιπτόντων ἰδιωμάτων.
 </p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:3" n="2">
+<div type="textpart" subtype="chapter" n="2">
 <p>Περὶ μοίρας ὡροσκοπούσης
 Ἐπειδὴ περὶ τοῦ πρώτου καὶ κυριωτάτου, τουτέστι
 τοῦ μορίου τῆς κατὰ τὴν ἐκτροπὴν ὥρας, ἀπορία
@@ -3079,7 +3060,7 @@
 καὶ τὰ λοιπὰ τῶν κέντρων διαστησόμεθα.
 </p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:3" n="3">
+<div type="textpart" subtype="chapter" n="3">
 <p>Διαίρεσις γενεθλιαλογίας
 Τούτων δὴ προεκτεθειμένων, εἴ τις αὐτῆς τῆς
 τάξεως ἕνεκα διαιροίη τὸ καθʼ ὅλου τῆς γενεθλιαλογικῆς
@@ -3161,7 +3142,7 @@
 ἐπαναφορῶν βραδύτεροι.
 </p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:3" n="4">
+<div type="textpart" subtype="chapter" n="4">
 <p>Περὶ γονέων
 Ὁ μὲν οὖν προηγούμενος τύπος τῆς κατʼ εἶδος
 ἐπισκέψεως, οὗ διὰ παντὸς ἔχεσθαι προσήκει,
@@ -3304,7 +3285,7 @@
 τὰς τοῦ κόσμου γωνίας διάστασις.
 </p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:3" n="5">
+<div type="textpart" subtype="chapter" n="5">
 <p>Περι ἀδελφῶν
 Ὁ μὲν οὖν περὶ γονέων τόπος σχεδὸν καὶ ἀπὸ
 τούτων ἂν ἡμῖν γένοιτο καταφανής· ὁ δὲ περὶ
@@ -3355,7 +3336,7 @@
 ὡς ἐπὶ γενέσεως συνθεωρουμένων.
 </p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:3" n="6">
+<div type="textpart" subtype="chapter" n="6">
 <p>Περὶ ἀρρενικῶν καὶ θηλυκῶν
 Ὑπʼ ὄψιν ἤδη καὶ τοῦ περὶ ἀδελφῶν λόγου κατὰ
 τὸν ἀρμόζοντα καὶ φυσικὸν τρόπον ἡμῖν γεγονότος,
@@ -3385,7 +3366,7 @@
 τὸ πλεῖστον ἐπικράτησιν τοῦ γένους προσήκει καταστοχάζεσθαι.
 </p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:3" n="7">
+<div type="textpart" subtype="chapter" n="7">
 <p>Περὶ διδυμογόνων
 Καὶ περὶ τῶν γεννωμένων δὲ ὁμοίως ἀνὰ δύο ἢ
 καὶ πλειόνων τοὺς αὐτοὺς δύο τόπους παρατηρεῖν
@@ -3426,7 +3407,7 @@
 τῶν τοιούτων συμπτωμάτων ὥσπερ ἐπιφανείας.
 </p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:3" n="8">
+<div type="textpart" subtype="chapter" n="8">
 <p>Περὶ τεράτων
 Οὐκ ἀλλότριος δὲ τῆς προκειμένης σκέψεως οὐδ̓
 ὁ περὶ τῶν τεράτων λόγος. πρῶτον μὲν γὰρ
@@ -3477,7 +3458,7 @@
 κωφούς, εὐφυεῖς μέντοι καὶ πανούργους ἄλλως ἀπεργάζεται.
 </p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:3" n="9">
+<div type="textpart" subtype="chapter" n="9">
 <p>Περὶ ἀτρόφων
 Λοιποῦ δʼ ὄντος εἰς τὰ κατʼ αὐτὴν τὴν γένεσιν
 τοῦ περὶ ἀτρόφων λόγου, προσήκει διαλαβεῖν ὅτι
@@ -3552,7 +3533,7 @@
 αὐτὸν αἰτίας συγγεγενημένον.
 </p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:3" n="10">
+<div type="textpart" subtype="chapter" n="10">
 <p>Περὶ χρόνων ζωῆς
 Τῶν δὲ μετὰ τὴν γένεσιν συμπτωμάτων ἡγεῖται
 μὲν ὁ περὶ χρόνων ζωῆς λόγος, ἐπειδήπερ κατὰ
@@ -3920,7 +3901,7 @@
 καὶ ἧττον αὐτῶν κατὰ τὸν αὐτὸν τρόπον ἐπισκεπτομένους.
 </p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:3" n="11">
+<div type="textpart" subtype="chapter" n="11">
 <p>Περὶ μορφῆς καὶ κράσεως
 σωματικῆς
 Ἐφοδευομένης δὲ καὶ τῆς τοῦ περὶ χρόνων ζωῆς
@@ -4051,7 +4032,7 @@
 τὰς κράσεις τῶν σωμάτων καταστοχάζεσθαι.
 </p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:3" n="12">
+<div type="textpart" subtype="chapter" n="12">
 <p>Περὶ σινῶν καὶ παθῶν σωματικῶν
 Ἑπομένου δὲ τούτοις τοῦ περὶ τὰ σωματικὰ σίνη
 τε καὶ πάθη λόγου, συνάψομεν αὐτοῖς κατὰ τὸ
@@ -4259,7 +4240,7 @@
 τοῖς ἔχουσι περιγινομένου.
 </p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:3" n="13">
+<div type="textpart" subtype="chapter" n="13">
 <p>Περὶ ποιότητος ψυχῆς
 Περὶ μὲν οὖν τῶν σωματικῶν συμπτωμάτων ὁ
 τύπος τῆς ἐπισκέψεως τοιοῦτος ἄν τις εἴη. τῶν
@@ -4628,7 +4609,7 @@
 ὅλως ἐπὶ τὸ δυσκατορθώτερον.
 </p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:3" n="14">
+<div type="textpart" subtype="chapter" n="14">
 <p>Περὶ παθῶν ψυχικῶν
 Ἐπεὶ δὲ τοῖς τῆς ψυχῆς ἰδιώμασιν ἀκολουθεῖ πως
 καὶ ὁ περὶ τῶν ἐξαιρέτων αὐτῆς παθῶν λόγος, καθ̓
@@ -4762,8 +4743,8 @@
 Ἑρμοῦ πρός τε τὸ περιβοητότερον καὶ τὸ τῶν
 παθῶν εὐκινητότερον καὶ πολυτροπώτερον καὶ εὐπροσκοπώτερον.</p></div></div>
 
-<div type="textpart" subtype="book" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2" n="4">
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:4" n="1">
+<div type="textpart" subtype="book" n="4">
+<div type="textpart" subtype="chapter" n="1">
 <head rend="align(center)"><add>προοίμιον</add></head>
 <p>
 Τὰ μὲν οὖν πρὸ τῆς γενέσεως καὶ τὰ κατʼ αὐτὴν
@@ -4777,7 +4758,7 @@
 σώματος οἰκειώσεσιν, ἡ δʼ ἀξιωματικὴ ταῖς τῆς ψυχῆς.
 </p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:4" n="2">
+<div type="textpart" subtype="chapter" n="2">
 <p>Περὶ τύχης κτητικῆς
 Τὰ μὲν οὖν τῆς κτήσεως ὁποῖά τινα ἔσται
 ληπτέον ἀπὸ τοῦ καλουμένου κλήρου τῆς τύχης,
@@ -4818,7 +4799,7 @@
 αἴτιον ποιούντων πρὸς τὰ κέντρα καὶ τὰς ἐπαναφορὰς προσνεύσεως.
 </p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:4" n="3">
+<div type="textpart" subtype="chapter" n="3">
 <p>Περὶ τύχης ἀξιωματικῆς
 Τὰ δὲ τῆς ἀξίας καὶ τῆς τοιαύτης εὐδαιμονίας
 δεήσει σκοπεῖν ἀπό τε τῆς τῶν φωτῶν διαθέσεως
@@ -4879,7 +4860,7 @@
 καὶ οἰκονομίαν τῶν πραγμάτων.
 </p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:4" n="4">
+<div type="textpart" subtype="chapter" n="4">
 <p>Περὶ πράξεως ποιότητος
 Ὁ δὲ τῆς πράξεως τὴν κυρίαν ἐπέχων λαμβάνεται
 κατὰ τρόπους δύο, ἀπὸ τοῦ τε ἡλίου καὶ τοῦ μεσουρανοῦντος
@@ -5021,7 +5002,7 @@
 καὶ τὰ ἑσπέρια κέντρα ἀεὶ διαθέσεως.
 </p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:4" n="5">
+<div type="textpart" subtype="chapter" n="5">
 <p>Περὶ συναρμογῶν
 Ἑξῆς δὲ τούτοις ὄντος τοῦ περὶ συναρμογῶν
 λόγου, περὶ μὲν τῶν κατὰ νόμους ἀνδρὸς καὶ
@@ -5216,7 +5197,7 @@
 Ἑρμοῦ πρὸς τὸ διαβοητότερον καὶ εὐπταιστότερον.
 </p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:4" n="6">
+<div type="textpart" subtype="chapter" n="6">
 <p>Περὶ τέκνων
 Ἐπειδὴ δὲ τῷ περὶ γάμου τόπῳ καὶ ὁ περὶ τέκνων
 ἀκολουθεῖ, σκοπεῖν δεήσει τοὺς τῷ κατὰ κορυφὴν
@@ -5276,7 +5257,7 @@
 ὁλοσχερεστέρων ἐπίσκεψιν ποιούμενος.
 </p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:4" n="7">
+<div type="textpart" subtype="chapter" n="7">
 <p>Περὶ φίλων καὶ ἐχθρῶν
 Τῶν δὲ φιλικῶν διαθέσεων καὶ τῶν ἐναντίων, ὧν
 τὰς μὲν μείζους καὶ πολυχρονίους καλοῦμεν συμπαθείας
@@ -5382,7 +5363,7 @@
 <pb xml:id="p.422"/>
 </p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:4" n="8">
+<div type="textpart" subtype="chapter" n="8">
 <p>Περὶ ξενιτείας
 Ὁ δὲ περὶ ξενιτείας τόπος καταλαμβάνεται διὰ
 τῆς τῶν φωτῶν πρὸς τὰ κέντρα στάσεως, ἀμφοτέρων
@@ -5450,7 +5431,7 @@
 ταῦτα μὲν ἡμῖν μέχρι τοσούτων ὑποτετυπώσθω.
 </p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:4" n="9">
+<div type="textpart" subtype="chapter" n="9">
 <p>Περὶ θανάτου ποιότητος
 Καταλειπομένης δʼ ἐπὶ πᾶσι τῆς περὶ τὸ ποιὸν
 <milestone n="198" unit="Camerarius_2ed_page"/> τῶν θανάτων ἐπισκέψεως, προδιαληψόμεθα διὰ
@@ -5581,7 +5562,7 @@
 τύχῃ τοὺς εἰρημένους τόπους.
 </p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:4" n="10">
+<div type="textpart" subtype="chapter" n="10">
 <p>Περὶ χρόνων διαιρέσεως
 Ἐφωδευμένου δὲ ἡμῖν κεφαλαιωδῶς τοῦ τύπου
 τῆς καθʼ ἕκαστον εἶδος ἐπισκέψεως μέχρι μόνων
@@ -5836,7 +5817,7 @@
 καιρῶν ἐπισκέψεως τοιοῦτός τις ἂν γίγνοιτο,
 <pb xml:id="p.458"/>
 </p></div>
-  <div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:4" n="10a">
+  <div type="textpart" subtype="chapter" n="10a">
 <head rend="align(center)" xml:lang="eng">Conclusion according to Parisinus 2425:</head>
 <p>
 κατὰ τὸν ἁρμόζοντα ταῖς φυσικαῖς χρηματείαις
@@ -5852,7 +5833,7 @@
 γενεθλιαλογικοῦ τόπου κεφαλαιωδῶς <add>καλῶς</add> ἂν
 ἔχοι καὶ τῇδε τῇ πραγματείᾳ τὸ προσῆκον ἐπιθεῖναι τέλος.</p></div>
 
-<div type="textpart" subtype="chapter" xml:base="urn:cts:greekLit:tlg0363.tlg007.perseus-grc2:4" n="10b">
+<div type="textpart" subtype="chapter" n="10b">
 <head rend="align(center)" xml:lang="eng">Conclusion according to MADProc.Cam.:</head>
 <p>
 τὰ δὲ εἴδη τῶν ἀποτελεσμάτων τῶν συμβαινόντων

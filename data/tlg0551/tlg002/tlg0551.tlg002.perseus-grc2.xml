@@ -47,18 +47,9 @@
       </fileDesc>
 
       <encodingDesc>
-         <refsDecl n="CTS">
-            <cRefPattern n="fragment" matchPattern="(\w+)"
-               replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
-               <p>This pointer pattern extracts fragmentary quote.</p>
-            </cRefPattern>
 
-         </refsDecl>
-
-         <refsDecl xml:id="CTS">
-            <citeStructure match="/TEI/text/body" use="@xml:base">
-               <citeStructure unit="fragment" delim=":" match=".//div[@subtype='fragment']" use="@n" />
-            </citeStructure>
+         <refsDecl n="default" default="true">
+           <citeStructure match="/TEI/text/body/div/div" use="@n" unit="fragment" />
          </refsDecl>
       </encodingDesc>
       <profileDesc>
@@ -80,7 +71,7 @@
    </teiHeader>
 
    <text xml:lang="grc">
-      <body xml:base="urn:cts:greekLit:tlg0551.tlg002.perseus-grc2">
+      <body>
          <div n="urn:cts:greekLit:tlg0551.tlg002.perseus-grc2" xml:lang="grc" type="edition">
             <head>ἐκ τῆς Βασιλικῆς</head>
             <div type="textpart" n="1" subtype="fragment" xml:lang="grc">

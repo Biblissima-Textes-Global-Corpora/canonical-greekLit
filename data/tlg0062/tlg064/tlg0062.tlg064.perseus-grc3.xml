@@ -60,19 +60,11 @@
 <p>optical character recognition</p>
 </correction>
 </editorialDecl>
-    <refsDecl n="CTS">
-        <cRefPattern n="section" matchPattern="(\w+)"
-            replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
-            <p>This pointer pattern extracts section.</p>
-        </cRefPattern>
-    </refsDecl>
 <!-- <refsDecl doctype="TEI.2">
 <state unit="section" n="chunk"/>
 </refsDecl>-->
-<refsDecl xml:id="CTS">
-  <citeStructure match="/TEI/text/body" use="@xml:base">
-    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
-  </citeStructure>
+<refsDecl n="default" default="true">
+  <citeStructure match="/TEI/text/body/div/div" use="@n" unit="section" />
 </refsDecl>
 </encodingDesc>
 <profileDesc>
@@ -86,13 +78,13 @@
 </teiHeader>
 
 <text xml:lang="grc">
-<body xml:base="urn:cts:greekLit:tlg0062.tlg064.perseus-grc3">
+<body>
 <div n="urn:cts:greekLit:tlg0062.tlg064.perseus-grc3" type="edition" xml:lang="grc">
 <pb n="v.6.p.418"/>
 <head>ΠΡΟΣ ΤΟΝ ΕΙΠΟΝΤΑ, ΠΡΟΜΗΘΕΥΣ
 ΕΙ ΕΝ ΛΟΓΟΙΣ</head>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg064.perseus-grc3" n="1"><p> Οὐκοῦν Προμηθέα με εἶναι φής; εἰ μὲν κατὰ
+<div type="textpart" subtype="section" n="1"><p> Οὐκοῦν Προμηθέα με εἶναι φής; εἰ μὲν κατὰ
 τοῦτο, ὦ ἄριστε, ὡς πηλίνων κἀμοὶ τῶν ἔργων
 ὄντων, γνωρίζω τὴν εἰκόνα καί φημι ὅμοιος εἶναι
 αὐτῷ, οὐδ’ ἀναίνομαι πηλοπλάθος ἀκούειν, εἰ καὶ
@@ -121,7 +113,7 @@
 <pb n="v.6.p.420"/>
 </p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg064.perseus-grc3" n="2"><p> Ἡμεῖς δὲ οἱ ἐς τὰ πλήθη παριόντες καὶ τὰς
+<div type="textpart" subtype="section" n="2"><p> Ἡμεῖς δὲ οἱ ἐς τὰ πλήθη παριόντες καὶ τὰς
 τοιαύτας τῶν ἀκροάσεων ἐπαγγέλλοντες εἴδωλα
 ἄττα ἐπιδεικνύμεθα, καὶ τὸ μὲν ὅλον ἐν πηλῷ,
 καθάπερ ἔφην μικρὸν ἔμπροσθεν, ἡ πλαστικὴ κατὰ
@@ -151,7 +143,7 @@
 
 </p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg064.perseus-grc3" n="3"><p> Καίτοι, φαίη τις ἂν παραμυθούμενος, οὐ ταῦτα
+<div type="textpart" subtype="section" n="3"><p> Καίτοι, φαίη τις ἂν παραμυθούμενος, οὐ ταῦτα
 εἴκασέ σε
 <note xml:lang="mul" n="6.420.5">εἴκασέ σε Dindorf: εἰκάσαι MSS.</note>
  τῷ Προμηθεῖ, ἀλλὰ τὸ καινουργὸν
@@ -188,7 +180,7 @@
  πεπονθότα.
 </p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg064.perseus-grc3" n="4"><p> Πτολεμαῖος γοῦν
+<div type="textpart" subtype="section" n="4"><p> Πτολεμαῖος γοῦν
 <note xml:lang="mul" n="6.422.4">So Seager: οὖν MSS.</note>
  ὁ Λάγου δύο καινὰ ἐς
 Αἴγυπτον ἄγων, κάμηλόν τε Βακτριανὴν παμμέλαιναν
@@ -221,7 +213,7 @@
 ἐδωρήσατο καλῶς αὐλήσαντι παρὰ τὸν πότον.
 </p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg064.perseus-grc3" n="5"><p> Δέδοικα δὲ μὴ καὶ τοὐμὸν κάμηλος ἐν Αἰγυπτίοις
+<div type="textpart" subtype="section" n="5"><p> Δέδοικα δὲ μὴ καὶ τοὐμὸν κάμηλος ἐν Αἰγυπτίοις
 ᾖ, οἱ δὲ ἄνθρωποι τὸν χαλινὸν ἔτι αὐτῆς
 θαυμάζωσι
 <note xml:lang="mul" n="6.424.2">Marcilius: θαυμάζουσι MSS.</note>
@@ -243,7 +235,7 @@
 συνέφθειρεν.
 </p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg064.perseus-grc3" n="6"><p> Οὐ πάνυ γοῦν συνήθη καὶ φίλα ἐξ ἀρχῆς ἦν ὁ
+<div type="textpart" subtype="section" n="6"><p> Οὐ πάνυ γοῦν συνήθη καὶ φίλα ἐξ ἀρχῆς ἦν ὁ
 διάλογος καὶ ἡ κωμῳδία, εἴ γε ὁ μὲν οἴκοι καθ'
 ἑαυτὸν καὶ νὴ Δία ἐν τοῖς περιπάτοις μετ' ὀλίγων
 τὰς διατριβὰς ἐποιεῖτο, ἡ δὲ παραδοῦσα τῷ
@@ -274,7 +266,7 @@
 οὐδὲ εὐμαρῶς ἀνεχόμενα τὴν κοινωνίαν.
 </p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg064.perseus-grc3" n="7"><p> Δέδια τοίνυν μὴ αὖθις ὅμοιόν τι τῷ Προμηθεῖ
+<div type="textpart" subtype="section" n="7"><p> Δέδια τοίνυν μὴ αὖθις ὅμοιόν τι τῷ Προμηθεῖ
 τῷ σῷ πεποιηκὼς φαίνωμαι τὸ θῆλυ τῷ ἄρρενι
 ἐγκαταμίξας καὶ δἰ αὐτὸ δίκην ὑπόσχω. μᾶλλον
 δὲ καὶ κατ' ἄλλο τι τοιοῦτος ἂν φανείην,

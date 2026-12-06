@@ -47,24 +47,12 @@
 			</sourceDesc>
 		</fileDesc>
 		<encodingDesc>
-			<refsDecl n="CTS">
-				<cRefPattern n="section"
-					matchPattern="(\w+)"
-					replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
-					<p>This pointer pattern extracts section</p>
-				</cRefPattern>
-			</refsDecl>
-			<refsDecl>
-				<refState unit="section"/>
-			</refsDecl>
 			<editorialDecl>
 				<quotation marks="none"/>
 			</editorialDecl>
-				<refsDecl xml:id="CTS">
-		  <citeStructure match="/TEI/text/body" use="@xml:base">
-		    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
-		  </citeStructure>
-		</refsDecl>
+				<refsDecl n="default" default="true">
+				  <citeStructure match="/TEI/text/body/div/div" use="@n" unit="section" />
+				</refsDecl>
 </encodingDesc>
 		<profileDesc>
 			<langUsage>
@@ -80,7 +68,7 @@
 		</revisionDesc>
 	</teiHeader>
 	<text xml:lang="grc">
-		<body xml:base="urn:cts:greekLit:tlg0014.tlg042.perseus-grc2">
+		<body>
 			<div n="urn:cts:greekLit:tlg0014.tlg042.perseus-grc2" type="edition" xml:lang="grc">
 				<div type="textpart" subtype="section" n="1"><p rend="indent">πολλὰ κἀγαθὰ γένοιτο, ὦ ἄνδρες δικασταί, πρῶτον μὲν ὑμῖν ἅπασιν, ἔπειτα δὲ καὶ Σόλωνι τῷ νομοθετήσαντι τὸν περὶ τῶν ἀντιδόσεων νόμον. εἰ μὴ γὰρ οὗτος ἡμῖν σαφῶς διώρισεν, τί πρῶτον δεῖ ποιεῖν τοὺς ἀντιδεδωκότας καὶ τί δεύτερον καὶ τἄλλα δʼ ἐφεξῆς, οὐκ οἶδʼ ὅποι προῆλθεν ἂν ἡ τουτουὶ Φαινίππου τόλμα, ὅπου γε καὶ νῦν ἅπαντα ταῦτα προλέγοντος ἡμῖν τοῦ νόμου, ὅμως οὐδὲν φροντίσας τῶν ἐν αὐτῷ γεγραμμένων δικαίων, ἀντὶ μὲν τοῦ τριῶν ἡμερῶν ἀφʼ ἧς ὤμοσε τὴν ἀπόφασιν δοῦναί μοι τῆς οὐσίας τῆς αὑτοῦ κατὰ τὸν νόμον, ἢ εἰ μὴ τότʼ ἐβούλετο, τῇ γʼ ἕκτῃ <add>φθίνοντος</add> δοῦναι τοῦ βοηδρομιῶνος μηνός, ἣν δεηθείς μου ἔθετο καὶ ἐν ᾗ ὡμολόγησε δώσειν τὴν ἀπόφασιν, <milestone unit="section" resp="editor" n="2"/>οὐδέτερα τούτων ἐποίησεν, </p></div> 
 <div type="textpart" subtype="section" n="2"><p>ἀλλὰ καταφρονήσας ἀμφοτέρων, καὶ ἡμῶν καὶ τοῦ νόμου, δευτέρῳ μηνὶ ἔδωκεν, δυοῖν ἢ τρισὶν ἡμέραις πρότερον τῆς εἰς τὸ δικαστήριον εἰσόδου, τὸν δʼ ἄλλον ἅπαντʼ ἐκποδὼν ἦν χρόνον· ἀντὶ δὲ τοῦ τὰ σημεῖα ἐᾶν τῶν οἰκημάτων ἃ παρεσημηνάμην, ἐλθὼν εἰς ἀγρὸν ἀνέῳξε καὶ τὰς κριθὰς ἐξεφόρησεν καὶ τἄλλα, ὥσπερ ἐξουσίαν δεδωκότος αὐτῷ τοῦ νόμου ποιεῖν ὅ τι ἂν βούληται καὶ μὴ ὡς δίκαιόν ἐστιν.</p> </div> 

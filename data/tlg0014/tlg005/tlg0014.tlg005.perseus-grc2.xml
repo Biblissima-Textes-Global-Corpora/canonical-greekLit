@@ -50,25 +50,13 @@
 		</fileDesc>
 
 		<encodingDesc>
-			<refsDecl n="CTS">
-				<cRefPattern n="section"
-					matchPattern="(\w+)"
-					replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
-					<p>This pointer pattern extracts section</p>
-				</cRefPattern>
-			</refsDecl>
 			
-			<refsDecl>
-				<refState unit="section"/>
-			</refsDecl>
 			<editorialDecl>
 				<quotation marks="none"/>
 			</editorialDecl>
-				<refsDecl xml:id="CTS">
-		  <citeStructure match="/TEI/text/body" use="@xml:base">
-		    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
-		  </citeStructure>
-		</refsDecl>
+				<refsDecl n="default" default="true">
+				  <citeStructure match="/TEI/text/body/div/div" use="@n" unit="section" />
+				</refsDecl>
 </encodingDesc>
 		<profileDesc>
 			<langUsage>
@@ -88,7 +76,7 @@
 	</teiHeader>
 	
 	<text xml:lang="grc">
-		<body xml:base="urn:cts:greekLit:tlg0014.tlg005.perseus-grc2">
+		<body>
 			<div n="urn:cts:greekLit:tlg0014.tlg005.perseus-grc2" type="edition" xml:lang="grc">
 				<div type="textpart" subtype="section" n="1"><p rend="indent">ὁρῶ μέν, ὦ ἄνδρες Ἀθηναῖοι, τὰ παρόντα πράγματα πολλὴν δυσκολίαν ἔχοντα καὶ ταραχὴν οὐ μόνον τῷ πολλὰ προεῖσθαι καὶ μηδὲν εἶναι προὔργου περὶ αὐτῶν εὖ λέγειν, ἀλλὰ καὶ περὶ τῶν ὑπολοίπων κατὰ ταὐτὰ μηδὲ καθʼ ἓν τὸ συμφέρον πάντας ἡγεῖσθαι, ἀλλὰ τοῖς μὲν ὡδί, τοῖς δʼ ἑτέρως δοκεῖν.</p></div> 
 <div type="textpart" subtype="section" n="2"><p>δυσκόλου δʼ ὄντος φύσει καὶ χαλεποῦ τοῦ βουλεύεσθαι, ἔτι πολλῷ χαλεπώτερον ὑμεῖς αὐτὸ πεποιήκατʼ, ὦ ἄνδρες Ἀθηναῖοι· οἱ μὲν γὰρ ἄλλοι πάντες ἄνθρωποι πρὸ τῶν πραγμάτων εἰώθασι χρῆσθαι τῷ βουλεύεσθαι, ὑμεῖς δὲ μετὰ τὰ πράγματα. ἐκ δὲ τούτου συμβαίνει παρὰ πάντα τὸν χρόνον ὃν οἶδʼ ἐγώ, τὸν μὲν οἷς ἂν ἁμάρτητʼ ἐπιτιμῶντα εὐδοκιμεῖν καὶ δοκεῖν εὖ λέγειν, τὰ δὲ πράγματα καὶ περὶ ὧν βουλεύεσθʼ ἐκφεύγειν ὑμᾶς.</p></div> 

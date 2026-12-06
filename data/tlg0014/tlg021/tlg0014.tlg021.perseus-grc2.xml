@@ -47,24 +47,12 @@
 			</sourceDesc>
 		</fileDesc>
 		<encodingDesc>
-			<refsDecl n="CTS">
-				<cRefPattern n="section"
-					matchPattern="(\w+)"
-					replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
-					<p>This pointer pattern extracts section</p>
-				</cRefPattern>
-			</refsDecl>
-			<refsDecl>
-				<refState unit="section"/>
-			</refsDecl>
 			<editorialDecl>
 				<quotation marks="none"/>
 			</editorialDecl>
-				<refsDecl xml:id="CTS">
-		  <citeStructure match="/TEI/text/body" use="@xml:base">
-		    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
-		  </citeStructure>
-		</refsDecl>
+				<refsDecl n="default" default="true">
+				  <citeStructure match="/TEI/text/body/div/div" use="@n" unit="section" />
+				</refsDecl>
 </encodingDesc>
 		<profileDesc>
 			<langUsage>
@@ -82,7 +70,7 @@
 	</teiHeader>
 	
 	<text xml:lang="grc">
-		<body xml:base="urn:cts:greekLit:tlg0014.tlg021.perseus-grc2">
+		<body>
 		<div n="urn:cts:greekLit:tlg0014.tlg021.perseus-grc2" type="edition" xml:lang="grc"> 	
 <div type="textpart" subtype="section" n="1"><p rend="indent">τὴν μὲν ἀσέλγειαν, ὦ ἄνδρες δικασταί, καὶ τὴν ὕβριν, ᾗ πρὸς ἅπαντας ἀεὶ χρῆται Μειδίας, οὐδένʼ οὔθʼ ὑμῶν οὔτε τῶν ἄλλων πολιτῶν ἀγνοεῖν οἴομαι. ἐγὼ δʼ, ὅπερ ἂν καὶ ὑμῶν ἕκαστος ὑβρισθεὶς προείλετο πρᾶξαι, τοῦτο καὶ αὐτὸς ἐποίησα, καὶ προὐβαλόμην ἀδικεῖν τοῦτον περὶ τὴν ἑορτήν, οὐ μόνον πληγὰς ὑπʼ αὐτοῦ λαβὼν τοῖς Διονυσίοις, ἀλλὰ καὶ ἄλλα πολλὰ καὶ βίαια παθὼν παρὰ πᾶσαν τὴν χορηγίαν.</p></div> 
 <div type="textpart" subtype="section" n="2"><p>ἐπειδὴ δὲ καλῶς καὶ τὰ δίκαια ποιῶν ὁ δῆμος ἅπας οὕτως ὠργίσθη καὶ παρωξύνθη καὶ σφόδρʼ ἐσπούδασεν ἐφʼ οἷς ἠδικημένῳ μοι συνῄδει, ὥστε πάντα ποιοῦντος τούτου καί τινων ἄλλων ὑπὲρ αὐτοῦ, οὐκ ἐπείσθη οὐδʼ ἀπέβλεψεν εἰς τὰς οὐσίας τὰς τούτων οὐδὲ τὰς ὑποσχέσεις, ἀλλὰ μιᾷ γνώμῃ κατεχειροτόνησεν αὐτοῦ, πολλοί μοι προσιόντες, ὦ ἄνδρες δικασταί, καὶ τῶν ἐν τῷ δικαστηρίῳ νῦν ὄντων ὑμῶν καὶ τῶν ἄλλων πολιτῶν ἠξίουν καὶ παρεκελεύοντʼ ἐπεξελθεῖν καὶ παραδοῦναι τοῦτον εἰς ὑμᾶς, ὡς μὲν ἐμοὶ δοκεῖ, διʼ ἀμφότερʼ, ὦ ἄνδρες Ἀθηναῖοι, νὴ τοὺς θεούς, καὶ δεινὰ πεπονθέναι νομίζοντες ἐμὲ καὶ δίκην ἅμα βουλόμενοι λαβεῖν ὧν ἐπὶ τῶν ἄλλων ἐτεθέαντο θρασὺν ὄντα καὶ βδελυρὸν καὶ οὐδὲ καθεκτὸν ἔτι.</p></div> 

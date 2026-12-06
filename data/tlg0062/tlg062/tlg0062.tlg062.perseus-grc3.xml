@@ -60,19 +60,11 @@
 <p>optical character recognition</p>
 </correction>
 </editorialDecl>
-    <refsDecl n="CTS">
-        <cRefPattern n="section" matchPattern="(\w+)"
-            replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
-            <p>This pointer pattern extracts section.</p>
-        </cRefPattern>
-    </refsDecl>
 <!-- <refsDecl doctype="TEI.2">
 <state unit="section" n="chunk"/>
 </refsDecl>-->
-<refsDecl xml:id="CTS">
-  <citeStructure match="/TEI/text/body" use="@xml:base">
-    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
-  </citeStructure>
+<refsDecl n="default" default="true">
+  <citeStructure match="/TEI/text/body/div/div" use="@n" unit="section" />
 </refsDecl>
 </encodingDesc>
 <profileDesc>
@@ -86,12 +78,12 @@
 </teiHeader>
 
 <text xml:lang="grc">
-<body xml:base="urn:cts:greekLit:tlg0062.tlg062.perseus-grc3">
+<body>
 <div n="urn:cts:greekLit:tlg0062.tlg062.perseus-grc3" type="edition" xml:lang="grc">
 <pb n="v.6.p.240"/>
 <head>ΣΚΥΘΗΣ Η ΠΡΟΞΕΝΟΣ</head>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg062.perseus-grc3" n="1"><p> Οὐ πρῶτος
+<div type="textpart" subtype="section" n="1"><p> Οὐ πρῶτος
 <note xml:lang="mul" n="6.240.1">πρῶτος edd.: πρῶτον MSS.</note>
  Ἀνάχαρσις ἀφίκετο ἐκ Σκυθίας
 Ἀθήναζε παιδείας ἐπιθυμίᾳ τῆς Ἑλληνικῆς, ἀλλὰ
@@ -114,7 +106,7 @@
 ἐξεῖναι θεοποιεῖν τοὺς Σκύθας ἐπὶ τῆς Ἑλλάδος.
 </p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg062.perseus-grc3" n="2"><p> Κατὰ τὸν λοιμὸν τὸν μέγαν ἔδοξεν ἡ Ἀρχιτέλους
+<div type="textpart" subtype="section" n="2"><p> Κατὰ τὸν λοιμὸν τὸν μέγαν ἔδοξεν ἡ Ἀρχιτέλους
 γυνή, Ἀρεοπαγίτου ἀνδρός, ἐπιστάντα οἱ τὸν
 
 
@@ -149,7 +141,7 @@
 πόλιν.
 </p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg062.perseus-grc3" n="3"><p> Ἀλλὰ γὰρ οὗπερ ἕνεκα ἐμνήσθην αὐτοῦ, ἔζη
+<div type="textpart" subtype="section" n="3"><p> Ἀλλὰ γὰρ οὗπερ ἕνεκα ἐμνήσθην αὐτοῦ, ἔζη
 μὲν ἔτι ὁ Τόξαρις, ὁ Ἀνάχαρσις δὲ ἄρτι καταπεπλευκὼς
 ἀνῄει ἐκ Πειραιῶς, οἷα δὴ ξένος καὶ
 βάρβαρος οὐ μετρίως τεταραγμένος ἔτι τὴν
@@ -180,7 +172,7 @@
 τοῦ χρόνου.
 </p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg062.perseus-grc3" n="4"><p> Ἀλλὰ Τόξαρις Σκυθιστὶ προσειπὼν αὐτόν, Οὐ
+<div type="textpart" subtype="section" n="4"><p> Ἀλλὰ Τόξαρις Σκυθιστὶ προσειπὼν αὐτόν, Οὐ
 σύ, ἔφη, Ἀνάχαρσις ὢν τυγχάνεις ὁ Δαυκέτου;
 ἐδάκρυσεν ὑφ' ἡδονῆς ὁ Ἀνάχαρσις, ὅτι καὶ
 ὁμόφωνον εὑρήκει τινά, καὶ τοῦτον εἰδότα ὅστις
@@ -214,7 +206,7 @@
 περιίδῃς ἀθέατον αὐτῶν ἀναστρέψοντα.
 </p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg062.perseus-grc3" n="5"><p> Τοῦτο μέν, ἔφη ὁ Τόξαρις, ἥκιστα ἐρωτικὸν
+<div type="textpart" subtype="section" n="5"><p> Τοῦτο μέν, ἔφη ὁ Τόξαρις, ἥκιστα ἐρωτικὸν
 εἴρηκας, ἐπὶ τὰς θύρας αὐτὰς ἐλθόντα οἴχεσθαι
 ἀπιόντα. πλὴν ἀλλὰ θάρρει. οὐ γὰρ ἄν, ὡς φής,
 ἀπέλθοις οὐδ’ ἂν ἀφείη σε ῥᾳδίως ἡ πόλις· οὐχ
@@ -245,7 +237,7 @@
 χαρίσασθαι δυναίμην ἢ συστήσας ἐκείνῳ.
 </p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg062.perseus-grc3" n="6"><p> Μὴ τοίνυν μέλλωμεν, ἔφη, ὦ Τόξαρι, ὁ Ἀνάχαρσις,
+<div type="textpart" subtype="section" n="6"><p> Μὴ τοίνυν μέλλωμεν, ἔφη, ὦ Τόξαρι, ὁ Ἀνάχαρσις,
 ἀλλά με λαβὼν ἄγε παρ' αὐτόν. ἀτὰρ ἐκεῖνο
 δέδια, μὴ δυσπρόσοδος καὶ ἐν παρέργῳ θῆταί σου
 τὴν ἔντευξιν τὴν ὑπὲρ ἡμῶν. Εὐφήμει, ἦ δ’ ὅς,
@@ -258,7 +250,7 @@
 Σόλωνα, Τοῦτό σοι, ἔφη, δῶρον μέγιστον ἥκω
  ἄγων, ξένον ἄνδρα φιλίας δεόμενον.</p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg062.perseus-grc3" n="7"><p>Σκύθης δέ
+<div type="textpart" subtype="section" n="7"><p>Σκύθης δέ
 ἐστι τῶν παρ' ἡμῖν εὐπατριδῶν, καὶ ὅμως τἀκεῖ
 πάντα ἀφεὶς ἥκει συνεσόμενος ὑμῖν καὶ τὰ κάλλιστα
 ὀψόμενος τῆς Ἑλλάδος, κἀγὼ ἐπίτομόν τινα
@@ -285,7 +277,7 @@
 Σόλωνι καὶ φίλῳ χρήσῃ αὐτῷ.
 </p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg062.perseus-grc3" n="8"><p> Μακρὸν ἂν εἴη διηγήσασθαι, ὅπως μὲν ἥσθη ὁ
+<div type="textpart" subtype="section" n="8"><p> Μακρὸν ἂν εἴη διηγήσασθαι, ὅπως μὲν ἥσθη ὁ
 Σόλων τῷ δώρῳ, οἷα δὲ εἶπεν, ὡς δὲ τὸ λοιπὸν
 συνῆσαν, ὁ μὲν παιδεύων καὶ διδάσκων τὰ κάλλιστα,
 ὁ Σόλων, καὶ φίλον ἅπασι ποιῶν τὸν
@@ -308,7 +300,7 @@
 Σκύθας, εἰ μὴ Σόλων ἀπέθανεν.
 </p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg062.perseus-grc3" n="9"><p> Βούλεσθε οὖν ἐπαγάγω ἤδη τῷ μύθῳ τὸ τέλος,
+<div type="textpart" subtype="section" n="9"><p> Βούλεσθε οὖν ἐπαγάγω ἤδη τῷ μύθῳ τὸ τέλος,
 ὡς μὴ ἀκέφαλος περινοστοίη; ὥρα γοῦν εἰδέναι
 οὗτινός μοι εἵνεκα ὁ Ἀνάχαρσις ἐκ Σκυθίας καὶ
 Τόξαρις τὰ νῦν ἐς Μακεδονίαν ἥκετον ἔτι καὶ
@@ -336,7 +328,7 @@
 <quote><l>ἀνθοῦσαν ἀγαθοῖς πᾶσιν οἷς θάλλει πόλις.</l></quote>
 </p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg062.perseus-grc3" n="10"><p> Οὕτω δὴ ἔχων ἐσκοπούμην ἤδη περὶ τῶν
+<div type="textpart" subtype="section" n="10"><p> Οὕτω δὴ ἔχων ἐσκοπούμην ἤδη περὶ τῶν
 πρακτέων, καὶ τὸ μὲν δεῖξαι τῶν λόγων ὑμῖν
 πάλαι ἐδέδοκτο. τίσι γὰρ ἂν ἄλλοις ἔδειξα
 σιωπῇ παροδεύσας τηλικαύτην πόλιν; ἐζήτουν
@@ -367,7 +359,7 @@
 διηγήσαιο πειραθεὶς μικρὸν ὕστερον.
 </p></div>
 
-<div type="textpart" subtype="section" xml:base="urn:cts:greekLit:tlg0062.tlg062.perseus-grc3" n="11"><p> Καὶ ὡς μᾶλλον θαυμάσῃς, μιᾶς καὶ τῆς αὐτῆς
+<div type="textpart" subtype="section" n="11"><p> Καὶ ὡς μᾶλλον θαυμάσῃς, μιᾶς καὶ τῆς αὐτῆς
 οἰκίας ἐστόν, υἱὸς καὶ πατήρ, ὁ μέν, εἴ τινα
 Σόλωνα ἢ Περικλέα ἢ Ἀριστείδην ἐπινοεῖς, ὁ δὲ
 υἱὸς καὶ ὀφθεὶς μὲν αὐτίκα ἐπάξεταί

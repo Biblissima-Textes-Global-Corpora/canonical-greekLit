@@ -47,24 +47,12 @@
 			</sourceDesc>
 		</fileDesc>
 		<encodingDesc>
-			<refsDecl n="CTS">
-				<cRefPattern n="section"
-					matchPattern="(\w+)"
-					replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
-					<p>This pointer pattern extracts section</p>
-				</cRefPattern>
-			</refsDecl>
-			<refsDecl>
-				<refState unit="section"/>
-			</refsDecl>
 			<editorialDecl>
 				<quotation marks="none"/>
 			</editorialDecl>
-				<refsDecl xml:id="CTS">
-		  <citeStructure match="/TEI/text/body" use="@xml:base">
-		    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']" use="@n"/>
-		  </citeStructure>
-		</refsDecl>
+				<refsDecl n="default" default="true">
+				  <citeStructure match="/TEI/text/body/div/div" use="@n" unit="section" />
+				</refsDecl>
 </encodingDesc>
 		<profileDesc>
 			<langUsage>
@@ -81,7 +69,7 @@
 	</teiHeader>
 	
 	<text xml:lang="grc">
-		<body xml:base="urn:cts:greekLit:tlg0014.tlg031.perseus-grc2">
+		<body>
 <div n="urn:cts:greekLit:tlg0014.tlg031.perseus-grc2" type="edition" xml:lang="grc">
 <div type="textpart" subtype="section" n="1"><p rend="indent">ὃ παρέλιπον ἐν τῷ προτέρῳ λόγῳ τεκμήριον, οὐδενὸς τῶν εἰρημένων ἔλαττον, τοῦ μὴ δεδωκέναι τὴν προῖκα τούτους Ἀφόβῳ, τοῦτο πρῶτον εἰπών, μετὰ τοῦτο καὶ περὶ ὧν οὗτος ἔψευσται πρὸς ὑμᾶς ἐξελέγχειν αὐτὸν πειράσομαι. οὗτος γάρ, ὦ ἄνδρες δικασταί, τὸ πρῶτον ὅτε τῶν Ἀφόβου διενοεῖτʼ ἀμφισβητεῖν, οὐχὶ τάλαντον ἔφη τὴν προῖκα, ὥσπερ νυνί, ἀλλʼ ὀγδοήκοντα μνᾶς δεδωκέναι, καὶ τίθησιν ὅρους ἐπὶ μὲν τὴν οἰκίαν δισχιλίων, ἐπὶ δὲ τὸ χωρίον ταλάντου, βουλόμενος μὴ μόνον τοῦτο, ἀλλὰ κἀκείνην διασῴζειν αὐτῷ.</p></div> 
 <div type="textpart" subtype="section" n="2"><p>γενομένης δέ μοι τῆς δίκης πρὸς αὐτόν, ἰδὼν ὡς διάκεισθʼ ὑμεῖς πρὸς τοὺς λίαν ἀναιδῶς ἀδικοῦντας, ἔννους γίγνεται, καὶ δεινὰ πάσχειν ἡγήσατο δόξειν ἐμὲ τοσούτων χρημάτων ἀπεστερημένον, εἰ μηδʼ ὁτιοῦν ἕξοιμι τῶν Ἀφόβου λαβεῖν τοῦ τἄμʼ ἔχοντος, ἀλλʼ ὑπὸ τούτου κωλυόμενος φανερὸς γενήσομαι.</p></div> 

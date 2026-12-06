@@ -67,28 +67,10 @@
             <p>The following text is encoded in accordance with EpiDoc standards and with the
                 CTS/CITE
                 Architecture</p>
-            <refsDecl n="CTS">
-                <cRefPattern n="section"
-                    matchPattern="(\w+).(\w+)"
-                    replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
-                    <p>This pointer pattern extracts section.</p>
-                </cRefPattern>
-                <cRefPattern n="section"
-                    matchPattern="(\w+)"
-                    replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
-                    <p>This pointer pattern extracts section.</p>
-                </cRefPattern>
-                <!-- <state unit="section" delim="."/>
-<state unit="section"/>
-</refsDecl>
-<refsDecl doctype="TEI.2">
- -->
-            </refsDecl>
-            <refsDecl xml:id="CTS">
-                <citeStructure match="/TEI/text/body" use="@xml:base">
-                    <citeStructure unit="section" delim=":" match="div/div[@subtype='section']"
-                        use="@n" />
-                </citeStructure>
+            <refsDecl n="default" default="true">
+              <citeStructure match="/TEI/text/body/div/div" use="@n" unit="section">
+                <citeStructure match="./div" use="@n" unit="section" delim="." />
+              </citeStructure>
             </refsDecl>
         </encodingDesc>
         <profileDesc>
@@ -105,10 +87,10 @@
         </revisionDesc>
     </teiHeader>
     <text xml:lang="grc">
-        <body xml:base="urn:cts:greekLit:tlg0007.tlg121.perseus-grc2">
+        <body>
             <div n="urn:cts:greekLit:tlg0007.tlg121.perseus-grc2" type="edition" xml:lang="grc">
                 <pb xml:id="v.5.p.146" />
-                <div n="1" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg121.perseus-grc2"
+                <div n="1" subtype="section"
                     type="textpart">
                     <head>Ἀντιφῶν</head>
                     <div n="1" subtype="section" type="textpart">
@@ -233,7 +215,7 @@
                             ψηφίσματα τὰ περὶ Φρυνίχου, καὶ τοῦτο θέσθαι.</q></p>
                     </div>
                 </div>
-                <div n="2" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg121.perseus-grc2"
+                <div n="2" subtype="section"
                     type="textpart">
                     <head>Ἀνδοκίδης</head>
                     <div n="1" subtype="section" type="textpart">
@@ -291,7 +273,7 @@
                             ἀσχημάτιστος. </p>
                     </div>
                 </div>
-                <div n="3" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg121.perseus-grc2"
+                <div n="3" subtype="section"
                     type="textpart">
                     <head>Λυσίας</head>
                     <div n="1" subtype="section" type="textpart">
@@ -393,7 +375,7 @@
                         </p>
                     </div>
                 </div>
-                <div n="4" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg121.perseus-grc2"
+                <div n="4" subtype="section"
                     type="textpart">
                     <head>Ἰσοκράτης</head>
                     <div n="1" subtype="section" type="textpart">
@@ -600,7 +582,7 @@
                             μὲν ἐκ Κοινοῦς Σωσικλέα δʼ ἐκ Λυσίου. </p>
                     </div>
                 </div>
-                <div n="5" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg121.perseus-grc2"
+                <div n="5" subtype="section"
                     type="textpart">
                     <head>Ἰσαῖος</head>
                     <div n="1" subtype="section" type="textpart">
@@ -624,7 +606,7 @@
                                 n="10" unit="tlnum" />Θησεῖ. </p>
                     </div>
                 </div>
-                <div n="6" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg121.perseus-grc2"
+                <div n="6" subtype="section"
                     type="textpart">
                     <head> Αἰσχίνης</head>
                     <div n="1" subtype="section" type="textpart">
@@ -699,7 +681,7 @@
                                 unit="tlnum" /> προείρηται. </p>
                     </div>
                 </div>
-                <div n="7" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg121.perseus-grc2"
+                <div n="7" subtype="section"
                     type="textpart">
                     <head>Λυκοῦργος</head>
                     <div n="1" subtype="section" type="textpart">
@@ -889,7 +871,7 @@
                             τιμὰς ἐπὶ Κτησικλέους ἄρχοντος. </p>
                     </div>
                 </div>
-                <div n="8" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg121.perseus-grc2"
+                <div n="8" subtype="section"
                     type="textpart">
                     <head>Δημοσθένης</head>
                     <div n="1" subtype="section" type="textpart">
@@ -1179,7 +1161,7 @@
                                 n="20" unit="tlnum" /> δὲ Διώνδας. </p>
                     </div>
                 </div>
-                <div n="9" subtype="section" xml:base="urn:cts:greekLit:tlg0007.tlg121.perseus-grc2"
+                <div n="9" subtype="section"
                     type="textpart">
                     <head>Ὑπερείδης</head>
                     <div n="1" subtype="section" type="textpart">
@@ -1290,8 +1272,7 @@
                             Ἀναγυράσιος ἐπὶ Ξενίου ἄρχοντος, Γαμηλιῶνος ἑβδόμῃ φθίνοντος, ἡττήθη. </p>
                     </div>
                 </div>
-                <div n="10" subtype="section"
-                    xml:base="urn:cts:greekLit:tlg0007.tlg121.perseus-grc2" type="textpart">
+                <div n="10" subtype="section" type="textpart">
                     <head>Δείναρχος</head>
                     <div n="1" subtype="section" type="textpart">
                         <p rend="indent">Δείναρχος Σωκράτους ἢ Σωστράτου, ὡς μέν τινες ἐγχώριος, ὡς
@@ -1331,8 +1312,7 @@
                             μιμητὴς ὑπάρχει. </p>
                     </div>
                 </div>
-                <div n="11" subtype="section"
-                    xml:base="urn:cts:greekLit:tlg0007.tlg121.perseus-grc2" type="textpart">
+                <div n="11" subtype="section" type="textpart">
                     <head>ψηφίσματα</head>
                     <div n="1" subtype="section" type="textpart">
                         <p rend="indent">
@@ -1376,8 +1356,7 @@
                             πράξαντι τοῦ δήμου.</p>
                     </div>
                 </div>
-                <div n="12" subtype="section"
-                    xml:base="urn:cts:greekLit:tlg0007.tlg121.perseus-grc2" type="textpart">
+                <div n="12" subtype="section" type="textpart">
                     <div n="1" subtype="section" type="textpart">
                         <p rend="indent">
                             <milestone n="851d" unit="stephpage" xml:id="stephpage-851d" /> ἄρχων
@@ -1413,8 +1392,7 @@
                             μηδὲν ὑπεναντίον τῇ δημοκρατίᾳ πεπραχότι μήτε λόγῳ μήτε ἔργῳ.</p>
                     </div>
                 </div>
-                <div n="13" subtype="section"
-                    xml:base="urn:cts:greekLit:tlg0007.tlg121.perseus-grc2" type="textpart">
+                <div n="13" subtype="section" type="textpart">
                     <div n="1" subtype="section" type="textpart">
                         <p rend="indent">
                             <milestone n="5" unit="tlnum" /> Λυκόφρων Λυκούργου Βουτάδης ἀπεγράψατο

@@ -47,31 +47,14 @@
             </sourceDesc>
       </fileDesc>
       <encodingDesc>
-            <refsDecl n="CTS">
-                  <cRefPattern n="Section"
-                        matchPattern="(\w+).(\w+)"
-                        replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
-                        <p>This pointer pattern extracts Letter and Section</p> 
-                  </cRefPattern>
-                  <cRefPattern n="Letter"
-                        matchPattern="(\w+)"
-                        replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
-                        <p>This pointer pattern extracts Letter</p>
-                  </cRefPattern>
-            </refsDecl>
-            <refsDecl>
-                  <refState unit="section"/>
-            </refsDecl>
             <editorialDecl>
                   <quotation marks="none"/>
             </editorialDecl>
-            <refsDecl xml:id="CTS">
-        <citeStructure match="/TEI/text/body" use="@xml:base">
-          <citeStructure match="div/div[@subtype='letter']" use="@n" unit="letter" delim=":">
-            <citeStructure unit="section" delim="." match="div[@subtype='section']" use="@n"/>
-          </citeStructure>
-        </citeStructure>
-      </refsDecl>
+            <refsDecl n="default" default="true">
+              <citeStructure match="/TEI/text/body/div/div" use="@n" unit="Letter">
+                <citeStructure match="./div" use="@n" unit="Section" delim="." />
+              </citeStructure>
+            </refsDecl>
 </encodingDesc>
       <profileDesc>
             <langUsage>
@@ -98,7 +81,7 @@
       </teiHeader>
 
 <text xml:lang="grc">
-<body xml:base="urn:cts:greekLit:tlg0014.tlg063.perseus-grc2">
+<body>
       <div n="urn:cts:greekLit:tlg0014.tlg063.perseus-grc2" type="edition" xml:lang="grc">
 
 <div type="textpart" subtype="letter" n="1"> <head>Περὶ τῆς ὁμονοίας</head> 
