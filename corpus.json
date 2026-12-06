@@ -1,0 +1,9 @@
+{
+  "namespace": "greekLit",
+  "catalog": "canonical-greekLit.xml",
+  "catalog_title": "Canonical Greek Literature (Perseus greekLit, Dapytains edition)",
+  "upstream": "https://github.com/PerseusDL/canonical-greekLit",
+  "catalog_data": "https://github.com/PerseusDL/catalog_data",
+  "languages": ["grc", "lat"],
+  "collective": {}
+}
