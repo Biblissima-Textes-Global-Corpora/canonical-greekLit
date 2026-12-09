@@ -68,14 +68,14 @@
       </refsDecl>-->
         <refsDecl xml:id="CTS">
       <citeStructure match="/TEI/text/body" use="@xml:base">
-        <citeStructure use="@n" match=".//milestone[@unit='card']" delim=":" unit="card" n="chunk"/>
+        <citeStructure use="@n" match=".//dap:self-closing(milestone[@unit='card'])" delim=":" unit="card" n="chunk"/>
         <citeStructure unit="line" delim=":" match=".//l" use="@n"/>
       </citeStructure>
     </refsDecl>
 
         <refsDecl xml:id="CTS-card">
             <citeStructure match="/TEI/text/body" use="@xml:base">
-                <citeStructure unit="card" delim=":" match="div//milestone[@unit='card']"
+                <citeStructure unit="card" delim=":" match="div//dap:self-closing(milestone[@unit='card'])"
                     use="@n" n="chunk" />
             </citeStructure>
         </refsDecl>

@@ -5,6 +5,14 @@ CL_ROOT = "/Users/pletcher/code/PerseusCode/corpora/canonical-greekLit"
 PD_ROOT = "/Users/pletcher/code/PerseusCode/canonical-greekLit.pdlcode"
 URN_NAMESPACE = "greekLit"
 
+MILESTONE_STEP_RE = re.compile(r"(/|^)(pb|lb|cb|gb|milestone)((?:\[[^\]]*\])*)(?=\s*(?:\||$))")
+
+def wrap_milestones(match_str):
+    """HookTest requires milestone steps to be declared: pb -> dap:self-closing(pb)."""
+    if match_str is None or "self-closing(" in match_str:
+        return match_str
+    return " | ".join(MILESTONE_STEP_RE.sub(lambda m: f"{m.group(1)}dap:self-closing({m.group(2)}{m.group(3)})", p.strip()) for p in match_str.split(" | "))
+
 def get_parser():
     return etree.XMLParser(recover=True, resolve_entities=False, load_dtd=False,
                             no_network=True, huge_tree=True)
@@ -218,7 +226,7 @@ def clone_and_resolve(cs_el, context, unresolved_log, path_desc):
 
     new = etree.Element("citeStructure")
     for k, v in cs_el.attrib.items():
-        new.set(k, new_match if k == "match" else v)
+        new.set(k, wrap_milestones(new_match) if k == "match" else v)
     for child in child_cs_list:
         child_unit = child.get("unit", "?")
         if is_leaf:
